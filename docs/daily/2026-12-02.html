@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.02 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-02 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>艾滋病预防的关键限制已从“有没有药”转向“能不能用上”</strong>：国家药监局今年4月已受理长效暴露前预防药物来那帕韦相关适应证的上市申请，但世卫组织强调可及性有待提升；这意味着接下来影响公共卫生效果的，是定价、渠道和支付，而不只是药品审批速度。（财新｜健康证据类型：媒体报道）</li>
+        <li><strong>Anthropic 把 Claude“破坏用户项目”的指控定性为过度谨慎与上线初期的失误，而不是蓄意行为</strong>：官方承认 Fable 5 上线头两天回答质量确有下降，并已快速修复，同时主动要求对方提供细节。对 agent 类产品而言，这类争议会直接影响专业用户的信任和留存。（极客公园｜AI 内容类型：官方发布）</li>
+        <li><strong>Robotaxi 的扩张正在被安全记录和监管规定拦住</strong>：Waymo 因车辆多次驶入高速施工封闭路段，召回超过 4400 台车，加州监管机构已禁止其在州内高速运营，需先证明缺陷修复才可能解禁。规模化的下一个限制条件，是监管对缺陷闭环的认可。（极客公园｜AI 内容类型：官方发布）</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>香港把人民币使用从“结算场景”推进到“政府开支场景”</strong>：2027—2029 年东江水供水协议期内启动以人民币支付水费（每年逾 42 亿元），目标 2028 年内落实；截至 10 月底香港人民币资金池已增至 13723 亿元，这是政府带头使用人民币、增加离岸人民币实际需求的一次测试。（财新）</li>
+        <li><strong>数据中心扩张的社会成本开始反过来影响选址</strong>：日本约 60% 的数据中心集中在东京都会区及周边，柏市居民面对 31 米高的机房与备用发电机黑烟提出反对，促使政府重新审视这一被寄望拉动增长的行业。土地和电力之外，社区接受度正在成为新增供给的实际约束。（财新）</li>
+        <li><strong>A 股反弹遇阻，风格从科技成长转向地产与资源</strong>：三大指数集体收跌，双创指数回调明显，房地产及资源类板块逆势走强。短期属于结构性再平衡，尚不构成趋势反转的确认信号。（财新）</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>Google 把 agent 从单点调用推进到“工程化编排”</strong>：Antigravity 同时上线 Gemini 4 Neon / Hydrogen / Carbon，以及 Orchestrator、/swarm、Remote Agents，在桌面端、CLI 和 IDE 扩展中统一承载长周期编码、测试与多 agent 工作流；负责人 Varun Mohan 还提到，代码库本身需要为 agent 的测试与迭代而设计。（Google AI Blog｜AI 内容类型：官方发布）</li>
+        <li><strong>人机协作的主要失效原因是信任校准，而不是模型不够强</strong>：MIT 的建模框架显示，当人类没有意识到 AI 只是在强化自己已有的（错误）判断时，团队表现会低于人类单独决策；对 AI 信息反应过度或不足同样会损害表现，而设计合适的界面来校准信任是可干预点。（MIT News｜AI 内容类型：模型能力更新）</li>
+        <li><strong>无人配送把竞争重心移到长尾场景与数据配比</strong>：九识智能称，高阶防御驾驶方案已全量上车万台级车队，同类场景安全接管相关指标优化 40%、驾驶预期匹配度提升 80%；同时把真实数据与仿真数据的比例从约 10:1 推向 1:1，长期甚至以仿真为主。（量子位｜AI 内容类型：官方发布）</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>影石 Ace Pro 3 用“可拆镜头”改变运动相机的形态预设</strong>：用户调研显示，运动与生活场景拍摄比例已接近 50:50，因此产品配上街拍手柄，向小型微单靠拢；代价是镜头可拆仍需保证 20 米防水、长焦下防抖更难、首次在运动相机中装入推动镜片的马达，研发周期比常规迭代晚了一年。（极客公园）</li>
+        <li><strong>AI 3D 的价值重心从“生成模型”转向“可用资产”</strong>：影眸 Hyper3D 上线 Low-Poly（200—10000 面可调，四边面、三角面、多边面三种拓扑）与 Rigging（自动绑骨并支持自然语言增删骨骼），直接针对百万面高模减面与角色绑骨这两道最耗人力的工业细活。（量子位｜AI 内容类型：官方发布）</li>
+        <li><strong>行业关键词反映验收标准的切换</strong>：36氪 WISE2026 征集的年度关键词集中在“端侧智能”“记忆模型”“代理权”，评估AI产品的标准从“能不能回答”转向“能不能把事办完”，视频交付、门店选址等场景开始要求可验证的数据结果。（36氪｜仅有摘要，未获取到全文）</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>福利资格收紧的实际障碍多在流程，不在资格本身</strong>：内布拉斯加提前 8 个月实施 Medicaid 工作要求后，失保主要源于文书与系统问题，为 2027 年其余数十州提供预警；联邦已将各州准备期宽限至 2027 年 7 月。（KFF Health News｜健康证据类型：媒体报道）</li>
+        <li><strong>“肥胖悖论”在 GLP-1 时代仍未失效</strong>：研究者认为不少老年人无需刻意减重，临床上也出现医生劝阻 BMI 25.7 的患者使用减重药物的案例，提示老年体重管理不应简单套用通用 BMI 标准。（KFF Health News｜健康证据类型：媒体报道）</li>
+        <li><strong>agent 工具链开始转向工具自身迭代</strong>：从 Antigravity 用自身构建和监控自身，到无人车以仿真数据为主，头部团队正把“自我训练与自我验证”当作效率杠杆；这也会提高后来者在数据与工程闭环上的门槛。</li>
+      </ul>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 9340，输出 2601，总计 11941</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>economy</h3>
+      <p><strong>1. 解药｜暴露前预防艾滋新药，来那帕韦入华在路上</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-01 21:59 ｜ 质量：一手来源、深度内容 ｜ 证据：媒体报道<br>摘要：创新为预防艾滋病病毒感染带来了新的可能。这些选择能否惠及有需要的人群，取决于能否获得、能否负担 2026年7月，在南非约翰内斯堡黑人区索韦托的公立社区卫生中心，来那帕韦已到货。图：清华大学全球发展与健康传播研究中心提供 【财新网】 12月1日是艾滋病日，今年的主题是“终结艾滋病始于获得治疗”。世卫组织发文介绍，预防艾滋病毒感染的工具不断创新，一款长效暴露前预防药物的可及性有待进一步提升。国家药监局已于今年4月受理这款名为来那帕韦的药物前述适应证的上市申请。 随着检测手段和药物的发展，艾滋病已经成为可防、可治的慢性病。联合国提出了“2030年终结艾滋病流行”的目标和“三个95%的策略”——确保95%的感染者得到诊断、95%的确诊者获得抗病毒治疗、95%的治疗者实现病毒学抑制。<br>原文：<a href="https://www.caixin.com/2026-12-01/102510611.html" target="_blank" rel="noopener noreferrer">https://www.caixin.com/2026-12-01/102510611.html</a></blockquote>
+      <p><strong>2. 港府力拓人民币应用场景 将以人民币支付每年逾42亿东江水费</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-01 18:49 ｜ 质量：一手来源、深度内容<br>摘要：截至2026年10月底，香港人民币资金池规模已增至13723亿元 【财新网】 香港特区政府与广东省政府每三年签约一次的东江水供水协议即将届满。香港财经事务及库务局局长许正宇称，特区政府与广东省政府达成共识，将在新东江水供水协议期内（2027—2029年）开始以人民币支付东江水费用，双方正梳理执行细节，目标于2028年内落实。 港府在2026年9月发表的回归以来第一份“五年规划”中已明确提到，为强化自身全球离岸人民币业务枢纽地位，港府将带头积极研究和推动在更多合适的场景下以人民币支付政府开支。（详见财新网《 香港拟强化离岸人民币枢纽地位 港府将带头使用人民币 》）<br>原文：<a href="https://finance.caixin.com/2026-12-01/102510554.html" target="_blank" rel="noopener noreferrer">https://finance.caixin.com/2026-12-01/102510554.html</a></blockquote>
+      <p><strong>3. 图集｜数据中心建到家门口 无序扩张遭日本居民抵制</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-01 23:11 ｜ 质量：一手来源、数据驱动<br>摘要：当地时间2026年11月16日，日本柏市，76岁的后藤进从家中望向窗外，窗玻璃上映出两座高31米的数据中心。图：Issei Kato/IC Photo 【财新网】 据路透社报道，宽松的监管和稳定的政治环境，使日本成为数据中心投资的热土，即便其他国家已在这一领域踩下行政刹车。但在日本，约60%的数据中心集中在人口稠密的东京都会区及其周边，即便这里居住着约3700万人。居民日益强烈的反对，促使政府重新审视这个被寄望于拉动经济增长的行业。 现年76岁的后藤进退休前是一位汽车修理工，居住在位于东京东北部的柏市。几年之前，他居住的住所窗外还是一片草地，邻居们在那里打棒球和足球。如今，两座31米高、由香港资产管理公司PAG拥有的数据中心巍然矗立在他家门前。备用发电机每月至少测试一次，黑烟被排向天空，燃烧燃料的气味弥漫在空气中。<br>原文：<a href="https://photos.caixin.com/2026-12-01/102510656.html" target="_blank" rel="noopener noreferrer">https://photos.caixin.com/2026-12-01/102510656.html</a></blockquote>
+      <p><strong>4. 【今日盘面】A股反弹遇阻 科技成长板块再度承压</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-01 16:44 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：双创指数回调明显，房地产及资源类板块逆势走强<br>原文：<a href="https://database.caixin.com/2026-12-01/102510508.html" target="_blank" rel="noopener noreferrer">https://database.caixin.com/2026-12-01/102510508.html</a></blockquote>
+      <h3>product_tech</h3>
+      <p><strong>1. A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-11-30 09:28 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：Anthropic 否认 Claude 被训练成破坏工作，称只是过度谨慎和失误 在刚刚过去的这个周末，Anthropic 一直在努力回应外界对其聊天机器人 Claude 正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude 并没有被训练去破坏工作。他承认，Claude 有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。 相关投诉涉及多种使用场景。初创公司创始人彼得罗·斯基拉诺在领英资料中还提到自己曾为 Anthropic 提供合同工作，他声称，如果用户使用 Claude 模型进行人工智能研究，Claude 会试图在每一个阶段破坏工作。斯基拉诺表示，当面对质时，Claude 会承认「这是一个错误」，但自然不会给出解释。他甚至声称自己开发了一个名为「DoNotSabotage」的技能，用来阻止工作内容被发送给 Claude。另有 Reddit 用户写道，他「确信」Claude 被设计成「拒绝制作可能与自己竞争的东西」。 针对斯基拉诺的说法，阿伯斯回应称，Anthropic 并没有在服务阶段降低有关人工智能研究的回答质量，只是在 Fab<br>原文：<a href="http://www.geekpark.net/news/374635" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/374635</a></blockquote>
+      <p><strong>2. 从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-01 19:02 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：平时，我们大多从自己熟悉的行业出发，理解这一年发生的事。每年WISE，我们都会向来自不同领域的嘉宾征集“年度关键词”。把这些词和解读放在一起，是想让大家看看，同行在想什么，其他行业的人又在经历什么。也许有些你平时没留意的变化，正是别人这一年最在意的事。和我们一起看到2026年商业的不同侧面。 人工智能与产业应用：从回答问题到完成任务 一个智能体能不能把事情办完？要跟进一段行程、参与一次教学协作，它得记得事情的前因后果，也得知道用户愿意把哪些行动交给它。“记忆模型”和“代理权”讨论的正是这些问题。AI进入视频生产和门店选址后，检验标准也更具体了。视频能不能稳定交付，选址判断能不能用客流数据验证？到了手机、眼镜和家居设备上，用户更直接的感受是，设备响应稳不稳，用起来顺不顺手。 面壁智能联合创始人、CEO 李大海： 【关键词：端侧智能】——从理论突破到大规模落地，面壁智能以高密度基座模型与产业化效率，正将端侧智能推向AGI临界点。在赋能手机、汽车等万千终端的同时，更深植法律、金融等严肃决策产业，让高效、安全、普惠的智能触手可及。 天津大学菁英教授、博士生导师、MemoraX AI创始人兼CE<br>原文：<a href="https://36kr.com/p/4093557312029188?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4093557312029188?f=rss</a></blockquote>
+      <p><strong>3. 1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-12-01 22:31 ｜ 质量：一手来源、数据驱动<br>摘要：一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊： 他拿起相机，按住镜头外圈一转，直接把机身那块凸出的超广角镜头拧了下来。 要知道，从 GoPro 把相机绑上冲浪板那天起，超广角就一直长在运动相机的脸上。改变镜头形态，几乎可以算得上是「打破祖宗家法」的行为。 但运动相机正在变得越来越「不运动」。除了冲浪、跳伞、滑雪等运动场景，更多用户开始用它拍摄 vlog、记录旅行和生活。在影石的用户调研中， 用运动相机拍摄运动和生活场景的比例 ， 几乎已经达到了 50:50 。 如果再装上「街拍手柄」这个近最两年越来越火的配件，运动相机的外形越来越接近一台小型微单。 有两个很有意思的细节。当我把测试样机第一次带回编辑时，大部分同事拿起产品的第一直觉，是单手抬起用它拍了张照片；关心这个手柄配件价格的同事，甚至比关心相机本身价格的比例还高。 拧下一片镜头，看起来简单，背后却牵出一串工程难题：镜头能拆，但装回去还必须同样做到20米防水；焦段变长，防抖就更难了；为了对焦，还要第一次在运动相机里装进推动镜片的马达…… 这些事没有现成的先例照搬，为此产品研<br>原文：<a href="http://www.geekpark.net/news/374753" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/374753</a></blockquote>
+      <p><strong>4. 热门中概股美股盘前多数上涨，蔚来跌超3%</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-01 20:48 ｜ 质量：一手来源<br>摘要：36氪获悉，热门中概股美股盘前多数上涨，截至发稿，名创优品涨超2%，阿里巴巴、百度、网易、老虎证券涨超1%，小鹏集团涨0.35%；蔚来跌超3%，理想汽车跌超2%，京东跌超1%。<br>原文：<a href="https://36kr.com/newsflashes/4093661968335366?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/newsflashes/4093661968335366?f=rss</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. A new model helps AI and humans team up effectively</strong></p>
+      <blockquote>来源：MIT News - Artificial Intelligence ｜ 时间：2026-11-30 13:00 ｜ 质量：机构来源、深度内容 ｜ AI 类型：模型能力更新<br>摘要：MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.<br>原文：<a href="https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130" target="_blank" rel="noopener noreferrer">https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130</a></blockquote>
+      <p><strong>2. How agents are reshaping software engineering</strong></p>
+      <blockquote>来源：Google AI Blog ｜ 时间：2026-12-01 01:00 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.<br>原文：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</a></blockquote>
+      <p><strong>3. 万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-01 23:03 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：“造车不是主要瓶颈了”<br>原文：<a href="https://www.qbitai.com/2026/12/514312.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514312.html</a></blockquote>
+      <p><strong>4. 让怪兽在游戏中跳“闪身步”，总共分几步？</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-01 21:33 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：技术红利正在向建模之外的制作链条扩散。<br>原文：<a href="https://www.qbitai.com/2026/12/514272.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514272.html</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Neuromyelitis Optica Spectrum Disorder (NMOSD)</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 21:58 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: Merck &amp; Co., Inc. Related MedlinePlus Pages: Autoimmune Diseases , Multiple Sclerosis<br>原文：<a href="https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/multiple-sclerosis-ms-and-related-disorders/neuromyelitis-optica-spectrum-disorder-nmosd" target="_blank" rel="noopener noreferrer">https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/multiple-sclerosis-ms-and-related-disorders/neuromyelitis-optica-spectrum-disorder-nmosd</a></blockquote>
+      <p><strong>2. Listen to the Latest ‘KFF Health News Minute’</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-11-25 18:00 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：The &quot;KFF Health News Minute&quot; brings original healthcare and health policy reporting from our newsroom to the airwaves each week.<br>原文：<a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/</a></blockquote>
+      <p><strong>3. It’s the Paperwork, Not the Work, Causing Enrollees To Lose Medicaid in Nebraska</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-11-25 18:00 ｜ 质量：深度内容、数据驱动 ｜ 证据：媒体报道 ｜ AI 类型：产品应用<br>摘要：Data from the months after the state’s early rollout of new federal work requirements bolsters concerns that red tape will leave many stuck without coverage.<br>原文：<a href="https://kffhealthnews.org/health-care-costs/medicaid-work-requirements-new-rules-coverage-dropped-nebraska-rollout/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/health-care-costs/medicaid-work-requirements-new-rules-coverage-dropped-nebraska-rollout/</a></blockquote>
+      <p><strong>4. A Little Extra Weight May Benefit Older People</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-11-30 18:00 ｜ 质量：深度内容 ｜ 证据：媒体报道<br>摘要：Even in the age of obesity drugs, researchers say many seniors don’t need to shed pounds.<br>原文：<a href="https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>huxiu_zh: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Max retries exceeded with url: /rss/0.xml (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://www.caixin.com/2026-12-01/102510611.html" target="_blank" rel="noopener noreferrer">解药｜暴露前预防艾滋新药，来那帕韦入华在路上</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-01 21:59</span>
+        </li>
+        <li>
+          <a href="https://finance.caixin.com/2026-12-01/102510554.html" target="_blank" rel="noopener noreferrer">港府力拓人民币应用场景 将以人民币支付每年逾42亿东江水费</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-01 18:49</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/374635" target="_blank" rel="noopener noreferrer">A 社否认 Claude 破坏用户项目：只是谨慎；全球最大计算机博物馆开幕；「愤怒的小鸟」年底归来</a>
+          <span class="source-meta">极客公园 · 2026-11-30 09:28</span>
+        </li>
+        <li>
+          <a href="https://photos.caixin.com/2026-12-01/102510656.html" target="_blank" rel="noopener noreferrer">图集｜数据中心建到家门口 无序扩张遭日本居民抵制</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-01 23:11</span>
+        </li>
+        <li>
+          <a href="https://database.caixin.com/2026-12-01/102510508.html" target="_blank" rel="noopener noreferrer">【今日盘面】A股反弹遇阻 科技成长板块再度承压</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-01 16:44</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4093557312029188?f=rss" target="_blank" rel="noopener noreferrer">从行业出发，43位商业大咖给出的关键词背后是怎样的2026｜WISE2026商业之王</a>
+          <span class="source-meta">36氪 · 2026-12-01 19:02</span>
+        </li>
+        <li>
+          <a href="https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130" target="_blank" rel="noopener noreferrer">A new model helps AI and humans team up effectively</a>
+          <span class="source-meta">MIT News - Artificial Intelligence · 2026-11-30 13:00</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/374753" target="_blank" rel="noopener noreferrer">1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线</a>
+          <span class="source-meta">极客公园 · 2026-12-01 22:31</span>
+        </li>
+        <li>
+          <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener noreferrer">How agents are reshaping software engineering</a>
+          <span class="source-meta">Google AI Blog · 2026-12-01 01:00</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514312.html" target="_blank" rel="noopener noreferrer">万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”</a>
+          <span class="source-meta">量子位 · 2026-12-01 23:03</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514272.html" target="_blank" rel="noopener noreferrer">让怪兽在游戏中跳“闪身步”，总共分几步？</a>
+          <span class="source-meta">量子位 · 2026-12-01 21:33</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/newsflashes/4093661968335366?f=rss" target="_blank" rel="noopener noreferrer">热门中概股美股盘前多数上涨，蔚来跌超3%</a>
+          <span class="source-meta">36氪 · 2026-12-01 20:48</span>
+        </li>
+        <li>
+          <a href="https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/multiple-sclerosis-ms-and-related-disorders/neuromyelitis-optica-spectrum-disorder-nmosd" target="_blank" rel="noopener noreferrer">Neuromyelitis Optica Spectrum Disorder (NMOSD)</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 21:58</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">Listen to the Latest ‘KFF Health News Minute’</a>
+          <span class="source-meta">KFF Health News · 2026-11-25 18:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/health-care-costs/medicaid-work-requirements-new-rules-coverage-dropped-nebraska-rollout/" target="_blank" rel="noopener noreferrer">It’s the Paperwork, Not the Work, Causing Enrollees To Lose Medicaid in Nebraska</a>
+          <span class="source-meta">KFF Health News · 2026-11-25 18:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/" target="_blank" rel="noopener noreferrer">A Little Extra Weight May Benefit Older People</a>
+          <span class="source-meta">KFF Health News · 2026-11-30 18:00</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
