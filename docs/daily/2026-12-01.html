@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.01 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-01 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>小米 DriveFoundry 给出“训练时教得多、车端算得少”的可验证路径</strong>：五项任务共享同一套骨干参数、各自保留任务接口；在 0.8B 模型上保持快速路径与 token 用量不变，联合训练让 5 秒预测六条候选轨迹的最小平均位移误差从 1.93 米降到 0.89 米（约 -54%），闭环仿真近距离接触率从 43.6% 降到 30.8%。判断：VLA 上车的瓶颈正从“推理时多算一步”转向“训练期把辅助任务收益沉淀进快速路径”。（量子位；AI 内容类型：官方发布）</li>
+        <li><strong>AI 游戏从“能不能做”进入“谁来做”</strong>：Steam 主动披露使用 AI 的新作占比 2024 年 10.9%→2025 年 19.9%→2026 年中突破 30%；TapTap 2026 上半年超 4000 款新游借助 AI 制作；腾讯游戏创作大赛国内主赛区 65% 作品用 AI，AI 赛道报名 360 份、同比 +350%。判断：技术门槛被压低后，稀缺资源变成审美、阅历与领域洞察，跨界创作者成为新增供给。（量子位；AI 内容类型：官方发布）</li>
+        <li><strong>美国公众对 AI 的净态度持续偏负</strong>：五项高质量调查口径不同但结论一致；Pew 最新调查中 52% 表示“担忧多于兴奋”、9% 相反，比例从 2021 年的约 2:1 扩大到 5:1 以上。判断：C 端信任不足是消费级 AI 产品规模化的硬性约束，而非公关问题。（Our World in Data；AI 内容类型：产品应用）</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>特斯拉拟收购德国机床商 EMAG，补 Optimus 的精密制造环节</strong>：EMAG 专长谐波减速器柔轮、波发生器与行星齿轮加工，机床可将齿轮公差控制在 ISO 1328 4 级、跳动小于 5 微米并保持大批量稳定；特斯拉已在 EMAG 总部所在地注册新实体。判断：人形机器人的竞争重心正从 demo 转向工艺与百万台级产能。（极客公园）</li>
+        <li><strong>折叠屏仍是“高价小众增量”</strong>：iPhone Duo 截至 2026 年第 46 周销量约 43.57 万台，国行 15,999 元起，首销期近 20 万台；TrendForce 预估其 2026 年出货约 500 万部、占全球折叠手机约 24.8%，而全球折叠市场全年仅微增 0.5%。判断：苹果以单款高价机切走约四分之一份额，其他厂商的折叠投入回报将进一步分化。（极客公园）</li>
+        <li><strong>工业物理 AI 首次登上多边工业舞台</strong>：亿脑万象 IIINNOW 在联合国工发组织成立 60 周年大会上面向 174 个成员国发布，采用“机理知识约束生成 + 真实工业数据校验”的双校验路线，针对传统工业 AI 不准、不稳、难落地的问题。判断：评价标准正从生成质量转为“能不能被制造出来”。（量子位；AI 内容类型：官方发布）</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>Google 把“数据用于 AI 训练”拆成可单独关闭的开关</strong>：Search Services History 新增设置，用户可保留搜索、地图、购物历史，同时选择未来活动不用于训练生成式 AI 模型，未来数月全球推送。判断：数据授权正从“全有全无”走向分项许可。这对所有依赖用户行为数据的 AI 产品都是合规基线的一次上移。（Google AI Blog；AI 内容类型：官方发布）</li>
+        <li><strong>华为把耳机重新定位为“个人智能感知入口”</strong>：以“芯、传、声、算”体系支撑 4.6Mbps 母带级无损，配合降噪与连接能力，加入耳边 AI 智能体与听力健康功能，覆盖影音娱乐、AI 生产力、听力健康三类场景。判断：TWS 的同质化竞争将从声学参数转向端侧智能体与健康监测的复合能力。（36氪；AI 内容类型：官方发布；健康相关内容属个人经验类证据；该条仅有摘要、未获取到全文）</li>
+        <li><strong>AI 视频工具的重心从“能力上限”下移到“普通人的表达需求”</strong>：LibTV 12 月 1 日上线 APP，提供对话创作与无限画布两种方式，内置可替换素材的热门模板，支持语音与 Agent 交互，导出后直接分发到短视频平台。判断：创作者工具的核心指标正在变成“从想法到成片的最短路径”，而非模型规格。（极客公园；AI 内容类型：官方发布）</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>自动驾驶的交互入口开始前移到“实景视图”</strong>：马斯克确认 FSD v15 将在未来一两周内通过小版本更新推出“屏幕上点一个位置、让车自己开过去”，被问及是否包含更精细的车位选择时回应“yeah”。判断：地图与实景视图不再只是信息展示层，而成为规划能力的直接输入面，交互设计与轨迹规划会强耦合。（极客公园）</li>
+        <li><strong>美妆研发的“看不见的一层”在被 AI 改造</strong>：欧莱雅用长期积累的原料、配方、功效评估与消费者护理数据做分子模拟与配方表现预测，例如防晒产品可在进实验室前模拟比较数千种组合；前端体验侧则是面部取样贴片数分钟出个性化皮肤报告、K-SCAN 以三种光源分析头皮并输出评级与风险。判断：竞争力从单一成分叙事转向“数据资产 + 个体化服务闭环”。（极客公园；健康证据类型：政策报告；AI 内容类型：官方发布）</li>
+        <li><strong>可借鉴的工程方法：把“生成”与“选择”的损失拆开归因</strong>：小米把一次驾驶决策的损失分为“模型没提出足够好的走法”与“好走法在候选里却被选错”两类，并据此决定车端算力用于补场景证据、重规划还是核查轨迹后果，车下则用于补遗漏行为或纠正错误评分。判断：这套归因框架可直接迁移到任何“生成 + 打分”型 AI 产品的评测与数据回流设计中。（量子位；AI 内容类型：官方发布）</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>73% 这个数字容易被误读</strong>：《2026 Living Planet Index》报告的核心结论是 1970–2022 年受监测野生动物种群平均下降 73%（覆盖哺乳类、鸟类、爬行类、两栖类与鱼类，暂不含无脊椎动物与植物），但该指标并不说明物种灭绝数量，也不说明种群或个体数量损失。判断：可持续议题的传播需要先厘清指标含义，否则容易反向损害公信力。（Our World in Data）</li>
+        <li><strong>蛋鸡产业的动物福利缺口被长期低估</strong>：2024 年约 900 亿只陆生动物因肉用被屠宰，其中 90% 是鸡；而蛋类生产致死约 140 亿只，超过除鸡肉外所有肉类合计的约 90 亿只——约一半是产蛋量下降后被淘汰的蛋鸡（通常不到 2 岁），另一半是孵化后数小时内被处理的公雏，这是全球通行做法。判断：性别鉴定、无淘汰蛋等替代技术有明确且规模化的社会价值空间。（Our World in Data）</li>
+        <li><strong>健康提示：共济失调与协调障碍的成因排序值得记住</strong>：MedlinePlus 收录的 Merck 手册内容指出，协调障碍多因小脑功能异常，首要原因是长期过量饮酒造成小脑永久性损伤，卒中和多发性硬化也属常见成因；诊断依据症状、家族史、脑部 MRI，常配合基因检测，病因可纠正则纠正，否则以缓解症状为主。判断：这类条目适合作为面向大众的运动协调异常科普基线，而非自我诊断依据。（证据类型：医学机构，Mayo Clinic / Merck Manuals）</li>
+      </ul>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 9414，输出 3939，总计 13353</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>ai</h3>
+      <p><strong>1. 自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-01 18:30 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：车上做决定和车下改模型，可以沿着同一条记录往回查<br>原文：<a href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514239.html</a></blockquote>
+      <p><strong>2. AI游戏狂飙后，我在武汉看到了游戏工业新的方向</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-01 08:33 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：全球AI前沿研究，又盯上了游戏<br>原文：<a href="https://www.qbitai.com/2026/12/514008.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514008.html</a></blockquote>
+      <p><strong>3. 让物理AI走进车间，亿脑万象工业大模型在联合国全球首发</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-01 11:45 ｜ 质量：一手来源、原创/独家 ｜ AI 类型：官方发布<br>摘要：当大模型开始理解材料、结构与工艺，制造业下一幕正在开场<br>原文：<a href="https://www.qbitai.com/2026/12/514071.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514071.html</a></blockquote>
+      <p><strong>4. We&#x27;re rolling out a new model training control for Search Services History.</strong></p>
+      <blockquote>来源：Google AI Blog ｜ 时间：2026-11-30 23:00 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.<br>原文：<a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener noreferrer">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</a></blockquote>
+      <h3>product_tech</h3>
+      <p><strong>1. 一家百年美妆公司的科技长期主义</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-11-30 16:35 ｜ 质量：一手来源、深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：官方发布<br>摘要：走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。 巴黎卡诗 K-SPA「院线级」护理（K-SCAN+K-STATION） 从不断推陈出新的美妆产品，到大胆前瞻的美妆科技探索，创新始终是欧莱雅鲜明的标签。而走进展台，人们看到的是这份创新背后更深厚的科技积淀，以及欧莱雅对美妆未来的持续探索。除了展台上这些新奇的体验，更值得关注的变化藏在看不见的地方：AI 开始参与分子设计和配方预测，科学家能够按照具体需求个体化构建不同肤质的模型，而新一轮生命科学研究，则让「皮肤寿命」的研究和延长，有了更多可能性。 欧莱雅对科技的投入并非从这轮 AI 热潮才开始。早在 2010 年，欧莱雅集团就启动数字化转型，2018 年进一步明确了美妆科技的发展方向。今天的问题已经不只是如何在产品里加入新技术，而<br>原文：<a href="http://www.geekpark.net/news/374687" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/374687</a></blockquote>
+      <p><strong>2. 科氪 | 科技“领”听自由，华为举办2026音频创新技术沟通会</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-01 22:45 ｜ 质量：一手来源、深度内容 ｜ 证据：个人经验 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：11月30日，华为音频在广州1963艺术中心，举办了创新技术沟通会。以“科技‘领’听自由”为主题，围绕影音娱乐、AI生产力、听力健康三大场景，揭秘背后的技术体系。以涵盖“芯、传、声、算”的悦彰音质，融合卓越的降噪和连接体验，配合耳边AI智能体，和听力健康功能，推动耳机从听音工具向个人智能感知入口持续进阶。 官方图片 影音娱乐 聆听自由 —— 让好声音自在如一 为了让消费者随时随地享受始终如一的好声音，华为音频通过多年技术沉淀，针对音质、降噪、连接，不断突破创新，用专业科技硬实力，真正做到让用户“听得清、听得好、听得稳”。 华为音频经过多年沉淀，形成“芯传声算”四大技术体系，将音质玄学转化为全链路科学，突破性实现4.6Mbps 母带级无损音质。同时，为找到独特的音质美学风格，华为音频深度访谈多领域音乐专家，形成多维音质模型，探索音质追求，从而打造科技实力与人文审美相结合的华为悦彰音质品牌，为消费者带来真实、沉浸、澎湃的悦彰好声音。 耳机日常使用情景跨度极大，从嘈杂街道，到安静室内，再到地铁通勤，环境噪声不断变化。华为最新发布的半入耳耳机HUAWEI FreeBuds 7，通过第三代音频A<br>原文：<a href="https://36kr.com/p/4093776689545991?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4093776689545991?f=rss</a></blockquote>
+      <p><strong>3. 在手机上做 AI 视频，LibTV APP 真让我玩爽了</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-12-01 20:01 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：作者｜ Moonshot 编辑｜郑玄 这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。 第一次体验 LibTV 时，我花了不少时间研究它的无限画布，琢磨不同模型、素材和节点之间如何协作。后来 LibTV 上线了 Agent，我又尝试全程只用自然语言，和 AI 一起做短片。 12 月 1 日，LibTV 正式推出了 APP，这次的 Slogan 是「无限画布，装进口袋！」 下载 APP 后，我没想过要做什么正经的创作项目，反而用手机做了不少抽象的 GTA 二创视频。 这一次，我真的觉得 LibTV「好玩」起来了。 01 做 AI 视频，跟套滤镜一样简单 LibTV APP 提供了两种创作方式：对话创作和无限画布。 对话创作和我们平时使用的 AI 很像。打开一个独立的对话窗口，直接告诉 Agent 想做什么。后续的生成进度、修改意见，都可以在同一个窗口里持续跟进，就像打开了 AI 视频版的 ChatGPT。 除了直接和 Agent 对话，LibTV APP 还内置了大量可以直接替换素材的热门模板，涵盖社媒爆款、电商种草、营销推广、生活记录、音乐玩法等不同类型的内容<br>原文：<a href="http://www.geekpark.net/news/374751" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/374751</a></blockquote>
+      <p><strong>4. 谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-11-29 09:19 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家 ｜ 降权：转载/编译、公关稿<br>摘要：消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 20 万台。 另外，市场调查机构集邦咨询（TrendForce）在 10 月 28 日发布博文，预估 2026 年苹果首款折叠 iPhone Duo 出货量约为 500 万部，上市第一年即占据全球折叠手机出货量约 24.8% 市场份额。集邦咨询估计，2026 年全球折叠手机出货量将微幅成长 0.5%。（来源：IT 之家） 特斯拉或收购德国机床制造商 EMAG，用以制造 Optimus 精密部件 据悉，特斯拉计划收购德国机床制造商 EMAG，以将其纳入其人形机器人 Optimus 的供<br>原文：<a href="http://www.geekpark.net/news/374627" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/374627</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Ataxia: Diagnosis and Treatment</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 21:52 ｜ 质量：机构来源、深度内容 ｜ 证据：医学机构<br>摘要：Source: Mayo Foundation for Medical Education and Research Related MedlinePlus Pages: Cerebellar Disorders<br>原文：<a href="https://www.mayoclinic.org/diseases-conditions/ataxia/diagnosis-treatment/drc-20355655?p=1" target="_blank" rel="noopener noreferrer">https://www.mayoclinic.org/diseases-conditions/ataxia/diagnosis-treatment/drc-20355655?p=1</a></blockquote>
+      <p><strong>2. Ataxia</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 21:48 ｜ 质量：机构来源、深度内容 ｜ 证据：医学机构<br>摘要：Source: Mayo Foundation for Medical Education and Research Related MedlinePlus Pages: Cerebellar Disorders<br>原文：<a href="https://www.mayoclinic.org/diseases-conditions/ataxia/symptoms-causes/syc-20355652?p=1" target="_blank" rel="noopener noreferrer">https://www.mayoclinic.org/diseases-conditions/ataxia/symptoms-causes/syc-20355652?p=1</a></blockquote>
+      <p><strong>3. Coordination Disorders</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 22:06 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: Merck &amp; Co., Inc. Related MedlinePlus Pages: Cerebellar Disorders<br>原文：<a href="https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/movement-disorders/coordination-disorders" target="_blank" rel="noopener noreferrer">https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/movement-disorders/coordination-disorders</a></blockquote>
+      <p><strong>4. Overview of Brain Dysfunction</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 22:03 ｜ 质量：机构来源 ｜ 证据：医学机构 ｜ AI 类型：产品应用<br>摘要：Source: Merck &amp; Co., Inc. Related MedlinePlus Pages: Brain Diseases<br>原文：<a href="https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/brain-dysfunction/overview-of-brain-dysfunction" target="_blank" rel="noopener noreferrer">https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/brain-dysfunction/overview-of-brain-dysfunction</a></blockquote>
+      <h3>economy</h3>
+      <p><strong>1. No matter how you ask, more Americans are negative than positive about AI</strong></p>
+      <blockquote>来源：Our World in Data ｜ 时间：2026-11-16 08:00 ｜ 质量：研究来源、深度内容、数据驱动 ｜ AI 类型：产品应用<br>摘要：Five high-quality surveys ask about AI in different ways. Their wording matters, but the overall picture is consistent.<br>原文：<a href="https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai" target="_blank" rel="noopener noreferrer">https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai</a></blockquote>
+      <p><strong>2. A 73% average decline in wildlife populations: an overview of the 2026 Living Planet Index report</strong></p>
+      <blockquote>来源：Our World in Data ｜ 时间：2026-10-08 08:00 ｜ 质量：研究来源、深度内容、数据驱动<br>摘要：A guide to understanding the Living Planet Index and what it does and doesn’t mean.<br>原文：<a href="https://ourworldindata.org/2026-lpi-update" target="_blank" rel="noopener noreferrer">https://ourworldindata.org/2026-lpi-update</a></blockquote>
+      <p><strong>3. Egg production kills more animals than beef, pork, and lamb combined</strong></p>
+      <blockquote>来源：Our World in Data ｜ 时间：2026-11-30 08:00 ｜ 质量：研究来源 ｜ AI 类型：产品应用<br>摘要：Technology now offers us the opportunity to prevent billions of these deaths.<br>原文：<a href="https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined" target="_blank" rel="noopener noreferrer">https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined</a></blockquote>
+      <p><strong>4. We’re hiring a Communications and Editorial Officer</strong></p>
+      <blockquote>来源：Our World in Data ｜ 时间：2026-11-30 08:00 ｜ 质量：研究来源<br>摘要：We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.<br>原文：<a href="https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer" target="_blank" rel="noopener noreferrer">https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>huxiu_zh: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Max retries exceeded with url: /rss/0.xml (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+        <li>caixin_latest_zh: HTTPSConnectionPool(host=&#x27;rsshub.rssforever.com&#x27;, port=443): Max retries exceeded with url: /caixin/latest (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;rsshub.rssforever.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener noreferrer">自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</a>
+          <span class="source-meta">量子位 · 2026-12-01 18:30</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/374687" target="_blank" rel="noopener noreferrer">一家百年美妆公司的科技长期主义</a>
+          <span class="source-meta">极客公园 · 2026-11-30 16:35</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514008.html" target="_blank" rel="noopener noreferrer">AI游戏狂飙后，我在武汉看到了游戏工业新的方向</a>
+          <span class="source-meta">量子位 · 2026-12-01 08:33</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4093776689545991?f=rss" target="_blank" rel="noopener noreferrer">科氪 | 科技“领”听自由，华为举办2026音频创新技术沟通会</a>
+          <span class="source-meta">36氪 · 2026-12-01 22:45</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514071.html" target="_blank" rel="noopener noreferrer">让物理AI走进车间，亿脑万象工业大模型在联合国全球首发</a>
+          <span class="source-meta">量子位 · 2026-12-01 11:45</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/374751" target="_blank" rel="noopener noreferrer">在手机上做 AI 视频，LibTV APP 真让我玩爽了</a>
+          <span class="source-meta">极客公园 · 2026-12-01 20:01</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/374627" target="_blank" rel="noopener noreferrer">谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元</a>
+          <span class="source-meta">极客公园 · 2026-11-29 09:19</span>
+        </li>
+        <li>
+          <a href="https://www.mayoclinic.org/diseases-conditions/ataxia/diagnosis-treatment/drc-20355655?p=1" target="_blank" rel="noopener noreferrer">Ataxia: Diagnosis and Treatment</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 21:52</span>
+        </li>
+        <li>
+          <a href="https://www.mayoclinic.org/diseases-conditions/ataxia/symptoms-causes/syc-20355652?p=1" target="_blank" rel="noopener noreferrer">Ataxia</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 21:48</span>
+        </li>
+        <li>
+          <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener noreferrer">We&#x27;re rolling out a new model training control for Search Services History.</a>
+          <span class="source-meta">Google AI Blog · 2026-11-30 23:00</span>
+        </li>
+        <li>
+          <a href="https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai" target="_blank" rel="noopener noreferrer">No matter how you ask, more Americans are negative than positive about AI</a>
+          <span class="source-meta">Our World in Data · 2026-11-16 08:00</span>
+        </li>
+        <li>
+          <a href="https://ourworldindata.org/2026-lpi-update" target="_blank" rel="noopener noreferrer">A 73% average decline in wildlife populations: an overview of the 2026 Living Planet Index report</a>
+          <span class="source-meta">Our World in Data · 2026-10-08 08:00</span>
+        </li>
+        <li>
+          <a href="https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined" target="_blank" rel="noopener noreferrer">Egg production kills more animals than beef, pork, and lamb combined</a>
+          <span class="source-meta">Our World in Data · 2026-11-30 08:00</span>
+        </li>
+        <li>
+          <a href="https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer" target="_blank" rel="noopener noreferrer">We’re hiring a Communications and Editorial Officer</a>
+          <span class="source-meta">Our World in Data · 2026-11-30 08:00</span>
+        </li>
+        <li>
+          <a href="https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/movement-disorders/coordination-disorders" target="_blank" rel="noopener noreferrer">Coordination Disorders</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 22:06</span>
+        </li>
+        <li>
+          <a href="https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/brain-dysfunction/overview-of-brain-dysfunction" target="_blank" rel="noopener noreferrer">Overview of Brain Dysfunction</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 22:03</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
