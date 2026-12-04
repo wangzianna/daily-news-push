@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.04 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-04 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>企业 AI 的竞争正转向数据基础设施。</strong> OceanBase 完成超 40 亿元首轮融资，投后估值有望超 240 亿元，AI 相关业务收入已过亿元；数据访问与质量问题被视为企业 agent 落地的主要障碍之一。判断：模型层之外的数据库/数据平台，可能成为企业 AI 预算的新入口。（量子位，AI 内容类型：官方发布）</li>
+        <li><strong>AI 安全审查正在进入业务流程层。</strong> Intuit 与 OpenAI 共建 NightFalcon，用 AI 审查跨服务、跨仓库的业务规则与权限漏洞，87% 发现项为已确认并修复的漏洞。判断：agent 进入核心流程前，安全审查需嵌入业务上下文，而非只做代码扫描。（OpenAI News，AI 内容类型：官方发布）</li>
+        <li><strong>汽车供给格局同时出现“欧洲闲置产能”和“国内存量中枢”两条主线。</strong> BNEF 测算 2025 年欧洲约 20 座整车工厂产能利用率低于 50%；中信证券则认为未来十年国内乘用车年销量中枢有望稳定在 1800 万—2000 万辆。判断：中国车企需同时推进出海本地化与国内存量更新。（财新；36氪，后者仅有摘要、未获取到全文）</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>欧洲低利用率工厂为中国车企提供合作切入点。</strong> 行业健康产能利用率通常需高于 80%，长期偏低会拖累固定成本分摊和盈利；与当地企业合作利用现有产能，可降低进入欧洲市场的门槛。判断：本地化合作会比单纯出口更能对冲贸易壁垒，但需评估工厂改造与劳工成本。（财新）</li>
+        <li><strong>国内乘用车需求进入调整期，但长期中枢下移空间有限。</strong> 中信证券认为 2026 年内需下滑既有政策刺激透支，也受人口结构变化下首购、增购放缓拖累；存量更新将成主要支撑。判断：车企策略应从增量扩张转向存量置换和产品结构升级。（36氪，仅有摘要、未获取到全文）</li>
+        <li><strong>海湾资本加速转向亚洲。</strong> 沙特投资部长率百人代表团到访印尼，新亚洲论坛目标动员 300 亿美元投资，沙特方明确希望与印尼及亚洲投资者建立合作。判断：亚洲项目与海湾资金的对接窗口扩大，跨境融资和本地化合作机会增加。（财新）</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>MIT 研究探索用常规就诊数据预测妊娠并发症。</strong> 研究关注美国孕产妇死亡率高、边缘群体风险更突出的问题，论文发表于开放获取期刊 Nature Communications Health。判断：若验证有效，常规数据可转化为孕产风险筛查工具，但目前仍属研究阶段。（MIT News，AI 内容类型：产品应用；健康证据类型：机构研究）</li>
+        <li><strong>高阶数据供应链从“人力标注”转向工程化评测。</strong> Mercor 以 200 亿美元估值完成新一轮融资；国内沐晨科技称 11 月单月业务规模约为 1 月的 10 倍，benchmark 级任务单条价值可达数千美元，门槛在题目定义、过程验证和专家供给。判断：模型训练进入专业深度任务后，数据公司的核心竞争力是评测体系而非人头规模。（量子位，AI 内容类型：官方发布）</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>出海 DTC 的核心议题从渠道迁移变为品牌主权。</strong> 独立站的价值在于更高客单价和毛利，以及用户数据、品牌认知、复购关系沉淀在品牌自己手里；行业逻辑正从“借船出海”转向“造船出海”。判断：产品设计需把数据资产、复购机制和全渠道运营纳入同一品牌主权框架。（36氪，仅有摘要、未获取到全文）</li>
+        <li><strong>具身智能进入文商旅场景，落地问题转向“敢不敢用、值不值、怎么合作”。</strong> 商场、乐园、酒店运营方关注机器人是替人还是加岗，成本、责任边界、规则与资金服务需先于机器人到位。判断：产品方案必须提前定义岗位协同、责任归属和付费模式，否则演示难转化为长期运营。（36氪，仅有摘要、未获取到全文；AI 内容类型：官方发布）</li>
+        <li><strong>MedlinePlus 扩充消费者健康信息产品。</strong> 11 月更新健康主题、医学检验、遗传学和药品信息，并新增 100 页草药与补充剂内容，来自循证数据库 Natural Medicines Comprehensive Database Consumer Version。判断：健康信息产品在扩充补充剂与药品内容时，需突出证据等级和使用边界，避免被误读为疗效推荐。（MedlinePlus，健康证据类型：医学机构）</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>AI 芯片出口合规压力常态化。</strong> 黄仁勋三日内第二次出席美国国会听证，接受参议院银行委员会超 3 小时公开质询，重申遵守出口管制、未向据信会转移至中国的客户出售受限芯片，并承诺加强国安保障。判断：英伟达的客户审查与供应链透明度要求将继续上升。（财新）</li>
+        <li><strong>抗量子密码警报开始影响加密资产定价。</strong> 美国国家安全局呼吁加快部署抗量子密码技术以对抗 AI，亚马逊、Anthropic、苹果等八家美科技巨头表态支持；比特币 12 月 3 日夜间一度跌 14%，收盘跌约 10%。判断：AI 加速密码学风险时间表前移，长期安全架构和加密资产需提前评估迁移成本。（财新，AI 内容类型：官方发布）</li>
+        <li><strong>酒精应被纳入自杀预防的常规风险视角。</strong> KFF Health News 报道称，研究显示酒精与约三分之一的自杀死亡相关；个案还涉及童年创伤、心理健康、关系冲突和枪支可及性等多重因素。判断：单因归责会漏掉高风险场景，筛查与干预需同时关注酒精使用和精神健康。（KFF Health News，健康证据类型：媒体报道）</li>
+      </ul>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 7371，输出 6213，总计 13584</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>product_tech</h3>
+      <p><strong>1. 平台红利见顶，出海DTC品牌如何拿回品牌主权？｜超级会氪厅嘉宾金句</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-03 18:12 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：当平台红利见顶，独立站的价值加速凸显：客单价更高、毛利更厚，更关键的是，用户数据、品牌认知和复购关系第一次沉淀在品牌自己手里。越来越多出海企业意识到， DTC不再只是一条渠道的取舍，而是品牌主权的重新确立。行业的底层逻辑，正从“借船出海”转向“造船出海”。 2026年11月24日，36氪「深水规则」·出海系列超级会氪厅第四场落地杭州。围绕“出海DTC品牌——全球增长新范式”这一主题，赛文思SEVENS创意合伙人王柏林、乐歌股份跨境平台经理钱安东等一线出海实战操盘手，分别从DTC全渠道增长、独立站渠道分配与复购机制等视角，与台下数十位出海企业代表展开深入探讨。 这场关于DTC与品牌主权的深度碰撞，值得更多出海从业者关注。 以下为本场嘉宾的金句分享。<br>原文：<a href="https://36kr.com/p/4096166005146375?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4096166005146375?f=rss</a></blockquote>
+      <p><strong>2. 中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-04 08:43 ｜ 质量：一手来源、深度内容<br>摘要：36氪获悉，中信证券研报称，2026年乘用车内需下滑幅度超出市场预期，投资人对2027—2028年内需能否企稳、长期销量中枢是否进一步大幅下移存在担忧。中信证券通过复盘历轮汽车消费政策，并从人口结构与存量车龄的角度出发，重新审视内需基础。中信证券认为，2026年内需下滑既有前期政策刺激带来的需求透支，也受人口结构变化下首购、增购放缓的拖累。展望后续，过去十余年高销量时期售出的车辆陆续进入报废周期，存量更新将成为内需的主要支撑。预计2027—2028年内需虽仍处于调整期，但进一步下滑的空间相对有限，中性情景下，未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆。<br>原文：<a href="https://36kr.com/newsflashes/4097196643337224?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/newsflashes/4097196643337224?f=rss</a></blockquote>
+      <p><strong>3. 执惠集团创始人兼董事长，亿星郎宇联合创始人、联席总裁刘照慧：当航天科技走进文商旅 | 36氪 2026WISE商业之王大会</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-03 15:45 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。 接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。 演讲者：执惠集团 创始人兼董事长 亿星郎宇联合创始人、联席总裁 刘照慧 来到今天这个场合，我满怀期待，很早就开始为此做准备。我创立的执惠集团，和36氪是同一年成立的。我们从文旅产业媒体起步，深耕文旅赛道，如今已经逐步深入到文旅更丰富的场景之中。从早期的文旅平台、文旅服务、产业媒体，到现在投身文商旅的深度创新实践，持续探索和科技的融合，这条路，帮我打开了全新的视野，也让我对科技<br>原文：<a href="https://36kr.com/p/4096192478987010?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4096192478987010?f=rss</a></blockquote>
+      <p><strong>4. 氪睿研究院执行董事、RET睿意德创始合伙人索珊：技术能力到真实价值，场景的大门如何开启？ | 36氪 2026WISE商业之王大会</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-03 14:17 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。 这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。 接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。 演讲者：氪睿研究院执行董事，RET睿意德创始合伙人 索珊 各位来宾、业界朋友，大家好！我是氪睿研究院和RET睿意德的索珊，日常我们更多是为商业赋能，从策划到定位，到运营，再到资产退出。但今天，作为主办方之一，我非常高兴欢迎大家来到这个会场。我分享的主题是“技术能力到真实价值，场景的大门如何开启？” 今天的科技、AI和具身智能已经很热。在座有创业者、落地方、政府一方，我想先给这<br>原文：<a href="https://36kr.com/p/4096106461758216?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4096106461758216?f=rss</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. Could AI be used to predict pregnancy complications?</strong></p>
+      <blockquote>来源：MIT News - Artificial Intelligence ｜ 时间：2026-12-04 06:00 ｜ 质量：机构来源、深度内容、数据驱动 ｜ AI 类型：产品应用<br>摘要：Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.<br>原文：<a href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203" target="_blank" rel="noopener noreferrer">https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</a></blockquote>
+      <p><strong>2. Intuit and OpenAI build NightFalcon to secure complex workflows</strong></p>
+      <blockquote>来源：OpenAI News ｜ 时间：2026-12-03 22:00 ｜ 质量：一手来源、原创/独家 ｜ AI 类型：官方发布<br>摘要：NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.<br>原文：<a href="https://openai.com/business/customer-stories/intuit" target="_blank" rel="noopener noreferrer">https://openai.com/business/customer-stories/intuit</a></blockquote>
+      <p><strong>3. 超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-03 15:43 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：投后总估值有望超240亿元<br>原文：<a href="https://www.qbitai.com/2026/12/514561.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514561.html</a></blockquote>
+      <p><strong>4. 对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-03 14:41 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：AI数据行业的游戏规则变了<br>原文：<a href="https://www.qbitai.com/2026/12/514545.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/514545.html</a></blockquote>
+      <h3>economy</h3>
+      <p><strong>1. 欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-03 18:45 ｜ 质量：一手来源、深度内容 ｜ 证据：个人经验<br>摘要：贸易壁垒提升了中国车企在欧洲布局本土产能的紧迫性，利用现有工厂有助于降低市场扩张面临的阻力 资料图；当地时间2026年2月24日，德国埃姆登，汽车装配工人在电动汽车工厂涂装车间对汽车进行最终检查和修正。图：视觉中国 【财新网】 欧洲拥有成熟的汽车工业基础，但目前部分整车工厂产能利用率偏低。对中国车企来说，与当地企业合作，利用现有产能，可以降低进入欧洲市场的门槛。12月2日，彭博新能源财经（BNEF）电动交通专家米思易在该机构举办的一场行业论坛上提出上述观点。 BNEF是彭博旗下专注清洁能源及相关产业的研究机构。米思易介绍称，据BNEF测算，2025年，欧洲约有20座整车工厂的产能利用率低于50%。 汽车制造行业固定资产投入大、回报周期长，产能利用率的高低直接影响固定成本的分摊效率。按照行业经验，要维持健康水准，整车工厂产能利用率应高于80%。工厂产能利用率长期偏低，车企盈利能力会受到明显拖累。<br>原文：<a href="https://www.caixin.com/2026-12-03/102511444.html" target="_blank" rel="noopener noreferrer">https://www.caixin.com/2026-12-03/102511444.html</a></blockquote>
+      <p><strong>2. 黄仁勋接受美参议院公开质询 特朗普仍力挺</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-04 08:15 ｜ 质量：一手来源<br>摘要：黄仁勋表示，Megaspeed事实上是英伟达“客户的客户”，英伟达了解的是自己的直接客户，也就是计算机制造商 【财新网】 美东时间12月3日上午，英伟达CEO黄仁勋出席了他在三日内接受的第二场美国国会听证会。 此次，他接受了国会参议院银行委员会的公开直播质询，质询问答时间超过3个小时，比12月1日持续了12个小时的众议院闭门听证较短。 在这次参议院听证会上，黄仁勋在开场陈词中延续了两天前的表态，重申他相信英伟达遵守了美国所有出口管制等国家安全法律规定，英伟达没有把受到出口限制的芯片出售给据信会转移至中国的客户。 黄仁勋承诺，将继续全面遵守美国的国家安全法规，并加强英伟达的国安保障措施。<br>原文：<a href="https://international.caixin.com/2026-12-04/102511524.html" target="_blank" rel="noopener noreferrer">https://international.caixin.com/2026-12-04/102511524.html</a></blockquote>
+      <p><strong>3. 财经早知道｜密码学拉响警报，比特币崩了10%</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-04 07:06 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：推荐：潘功胜：一国人工智能相关风险可能通过金融市场跨境外溢；《后会友期》热度衰退，芒果超媒跌超10% 早上好，今天是12月3日星期四。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 24小时热点 美国家安全局呼吁加快部署抗量子密码技术以对抗AI，亚马逊、Anthropic、苹果等八家美科技巨头随即表态支持 。12月3日， 全球加密货币市场大幅跳水 ，盘中最低到5.09万，收盘53693美元，跌9.98%。按24小时口径跌幅<br>原文：<a href="https://finance.caixin.com/2026-12-04/102511513.html" target="_blank" rel="noopener noreferrer">https://finance.caixin.com/2026-12-04/102511513.html</a></blockquote>
+      <p><strong>4. 沙特投资部长率百人代表团到访印尼 欲加强与亚洲的合作</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-03 21:09 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：海湾合作委员会经济体将合作伙伴与投资目的地越来越多地转向东方 【财新网】 “我们非常渴望与印尼投资者，以及亚洲投资者建立合作伙伴关系。” 12月3日在印尼巴厘岛举行的首届新亚洲论坛（New Asia Forum）上，沙特阿拉伯投资部长法赫德·阿尔-赛义夫（H.E. FAHAD AL-SAIF）称。 “新亚洲论坛”旨在连接全球资本与亚洲项目及市场，动员300亿美元投资，最终将发展承诺转化为切实的投资。 此次，赛义夫率沙特派百人代表团到访印尼，这些代表主要来自政府与私营部门。<br>原文：<a href="https://www.caixin.com/2026-12-03/102511493.html" target="_blank" rel="noopener noreferrer">https://www.caixin.com/2026-12-03/102511493.html</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Manage Flood-Related Distress by Building Resilience</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-04 02:40 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Psychological Association Related MedlinePlus Pages: Floods<br>原文：<a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm</a></blockquote>
+      <p><strong>2. Listen to the Latest ‘KFF Health News Minute’</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-03 18:00 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：The &quot;KFF Health News Minute&quot; brings original healthcare and health policy reporting from our newsroom to the airwaves each week.<br>原文：<a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/</a></blockquote>
+      <p><strong>3. Hidden Risk: How Alcohol Contributes to the US Suicide Crisis</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-03 18:00 ｜ 质量：深度内容 ｜ 证据：媒体报道<br>摘要：Alcohol is rarely mentioned in relation to suicide. But research shows it is involved in about a third of such deaths.<br>原文：<a href="https://kffhealthnews.org/mental-health/suicide-prevention-alcohol-eleven-minutes/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/mental-health/suicide-prevention-alcohol-eleven-minutes/</a></blockquote>
+      <p><strong>4. The following updates were made to MedlinePlus in November 2026:</strong></p>
+      <blockquote>来源：MedlinePlus - What&#x27;s New ｜ 时间：2026-11-30 13:00 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：The following updates were made to MedlinePlus in November 2026:<br>原文：<a href="https://medlineplus.gov/whatsnew/" target="_blank" rel="noopener noreferrer">https://medlineplus.gov/whatsnew/</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>deeplearning_ai_batch: 404 Client Error: Not Found for url: <a href="https://www.deeplearning.ai/the-batch/feed" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed</a></li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>huxiu_zh: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Max retries exceeded with url: /rss/0.xml (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://36kr.com/p/4096166005146375?f=rss" target="_blank" rel="noopener noreferrer">平台红利见顶，出海DTC品牌如何拿回品牌主权？｜超级会氪厅嘉宾金句</a>
+          <span class="source-meta">36氪 · 2026-12-03 18:12</span>
+        </li>
+        <li>
+          <a href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203" target="_blank" rel="noopener noreferrer">Could AI be used to predict pregnancy complications?</a>
+          <span class="source-meta">MIT News - Artificial Intelligence · 2026-12-04 06:00</span>
+        </li>
+        <li>
+          <a href="https://www.caixin.com/2026-12-03/102511444.html" target="_blank" rel="noopener noreferrer">欧洲部分汽车工厂产能利用率偏低 中国车企有何机会？</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-03 18:45</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/newsflashes/4097196643337224?f=rss" target="_blank" rel="noopener noreferrer">中信证券：未来十年国内乘用车年销量中枢有望稳定在1800万辆—2000万辆</a>
+          <span class="source-meta">36氪 · 2026-12-04 08:43</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4096192478987010?f=rss" target="_blank" rel="noopener noreferrer">执惠集团创始人兼董事长，亿星郎宇联合创始人、联席总裁刘照慧：当航天科技走进文商旅 | 36氪 2026WISE商业之王大会</a>
+          <span class="source-meta">36氪 · 2026-12-03 15:45</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4096106461758216?f=rss" target="_blank" rel="noopener noreferrer">氪睿研究院执行董事、RET睿意德创始合伙人索珊：技术能力到真实价值，场景的大门如何开启？ | 36氪 2026WISE商业之王大会</a>
+          <span class="source-meta">36氪 · 2026-12-03 14:17</span>
+        </li>
+        <li>
+          <a href="https://openai.com/business/customer-stories/intuit" target="_blank" rel="noopener noreferrer">Intuit and OpenAI build NightFalcon to secure complex workflows</a>
+          <span class="source-meta">OpenAI News · 2026-12-03 22:00</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514561.html" target="_blank" rel="noopener noreferrer">超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」</a>
+          <span class="source-meta">量子位 · 2026-12-03 15:43</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/514545.html" target="_blank" rel="noopener noreferrer">对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”</a>
+          <span class="source-meta">量子位 · 2026-12-03 14:41</span>
+        </li>
+        <li>
+          <a href="https://international.caixin.com/2026-12-04/102511524.html" target="_blank" rel="noopener noreferrer">黄仁勋接受美参议院公开质询 特朗普仍力挺</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-04 08:15</span>
+        </li>
+        <li>
+          <a href="https://finance.caixin.com/2026-12-04/102511513.html" target="_blank" rel="noopener noreferrer">财经早知道｜密码学拉响警报，比特币崩了10%</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-04 07:06</span>
+        </li>
+        <li>
+          <a href="https://www.caixin.com/2026-12-03/102511493.html" target="_blank" rel="noopener noreferrer">沙特投资部长率百人代表团到访印尼 欲加强与亚洲的合作</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-03 21:09</span>
+        </li>
+        <li>
+          <a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">Manage Flood-Related Distress by Building Resilience</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-04 02:40</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">Listen to the Latest ‘KFF Health News Minute’</a>
+          <span class="source-meta">KFF Health News · 2026-12-03 18:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/mental-health/suicide-prevention-alcohol-eleven-minutes/" target="_blank" rel="noopener noreferrer">Hidden Risk: How Alcohol Contributes to the US Suicide Crisis</a>
+          <span class="source-meta">KFF Health News · 2026-12-03 18:00</span>
+        </li>
+        <li>
+          <a href="https://medlineplus.gov/whatsnew/" target="_blank" rel="noopener noreferrer">The following updates were made to MedlinePlus in November 2026:</a>
+          <span class="source-meta">MedlinePlus - What&#x27;s New · 2026-11-30 13:00</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
