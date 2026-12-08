@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.08 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-08 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>OpenAI 与 Anthropic 同时报告互联网加密算法弱点，并推动后量子迁移提速。</strong> 两家在测试尚未发布的模型时，各自发现部分保护互联网的加密算法存在底层数学弱点；这些弱点一直存在，不影响 NIST 后量子标准，也不是对公众的即时威胁，相关问题已上报美国政府。（OpenAI News、极客公园；AI 内容类型：官方发布）判断：AI 实验室正以“发现基础设施漏洞”的方式介入安全议程，PQC 迁移从远期规划变成有明确时间压力的合规议题。</li>
+        <li><strong>美股启动“23/5”交易时段。</strong> 纳斯达克、NYSE Arca、Cboe EDGX 等新增美东 21:00 至次日 04:00 隔夜时段，每日保留 20:00–21:00 用于维护、清算与公司行为处理；彭博行业研究调查显示，超过四分之三的美国买方交易员反对通宵交易，理由是流动性不足、人员配置受限、波动可能加剧。（财新）判断：亚洲时区接入便利性提升，代价是隔夜流动性折价与做市、风控成本上升， broker 与托管链路需同步改造。</li>
+        <li><strong>OpenAI 年化收入约 500 亿美元，与两个月前基本持平。</strong> 11 月 17 日新旗舰模型上线后收入未见明显增长，本季度增速可能低于内部预期。（极客公园转引《华尔街日报》；AI 内容类型：媒体报道）判断：模型迭代与收入增长已经脱钩，数据中心的债务与承诺能否消化，取决于下一个“有说服力的增长故事”。</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>能源安全正取代单纯降碳，成为中国能源转型的主驱动。</strong> CREA 与 ISETS 第五次中国气候转型年度专家调查显示，约四分之三受访者认为能源安全是关键推动因素；认为煤炭消费已达峰或进入平台期的专家占比首次过半；83% 预计中国将超额完成 2035 年 NDC 目标，高于 2025 年水平。（财新，仅有摘要、未获取到全文）判断：政策叙事转向“保供+降碳”双目标，煤电定位与新能源装机节奏会随之调整。</li>
+        <li><strong>智利的可借鉴之处在制度与电力结构，而非增速。</strong> 考察记录提到，该国以严格环保标准维持国土宜居性、以清洁电力开发沙漠资源。（财新，仅有摘要、未获取到全文）判断：对国内资源型地区，环保约束与清洁电力供给是长期资产，短期增速数字的参考价值有限。</li>
+        <li><strong>刘家峡这类存量水电的调节价值需要重估。</strong> 该水库是中国自行勘测设计、制造设备、施工安装的第一座百万千瓦级大型水电站，1974 年全部建成，控制流域面积约占黄河流域四分之一，与龙羊峡联合构成上游调控子体系，承担防洪、防凌、灌溉、发电、供水等功能。（财新）判断：新能源高比例接入后，存量调节性电源在电力系统中的定价逻辑会发生变化。</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>HappyWan 把视频生成的竞争拉向“长时长+强参考+低价”。</strong> HappyHorse 与 Wan 团队合并后的首个模型在 LibTV 联合首发，支持最长 45 秒直出、最多 70 个全模态参考，刊例价 0.6 元/秒，约为 Seedance 2.5 的三分之一，叠加会员活动最低可至每秒 9 分钱。（量子位；AI 内容类型：官方发布）判断：多角色一致性与长镜头调度成为可用性分水岭，价格战会加速专业影视工作流的替换。</li>
+        <li><strong>AI 制药的验证点转向 BD 条款。</strong> AI 原生口服环肽公司昂心生物累计完成数千万美元融资，与翰森制药达成合作开发协议，最高可获 3.17 亿元款项及合作产品销售净额个位数百分比提成。（36氪；AI 内容类型：官方发布；仅有摘要、未获取到全文）判断：环肽是今年热门细分赛道，合作首付款与里程碑比平台叙事更能证明 AI 的分子设计能力。</li>
+        <li><strong>MIT 尝试用常规就诊数据预测妊娠并发症。</strong> 研究团队与 Kaiser Permanente Northern California 合作，探索 AI 能否更准确识别孕期风险，论文发表于 Nature Communications Health，背景是美国孕产妇死亡率在富裕国家中最高、边缘群体尤为突出。（MIT News；AI 内容类型：产品应用；健康证据类型：期刊论文，非临床验证）判断：复用存量临床数据比新建采集设备更易落地，但需先过外部验证与偏差审查。</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>Personal Agent 成为 AI2C 主战场。</strong> OpenClaw 年初在开发者社区爆火后，创始人 Peter Steinberger 于 2 月加入 OpenAI；Google 5 月发布 Gemini Spark（后更名 Gemini Tasks），xAI、Meta、OpenAI 在 8–9 月相继推出 Grok Bot、Muse、Dots；Instinct 上线三周用户超 10 万，9 月完成 10 亿美元 C 轮。（36氪；AI 内容类型：官方发布；仅有摘要、未获取到全文）判断：交互核心从“回答问题”变为“连接工具并持续执行”，产品设计的关键变成权限边界、可回溯与中断控制。</li>
+        <li><strong>鸿蒙终端设备数破亿，华为称是“全新起点”并将持续加码投入。</strong> 何刚将这一节点定义为生态跨过规模临界点。（极客公园；AI 内容类型：官方发布）判断：装机规模只是入场券，开发者投入回报取决于留存与付费转化，生态激励需要从拉新转向留存。</li>
+        <li><strong>消费侧出现“生态联动”与“极致性价比”两条主线。</strong> 少数派社区速递中，派友搬家后集中采购小米扫地机器人、净水器、智能开关与智能门锁实现自动化联动；也有用户用国产公模无刷电动工具加自组锂电包替代博世、牧田、德伟。（少数派）判断：智能家居的购买决策已由单机功能转向联动体验，工具类产品的价格锚点被国产供应链彻底打穿。</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>抗量子能力开始下沉到芯片固件层。</strong> 伊世智能的后量子密码算法软件模块通过 NIST CAVP 认证，SecIC-HSM 固件将 Kyber、Dilithium、SPHINCS+ 集成到 MCU 硬件安全模块固件层，并以 LMS 支撑固件签名验证，覆盖车端与空天地终端。（量子位；AI 内容类型：官方发布）判断：PQC 正形成“政策呼吁—标准认证—器件固件”链条，车规 MCU 的算力约束是主要工程门槛，先跑通者会获得供应链位置。</li>
+        <li><strong>健康信息的分发权已转向社交平台。</strong> Pew 研究显示，美国 50 岁以下成年人中有一半从网红处获取健康与养生建议，但只有 41% 的健康类网红自称是医疗从业者。（KFF Health News；健康证据类型：媒体报道）判断：资质核验与内容标注会成为平台合规成本，专业医生账号存在结构性机会。</li>
+        <li><strong>就诊行为数据正在被商业化使用。</strong> KFF Health News Minute 提到，手机可能识别用户何时就医，相关公司据此推销未经证实的疗法；同期还涉及 urgent care 预付费、Obamacare“独立协助员”等议题。（KFF Health News；健康证据类型：政策报告）判断：医疗场景的位置与行为数据缺乏有效约束，隐私边界与营销合规是下一个监管焦点。</li>
+      </ul>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 9239，输出 5453，总计 14692</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>economy</h3>
+      <p><strong>1. 图集｜纳斯达克等多家交易所启动1周5天23小时交易时段</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-08 14:15 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家<br>摘要：当地时间2026年12月7日，美国纽约，交易员在纽约证券交易所交易大厅内工作。12月6日早盘纳斯达克指数大幅下跌，此前特斯拉与SpaceX终止了合并谈判，英伟达因应对围绕其首席执行官的丑闻推迟提交季度报告。道琼斯工业平均指数持平，涵盖范围广泛的标普500指数下跌0.7%。图：ANGELA WEISS/视觉中国 【财新网】 美国东部时间2026年12月6日晚间，纳斯达克、纽约证券交易所旗下的 NYSE Arca、Cboe EDGX等多家美国国家证券交易所正式启动了 “23/5”（每周5天、每天23小时）交易时段，新增美东时间晚间9:00至次日凌晨4:00的隔夜交易时段。每日保留1小时（晚8:00至9:00）用于系统维护、清算结算及公司行为处理。 据彭博社报道，盈透证券首席策略师Steve Sosnick表示，夜间交易时段填补了一个巨大的空白，“这让亚洲数十亿人更容易交易美股。”根据彭博行业研究《2026年机构股票交易研究》调查，超过四分之三的美国买方交易员反对股票市场通宵交易，理由包括流动性不足、人员配置受限以及波动性可能加剧。<br>原文：<a href="https://photos.caixin.com/2026-12-08/102513200.html" target="_blank" rel="noopener noreferrer">https://photos.caixin.com/2026-12-08/102513200.html</a></blockquote>
+      <p><strong>2. 专家调查：能源安全正成为中国能源转型的新动力</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-08 13:33 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家 ｜ 降权：公关稿<br>摘要：霍尔木兹海峡危机扰动全球油气市场，减少对进口燃料的依赖再次受到关注。新一轮专家调查显示，多数受访者认为，能源安全关切的上升将加快中国的能源转型 文｜张小丽 清洁空气与能源研究中心（CREA）与国际能源转型研究学会（ISETS）联合发布的第五次中国气候转型年度专家调查显示，约四分之三的受访者认为，能源安全已成为推动中国能源转型的关键因素之一。 调查还显示，今年，认为中国煤炭消费已达峰或进入平台期的专家占比首次超过半数。受访专家对中国超额完成2035年气候目标的信心有所增强。83%的专家预计，中国将超额完成其2035年国家自主贡献（NDC）目标，高于2025年。 推荐进入 财新数据库 ，可随时查阅宏观经济、股票债券、公司人物，财经数据尽在掌握。<br>原文：<a href="https://opinion.caixin.com/2026-12-08/102513168.html" target="_blank" rel="noopener noreferrer">https://opinion.caixin.com/2026-12-08/102513168.html</a></blockquote>
+      <p><strong>3. 狭长国土上的山海与经贸新机｜智利考察随笔</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-08 17:15 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：智利以严格环保标准维持了国土的宜居性，以清洁电力开发了沙漠资源，这些经验比单纯的增速数字更值得研究 圣地亚哥市中心的武器广场周边街道宽敞，车辆行驶有序，行人步履从容。这座首都城市给人的直观印象是整洁与秩序。这种秩序并非来自表面的繁华，而与长期形成的治理传统有关。 从圣地亚哥向西飞行3000多公里，抵达太平洋上的复活节岛。15尊摩艾石像并立于海岸，背靠大海，面朝岛内，望向族人的村庄、耕地，守护后代、保佑土地丰产。这些石像历经风雨，如今受到国家公园保护，游客须沿指定通道参观。 由复活节岛折返后，笔者继续南下抵达巴塔哥尼亚的百内国家公园。这里冰川自雪山延伸而下，湖泊呈青蓝色，开阔草原上原驼自在觅食，与游客保持距离。 推荐进入 财新数据库 ，可随时查阅宏观经济、股票债券、公司人物，财经数据尽在掌握。<br>原文：<a href="https://opinion.caixin.com/2026-12-08/102513268.html" target="_blank" rel="noopener noreferrer">https://opinion.caixin.com/2026-12-08/102513268.html</a></blockquote>
+      <p><strong>4. 刘家峡水库：黄河上游水利工程的里程碑｜黄河两岸⑮</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-08 12:52 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：在保障黄河长治久安、支撑沿黄地区经济社会发展、维护西北电网安全稳定运行等方面，刘家峡水库发挥了不可替代的作用，是黄河上游的“定海神针” 《黄河两岸》“财新mini+”连载中，查看 已更新内容 刘家峡水库位于甘肃省临夏回族自治州永靖县境内黄河干流上，是中国自行勘测设计、制造设备、施工安装、调试管理的第一座百万千瓦级大型水电站，1974年全部建成投运。这座水库距刘家峡峡谷出口约2公里处，下至兰州市约100公里，坝址上距河源2020公里。控制流域面积181766平方公里，约占黄河流域面积的四分之一。刘家峡水电站工程是“黄河技经报告”确定的第一期重点工程之一。（黄河水利委员会黄河志总编辑室编：《黄河志》卷九《黄河水利水电工程志》第二章《刘家峡水电站》河南人民出版社，第59页）在当代黄河治理工程大格局中，刘家峡水库是黄河水沙调控体系的重要骨干工程，与上游龙羊峡水库联合运行构成黄河上游调控子体系，承担着防洪、防凌、灌溉、发电、供水、航运等综合功能。刘家峡水库在保障黄河长治久安、支撑沿黄地区经济社会发展、维护西北电网安全稳定运行等方面发挥了不可替代的作用，是黄河上游的“定海神针”和西北电网的“压舱石<br>原文：<a href="https://mini.caixin.com/2026-12-08/102513101.html" target="_blank" rel="noopener noreferrer">https://mini.caixin.com/2026-12-08/102513101.html</a></blockquote>
+      <h3>product_tech</h3>
+      <p><strong>1. 与翰森制药达成最高3.17亿元合作，「昂心生物」累计完成数千万美元融资｜36氪首发</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-08 13:08 ｜ 质量：一手来源、深度内容、原创/独家 ｜ AI 类型：官方发布<br>摘要：文 | 刘凌果 编辑 | 海若镜 36氪获悉，AI制药公司昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发平台迭代、自研管线推进及团队扩充。 昂心生物成立于2023年，自成立之初就专注于AI原生口服环肽药物研发，致力于成为一家AI Native创新药企。 上个月，昂心与翰森制药达成合作开发协议，后者将利用昂心的AI平台发现新型口服环肽候选药物。据协议，昂心有望获得最高3.17亿元人民币的合作款项，以及未来合作产品销售净额的个位数百分比提成。 公司创始人、CEO杨冠雅毕业于香港大学化学系，拥有计算化学与AI交叉研究背景，博士毕业后曾先后在投行、跨国药企从事AI制药相关工作。“这些经历让我能够从科研、产业、商业三个维度去理解AI制药如何创造实际价值。”杨冠雅向36氪表示，从创办昂心之初，她便希望将生成式AI、物理建模及实验验证结合起来，以此进行较为复杂的分子设计，最终把药推到临床以及上市。 昂心深耕的口服环肽，是今年创新药领域颇为热门的细分赛道。据国金证券7月研报，今年以来全球环肽领域BD交易总额已达6<br>原文：<a href="https://36kr.com/p/4097338439418881?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4097338439418881?f=rss</a></blockquote>
+      <p><strong>2. AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-12-06 08:38 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。 声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法中存在漏洞。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。 Anthropic 和 OpenAI 立即将这些问题报告给了美国政府，此后一直与他们密切合作，并就哪些信息需要公开以及何时公开进行了深入讨论，同时强调必须谨慎且迅速地采取行动。美国政府在 12 月 2 日的公告中提到了这些发现。 两家公司在声明中表示，强烈支持美国政府提出的加快转向后量子密码学的呼吁。新的标准基于不同的数学原理，因此不会存在相同的弱点。 声明还提到，这些弱点与 Anthropic 公司最近关<br>原文：<a href="http://www.geekpark.net/news/374941" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/374941</a></blockquote>
+      <p><strong>3. Personal Agent：AI2C 的下一场豪赌</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-08 15:45 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：1994 年，MIT 媒体实验室的研究者 Pattie Maes 就设想过一种软件，它能够学习用户的习惯，主动筛选信息、管理邮件、安排会议，甚至替用户完成日常操作。 三十多年后，这个设想成为科技巨头争相布局的产品方向。 2026 年初，OpenClaw 在开发者社区爆火，很多人第一次直观感受到AI 不只能回答问题，还可以连接各种工具，操作电脑，持续替自己处理事务。 至此，Personal Agent（个人智能体，以下简称 PA）正式从极客群体走向大众视野。 随后，大厂和创业公司迅速跟进。 2 月，OpenClaw 创始人 Peter Steinberger 加入 OpenAI，参与下一代个人 Agent 的研发； 5 月，Google 发布PA产品 Gemini Spark（后更名 Gemini Tasks）； 8-9 月，xAI、Meta、OpenAI 相继推出 Grok Bot、Muse 和 Dots。 海外创业公司也加速入场，其中，通用型 PA 公司 Instinct 上线仅三周，用户就超过了 10 万，9 月，该公司官宣完成 10 亿美元 C 轮融资后，估值直接从8月的25亿美<br>原文：<a href="https://36kr.com/p/4102959453767424?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4102959453767424?f=rss</a></blockquote>
+      <p><strong>4. 社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票</strong></p>
+      <blockquote>来源：少数派 ｜ 时间：2026-12-08 17:00 ｜ 质量：一手来源、原创/独家<br>摘要：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文<br>原文：<a href="https://sspai.com/post/120201" target="_blank" rel="noopener noreferrer">https://sspai.com/post/120201</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. Joint statement from OpenAI and Anthropic on recent advances in cryptography</strong></p>
+      <blockquote>来源：OpenAI News ｜ 时间：2026-12-05 17:00 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.<br>原文：<a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener noreferrer">https://openai.com/index/joint-statement-recent-advances-cryptography</a></blockquote>
+      <p><strong>2. 阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-08 10:51 ｜ 质量：一手来源、原创/独家 ｜ AI 类型：官方发布<br>摘要：45秒直出、70个全模态参考<br>原文：<a href="https://www.qbitai.com/2026/12/515917.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/515917.html</a></blockquote>
+      <p><strong>3. Could AI be used to predict pregnancy complications?</strong></p>
+      <blockquote>来源：MIT News - Artificial Intelligence ｜ 时间：2026-12-04 06:00 ｜ 质量：机构来源、深度内容、数据驱动 ｜ AI 类型：产品应用<br>摘要：Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.<br>原文：<a href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203" target="_blank" rel="noopener noreferrer">https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203</a></blockquote>
+      <p><strong>4. 芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-08 16:12 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：守护从终端到边缘的核心数据资产<br>原文：<a href="https://www.qbitai.com/2026/12/515980.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/515980.html</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Help Prevent Your Child from Going Missing: Safety Tips from the AAP</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-06 02:48 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Academy of Pediatrics Related MedlinePlus Pages: Child Safety<br>原文：<a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx</a></blockquote>
+      <p><strong>2. Manage Flood-Related Distress by Building Resilience</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-04 02:40 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Psychological Association Related MedlinePlus Pages: Floods<br>原文：<a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm</a></blockquote>
+      <p><strong>3. Listen to the Latest ‘KFF Health News Minute’</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-03 18:00 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：The &quot;KFF Health News Minute&quot; brings original healthcare and health policy reporting from our newsroom to the airwaves each week.<br>原文：<a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/</a></blockquote>
+      <p><strong>4. Getting Health Advice From Influencers? Here’s How You Know Who To Trust</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-08 18:00 ｜ 质量：常规资讯 ｜ 证据：媒体报道<br>摘要：Health and wellness content is everywhere these days. How do you know what advice is worth following? The HealthQ team has tips for doing an influencer vibe check.<br>原文：<a href="https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>huxiu_zh: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Max retries exceeded with url: /rss/0.xml (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://photos.caixin.com/2026-12-08/102513200.html" target="_blank" rel="noopener noreferrer">图集｜纳斯达克等多家交易所启动1周5天23小时交易时段</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-08 14:15</span>
+        </li>
+        <li>
+          <a href="https://opinion.caixin.com/2026-12-08/102513168.html" target="_blank" rel="noopener noreferrer">专家调查：能源安全正成为中国能源转型的新动力</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-08 13:33</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4097338439418881?f=rss" target="_blank" rel="noopener noreferrer">与翰森制药达成最高3.17亿元合作，「昂心生物」累计完成数千万美元融资｜36氪首发</a>
+          <span class="source-meta">36氪 · 2026-12-08 13:08</span>
+        </li>
+        <li>
+          <a href="https://opinion.caixin.com/2026-12-08/102513268.html" target="_blank" rel="noopener noreferrer">狭长国土上的山海与经贸新机｜智利考察随笔</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-08 17:15</span>
+        </li>
+        <li>
+          <a href="https://mini.caixin.com/2026-12-08/102513101.html" target="_blank" rel="noopener noreferrer">刘家峡水库：黄河上游水利工程的里程碑｜黄河两岸⑮</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-08 12:52</span>
+        </li>
+        <li>
+          <a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener noreferrer">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a>
+          <span class="source-meta">OpenAI News · 2026-12-05 17:00</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/374941" target="_blank" rel="noopener noreferrer">AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元</a>
+          <span class="source-meta">极客公园 · 2026-12-06 08:38</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4102959453767424?f=rss" target="_blank" rel="noopener noreferrer">Personal Agent：AI2C 的下一场豪赌</a>
+          <span class="source-meta">36氪 · 2026-12-08 15:45</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/515917.html" target="_blank" rel="noopener noreferrer">阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</a>
+          <span class="source-meta">量子位 · 2026-12-08 10:51</span>
+        </li>
+        <li>
+          <a href="https://sspai.com/post/120201" target="_blank" rel="noopener noreferrer">社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票</a>
+          <span class="source-meta">少数派 · 2026-12-08 17:00</span>
+        </li>
+        <li>
+          <a href="https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203" target="_blank" rel="noopener noreferrer">Could AI be used to predict pregnancy complications?</a>
+          <span class="source-meta">MIT News - Artificial Intelligence · 2026-12-04 06:00</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/515980.html" target="_blank" rel="noopener noreferrer">芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件</a>
+          <span class="source-meta">量子位 · 2026-12-08 16:12</span>
+        </li>
+        <li>
+          <a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">Help Prevent Your Child from Going Missing: Safety Tips from the AAP</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-06 02:48</span>
+        </li>
+        <li>
+          <a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">Manage Flood-Related Distress by Building Resilience</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-04 02:40</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">Listen to the Latest ‘KFF Health News Minute’</a>
+          <span class="source-meta">KFF Health News · 2026-12-03 18:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/health-industry/healthq-influencers-wellness-advice-risks-social-media-instagram-tiktok/" target="_blank" rel="noopener noreferrer">Getting Health Advice From Influencers? Here’s How You Know Who To Trust</a>
+          <span class="source-meta">KFF Health News · 2026-12-08 18:00</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
