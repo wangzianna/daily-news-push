@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.12 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-12 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>前沿 AI 能力已超出对外发布范围，厂商开始采用“分级发布”控制开放程度。</strong> MiniMax 将内部模型 MIM 定向开放给科研机构，并披露在密码学基准 CryptanalysisBench 上解出 55 个此前无公开解的国际挑战实例，部分数学难题求解速度最高提升超 4 万倍；M4 只对公众开放经过评估的部分能力。结合 Mozilla 用 GPT-6 Cyber 在三周内找出 146 个 Firefox 漏洞（其中 17 个高危），可以判断：模型能力竞争正从“跑分”转向“实战发现”，安全与科研成为最先被验证的两个场景。（量子位／OpenAI，均为官方发布）</li>
+        <li><strong>科创板“造假即退＋先行赔付”进一步成为常规做法。</strong> 晶华微上市四年即因 IPO 欺诈发行面临强制退市，8000 余户股东及摩根士丹利国际、摩根大通证券、瑞银、美林等外资流通股东或被卷入，先行赔付已启动。影响：注册制下的追责不再止于发行人，打新与二级持仓的尽调责任被显性化，外资通过一级半市场参与 A 股的风险敞口需要重新定价。（财新）</li>
+        <li><strong>东南亚算力扩张受电力与出口管制两方面约束。</strong> 泰国拟在东部经济走廊划设数据中心专属区域，配套约 5GW 清洁能源并推动直购电，储备项目容量达 8.7GW；2025 年牌照申请 26 个接近此前十年总和，投资额近 1000 亿元人民币，投资方主要来自中、美、新加坡。判断：算力出海的机会主要来自电力与土地要素，真正的瓶颈在先进芯片采购与跨境服务合规。（财新）</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>欧洲的问题已经变为“能否执行”，不再只是“方向是否正确”。</strong> 德国同时承受移民社会摩擦、特朗普单边主义对北约框架的侵蚀、俄乌战争切断廉价能源、中国电动车冲击汽车业四重压力，舆论焦点转向《德拉吉报告》的落地资源与资金动员能力。对中企而言，欧洲市场准入与产业政策的谈判弹性在收窄，但执行力缺口也意味着本地化合作空间。（财新）</li>
+        <li><strong>低空经济从“概念展示”转向“整机规模化”。</strong> 珠海航展首次形成“一展三区”，室内展览面积近 15 万平方米，近 50 个国家和地区、超 1100 家企业、超 3000 件展品，约 10% 为首展首秀；eVTOL 集中布展于 12 号馆，厂商普遍以 1:1 全尺寸展机供人进舱体验，飞行器尺寸明显变大。（36氪；仅获取到摘要，全文未抓取）</li>
+        <li><strong>硬件销售进一步金融化与信用化。</strong> 苹果推出托管式分期购 iPhone 机制，逾期未还款将限制手机功能，硬件交付与信用风控合并为产品能力。判断：终端厂商正把“设备使用权”而非“所有权”作为风控对象，这类机制对新兴市场的渗透率提升可能快于对客单价的提升。（36氪；仅获取到摘要，全文未抓取）</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>安全研究的工作流程被 agent 重构，人负责最终定责。</strong> Mozilla 围绕 GPT-6 Cyber 搭建 agentic workflow：先巡检 Firefox 代码，再用自家 fuzzing 工具验证疑似漏洞，最后产出可复现测试用例与修复建议；人工负责证据评估、编写最终补丁和二审合并。三周 146 个 bug，使 2026 年安全项目发现并修复的漏洞量约为 2025 年的 8 倍。（OpenAI，官方发布）</li>
+        <li><strong>物理 AI 的瓶颈转移到架构分层，不再是单一模型。</strong> OmAI 联汇赵天成提出 System 2（约 0.1Hz 慢思考）／System 1（1Hz 以上快决策）／System 0（100Hz 以上实时执行）三层大脑，并以“Model × Harness”实现跨本体“一脑多形”；已在全自主飞行器、机器人、机器狗、可穿戴落地，现场演示无人机自主搜索—定位—多机协同救援闭环。（量子位，官方发布）</li>
+        <li><strong>内部模型的能力披露方式正在变化。</strong> MiniMax 将 MIM 的推理轨迹、技术报告与验证代码放上 GitHub 供学界检视，但内测未限定研究领域，目前公开成果集中于密码学。这意味着“能力超预期”的说法要由第三方可复现性来支撑，安全评估正在成为模型发布流程的固定环节。（量子位，官方发布）</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>智能眼镜的形态共识尚未形成，头部厂商转向小幅增加能力。</strong> 小米 AI 眼镜 Pro 几乎沿用初代外观、仍不加屏，重点放在让眼镜“看懂世界”；背景是 IDC 数据：2026 年 Q2 中国智能眼镜出货量同比下滑 8.0%，首次负增长，厂商分化为“加显示”“守音频”“做减法”三条路线。判断：行业进入冷静期后，差异化压力从硬件规格转向感知能力与佩戴体验。（极客公园，官方发布）</li>
+        <li><strong>工程设计正在被改写为“可调用的技能”。</strong> 玛自达与 OpenAI 合作，把设计与仿真规范写进 Codex skills，由 Astra 在 Siemens NX 中自主探索碰撞吸能盒（crash can）形状、用 HyperMesh 划网格并跑碰撞仿真，目标是在传递峰值力受限下最大化吸能。判断：agent 已能进入强约束的工业设计空间做自主探索，工程师角色前移到问题定义与结果验收。（OpenAI，官方发布）</li>
+        <li><strong>可穿戴设备的差异主要体现在对数据的解读上，而非传感器。</strong> 拆解显示四类基础传感器（光学、电极、温度、加速度计）产出原始信号，睡眠分期、恢复得分、卡路里等均依赖算法；同一批数据在不同品牌处会得出不同结论与劝导话术。判断：硬件测量精度趋同后，产品竞争转向叙事与干预设计，用户需区分“测量值”与“解读值”。（少数派；健康证据类型：个人经验，基于作者自用与产品调查，非临床研究）</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>换届后追责仍会继续。</strong> 卸任江西省委常委、宣传部长不足月的卢小青被查，为 2026 年下半年换届省份中首名被查的卸任省级党委常委；全年中管干部落马已达 64 名。信号：人事更替不会让责任豁免。（财新）</li>
+        <li><strong>平台反诈责任正被压实到具体企业。</strong> 上海市通信管理局就反诈主体责任落实不力、涉诈风险外溢约谈哔哩哔哩并责令限期整改。判断：内容平台的合规成本从内容审核扩展到诈骗治理的效果考核。（36氪；仅获取到摘要，全文未抓取）</li>
+        <li><strong>政策的摩擦成本常大于政策本身。</strong> 首个执行 Medicaid 工作要求（work requirements）的州，导致保障流失的主因是文书流程，与实际工作要求无关；部分医生流失的州则尝试以限制医疗事故诉讼来留住 OB-GYN。信号：福利与人才政策的落地效果，取决于行政界面设计。（KFF Health News；健康证据类型：政策报告）</li>
+      </ul>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 9167，输出 3880，总计 13047</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>economy</h3>
+      <p><strong>1. 卸任江西省委常委不足月 58岁女高官卢小青落马</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-12 17:51 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家 ｜ 降权：公关稿<br>摘要：长期任职江中制药，中共二十大前转岗江西国资委，此后四年先后担任江西副省长、省委常委、宣传部长，今年11月到龄卸任 【财新网】 2026年11月卸任江西省委常委、宣传部部长的女高官卢小青，仕途终结。12月12日，中央纪委国家监委网站发布消息称，卢小青涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。据财新统计，卢小青由此成为2026年下半年换届省份中首名被查的卸任省级党委常委。 据《江西日报》报道，11月22日上午，江西十六次党代会闭幕。当日上午9时，大会举行全体代表会议。作为大会主席团常务委员会成员的卢小青，在主席台前排就座。 至此，2026年中央纪委国家监委已公布64名中管干部落马的消息，此前63人分别是： 田学斌 、 李旭 、 顾军 、 张建龙 、 杨宏勇 、 包惠 、 孙绍骋 、 王祥喜 、 连辑 、 肖杰 、 徐一丁 、 易炼红 、 韩嵩 、 雷思维 、 胡衡华 、 周亮 、 郭永航 、 岳普煜 、 马兴瑞 、 王文灵 、 姚玉舟 、 丁业现 、 罗蔺 、 费高云 、 王晓东 、 徐留平 、 李伟 、 王益华 、 黎晓宏 、 魏小东 、 陈宇剑 、 俞小平 、 姜<br>原文：<a href="https://china.caixin.com/2026-12-12/102514852.html" target="_blank" rel="noopener noreferrer">https://china.caixin.com/2026-12-12/102514852.html</a></blockquote>
+      <p><strong>2. 大西洋观察｜从柏林到布鲁塞尔：处于十字路口的欧洲</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-12 12:11 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：欧洲现有的机制体制是否符合时代所需？如何执行《德拉吉报告》中给出的转型方向？以及欧盟及其成员国能否动员执行所需的资源和资金支持？ 【财新网】 对欧盟双发动机之一的德国而言，从2015年仍属于默克尔时期的移民危机开始，到大西洋对岸特朗普的两次总统任期，再到近年来以中国电动汽车新势力崛起为代表的产业革新，以及2022年至今未见终局的俄乌战争……这十年，堪称“冷战”结束后，德国经历的最完美风暴。 大规模接纳中东裔移民造成的社会经济摩擦、特朗普单边主义对以北约为代表的“战后”大西洋体制的内在破坏，俄乌战争切断德国生产生活长期依赖的廉价和稳定的能源供应，产业革新对包括德国工业“王冠”——汽车产业在内的冲击，从内至外，都在不断侵蚀蚕食德国从“战后”废墟成长成欧洲最大、世界第三大经济体的基础。<br>原文：<a href="https://international.caixin.com/2026-12-12/102514734.html" target="_blank" rel="noopener noreferrer">https://international.caixin.com/2026-12-12/102514734.html</a></blockquote>
+      <p><strong>3. 科创板再现欺诈发行、多家外资机构中招 晶华微造假案启动先行赔付</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-12 20:58 ｜ 质量：一手来源、深度内容、数据驱动 ｜ 降权：公关稿<br>摘要：晶华微共有逾8000户股东，前十大流通股东中以外资机构为主，包括摩根士丹利国际、摩根大通证券、瑞银集团、美林国际等 【财新网】 2022年7月才登陆科创板的杭州晶华微电子股份有限公司（688130.SH，下称“晶华微”） 晶华微，上市四年就因IPO欺诈发行将面临强制退市。8000余名个人投资者及多家外资机构股东被卷入其中，相关先行赔付安排也已启动。 12月11日晚间，中国证监会发布消息称，近日已对晶华微财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关发行及定期报告文件存在虚增收入、利润等情形，涉嫌欺诈发行及信息披露违法违规。<br>原文：<a href="https://finance.caixin.com/2026-12-12/102514892.html" target="_blank" rel="noopener noreferrer">https://finance.caixin.com/2026-12-12/102514892.html</a></blockquote>
+      <p><strong>4. 泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-12 21:21 ｜ 质量：一手来源、数据驱动<br>摘要：泰国拟通过开发清洁能源、推动直接购电解决供电难题，但先进芯片采购及跨境算力服务仍面临美国出口管制 【财新网】 东南亚数据中心投资面临美国先进芯片出口管制收紧、电力供应紧张等限制，泰国仍在寻求扩大数据中心投资。12月11日，泰国东部经济走廊办公室（EECO）代表Samita Temphoemphoon在北京举行的中国IDC产业年度大典上表示，泰国计划在东部经济走廊划定专门区域，集中建设数据中心，配套开发约5吉瓦（GW）清洁能源，并推动独立发电、直接购电等机制。 据Samita Temphoemphoon介绍，目前泰国共有57个数据中心，数量在东盟国家中排名第四，储备项目容量达8.7吉瓦。2025年，泰国数据中心牌照申请数量达26个，接近此前十年的总和，投资额近1000亿元人民币，外资项目占比较高，投资者主要来自中国、美国和新加坡。<br>原文：<a href="https://www.caixin.com/2026-12-12/102514899.html" target="_blank" rel="noopener noreferrer">https://www.caixin.com/2026-12-12/102514899.html</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</strong></p>
+      <blockquote>来源：OpenAI News ｜ 时间：2026-12-11 08:00 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.<br>原文：<a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">https://openai.com/business/customer-stories/mozilla-firefox-security</a></blockquote>
+      <p><strong>2. MiniMax还有高手！内部模型MIM，今起向科研机构分级开放</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-11 18:59 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：“部分前沿研究能力超出预期”<br>原文：<a href="https://www.qbitai.com/2026/12/516558.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/516558.html</a></blockquote>
+      <p><strong>3. OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-11 09:35 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：通用智能正在从屏幕走向物理世界<br>原文：<a href="https://www.qbitai.com/2026/12/516452.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/516452.html</a></blockquote>
+      <p><strong>4. How Mazda and OpenAI are rethinking automotive design with Astra</strong></p>
+      <blockquote>来源：OpenAI News ｜ 时间：2026-12-10 00:00 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.<br>原文：<a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener noreferrer">https://openai.com/index/mazda-openai-automotive-design-astra</a></blockquote>
+      <h3>product_tech</h3>
+      <p><strong>1. 爆款沉淀一年半后，小米眼镜想帮 AI 看清你</strong></p>
+      <blockquote>来源：极客公园 ｜ 时间：2026-12-12 00:37 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。 按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。 但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米 AI 眼镜业务的李创奇接受极客公园采访时表示，给初代打 60 分「是一个非常客观的描述」；他还说这个市场需要三年才可能成熟，到那时或许能做出七八十分的产品。 如今已经过去了一年半，小米 AI 眼镜 Pro 正式发布，中国智能眼镜市场也迎来了冷静期。 IDC 今年 9 月的数据显示，第二季度中国智能眼镜出货量同比下滑 8.0%，市场「首次出现负增长」。整个市场陷入了叫好不叫座的局面。 面对这种情况，行业内现存的智能眼镜玩家都在各自寻找出路：有人在带显示功能的路线上更进一步，推出更轻便时尚的款式，乃至全彩版本；也有人坚持在音频眼镜这个细分赛道深度耕耘下去；还有同行已经开始做减法，大眼橙推出的 AI 听记眼镜 Q1 舍弃了视频拍摄和显示功能<br>原文：<a href="http://www.geekpark.net/news/375290" target="_blank" rel="noopener noreferrer">http://www.geekpark.net/news/375290</a></blockquote>
+      <p><strong>2. 如何看待可穿戴设备给出的健康建议？</strong></p>
+      <blockquote>来源：少数派 ｜ 时间：2026-12-12 15:53 ｜ 质量：一手来源、数据驱动 ｜ 证据：个人经验<br>摘要：自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。<br>原文：<a href="https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices" target="_blank" rel="noopener noreferrer">https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices</a></blockquote>
+      <p><strong>3. 9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-12 09:13 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责 财政部拟于12月18日续发1100亿元3年期附息国债 一年两针长效HIV预防药国内获批 TOP 3大新闻 特朗普签令：拟对严重暴力罪行未成年嫌犯按成人起诉 当地时间12月10日，特朗普签署行政令，建立打击暴力犯罪国家协议，要求美国司法部起草州级立法范本，推动各州司法改革。改革方向包含对犯下严重暴力罪行的未成年人按成年人标准提起刑事诉讼，对校园暴力涉事学生予以开除；联邦将优先向落实改革的州提供资金、执法人力以及培训支持。该行政令为框架指引，相关法律落地仍需要各州议会推进立法。（央视新闻） 上海市通信管理局就电信网络诈骗问题约谈哔哩哔哩平台 近期，针对哔哩哔哩平台反诈主体责任落实不力、涉诈风险持续外溢的突出问题，上海市通信管理局依据《反电信网络诈骗法》《网络安全法》《数据安全法》等规定，对平台开展现场检查，并会同上海市公安局反诈中心约谈平台相关负责人，责令平台限期整改。 约谈中，上海市通信管<br>原文：<a href="https://36kr.com/p/4108550207473416?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4108550207473416?f=rss</a></blockquote>
+      <p><strong>4. 「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-11 17:12 ｜ 质量：一手来源、数据驱动<br>摘要：今年的珠海航展，多少有点“费腿”。 12月7日，第十六届中国国际航空航天博览会在珠海国际航展中心开幕。本届航展主展区展馆增至14个，室内展览面积近15万平方米。同时设置莲洲无人装备展示区、高栏港海上装备展示区，首次形成“一展三区”的整体布局。 官方数据显示，本届航展吸引来自近50个国家和地区的超1100家企业，参展装备超过3000件， 其中约10%为首展、首秀。 展馆多、展品密，想在一两天内看完，基本不可能。 这里既有歼-20A、运-20B等首次亮相的新装备，也有 eVTOL、无人机、商业火箭和卫星集中列阵。 开幕后的几天里，我们穿行低空经济、商业航天主展区，边走边看、边逛边问。 接下来，多图预警！欢迎跟着36氪未来产业，一起云“暴走”、云探展—— 虽然大多还不能飞，但不耽误飞行器“做大” 本届航展，低空经济有了更集中的连片展示空间：12号馆集中展示eVTOL整机，13号馆则涵盖无人机及配套系统。现场热度不减，整机厂商大多把1:1全尺寸展机搬到现场，不少中外观众排队进舱，提前体验一把“空中出行”。 在展馆里走一圈，最直观的变化是，飞行器正在“变大”。 前几年，低空展厅里的eVTOL还以<br>原文：<a href="https://36kr.com/p/4107572667647490?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4107572667647490?f=rss</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Listen to the Latest ‘KFF Health News Minute’</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-10 18:00 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：The &quot;KFF Health News Minute&quot; brings original healthcare and health policy reporting from our newsroom to the airwaves each week.<br>原文：<a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/</a></blockquote>
+      <p><strong>2. Help Prevent Your Child from Going Missing: Safety Tips from the AAP</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-06 02:48 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Academy of Pediatrics Related MedlinePlus Pages: Child Safety<br>原文：<a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx</a></blockquote>
+      <p><strong>3. Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-12 18:00 ｜ 质量：常规资讯 ｜ 证据：研究论文<br>摘要：KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.<br>原文：<a href="https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/</a></blockquote>
+      <p><strong>4. Manage Flood-Related Distress by Building Resilience</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-04 02:40 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Psychological Association Related MedlinePlus Pages: Floods<br>原文：<a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 404 Client Error: Not Found for url: <a href="https://www.deeplearning.ai/the-batch/feed" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed</a></li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>huxiu_zh: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Max retries exceeded with url: /rss/0.xml (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://china.caixin.com/2026-12-12/102514852.html" target="_blank" rel="noopener noreferrer">卸任江西省委常委不足月 58岁女高官卢小青落马</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-12 17:51</span>
+        </li>
+        <li>
+          <a href="https://international.caixin.com/2026-12-12/102514734.html" target="_blank" rel="noopener noreferrer">大西洋观察｜从柏林到布鲁塞尔：处于十字路口的欧洲</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-12 12:11</span>
+        </li>
+        <li>
+          <a href="https://finance.caixin.com/2026-12-12/102514892.html" target="_blank" rel="noopener noreferrer">科创板再现欺诈发行、多家外资机构中招 晶华微造假案启动先行赔付</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-12 20:58</span>
+        </li>
+        <li>
+          <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a>
+          <span class="source-meta">OpenAI News · 2026-12-11 08:00</span>
+        </li>
+        <li>
+          <a href="http://www.geekpark.net/news/375290" target="_blank" rel="noopener noreferrer">爆款沉淀一年半后，小米眼镜想帮 AI 看清你</a>
+          <span class="source-meta">极客公园 · 2026-12-12 00:37</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/516558.html" target="_blank" rel="noopener noreferrer">MiniMax还有高手！内部模型MIM，今起向科研机构分级开放</a>
+          <span class="source-meta">量子位 · 2026-12-11 18:59</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/516452.html" target="_blank" rel="noopener noreferrer">OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027</a>
+          <span class="source-meta">量子位 · 2026-12-11 09:35</span>
+        </li>
+        <li>
+          <a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noopener noreferrer">How Mazda and OpenAI are rethinking automotive design with Astra</a>
+          <span class="source-meta">OpenAI News · 2026-12-10 00:00</span>
+        </li>
+        <li>
+          <a href="https://www.caixin.com/2026-12-12/102514899.html" target="_blank" rel="noopener noreferrer">泰国拟划定数据中心专属区域 储备项目容量达8.7吉瓦</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-12 21:21</span>
+        </li>
+        <li>
+          <a href="https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices" target="_blank" rel="noopener noreferrer">如何看待可穿戴设备给出的健康建议？</a>
+          <span class="source-meta">少数派 · 2026-12-12 15:53</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4108550207473416?f=rss" target="_blank" rel="noopener noreferrer">9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈</a>
+          <span class="source-meta">36氪 · 2026-12-12 09:13</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4107572667647490?f=rss" target="_blank" rel="noopener noreferrer">「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展</a>
+          <span class="source-meta">36氪 · 2026-12-11 17:12</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">Listen to the Latest ‘KFF Health News Minute’</a>
+          <span class="source-meta">KFF Health News · 2026-12-10 18:00</span>
+        </li>
+        <li>
+          <a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">Help Prevent Your Child from Going Missing: Safety Tips from the AAP</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-06 02:48</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/" target="_blank" rel="noopener noreferrer">Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit</a>
+          <span class="source-meta">KFF Health News · 2026-12-12 18:00</span>
+        </li>
+        <li>
+          <a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">Manage Flood-Related Distress by Building Resilience</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-04 02:40</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
