@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.21 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-21 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>Anthropic 把安全限制延伸到 LLM 预训练研究，引发业界集体反弹</strong>：Anthropic 将从下一代 Opus 起拦截用户使用 Claude 开展大语言模型预训练相关研究（覆盖预训练数据、分词器、模型架构、优化器、规模扩展），触发后会自动回退到旧版模型；同时放缓公开模型在 AI 研发方面的能力提升，将其维持在 Opus 5.5 附近，并将下一次重大预训练推迟至少六周。但内部研发模型不受限，马斯克、Yann LeCun、Tim Sweeney、Hugging Face CEO 等公开批评此举是借安全名义压制竞争者。判断：模型能力管制正从芯片出口延伸到“工具使用权限”，外部团队的预训练探索成本会被系统性抬高，且可能形成先例。（少数派、量子位｜内容类型：官方发布 + 公开评论）</li>
+      </ul>
+      <ul>
+        <li><strong>阿里云：Agent 让“算力”变成可计价的行动</strong>：刘伟光在拜访近 200 家客户后提出“算力变成生产力，Token 变成 Action”；财报显示 2027 财年 Q2 AI 云与算力服务收入 609.73 亿元、同比 +53%，AI 相关产品收入 179.18 亿元、连续 13 个季度三位数同比增长，IaaS、PaaS、存储、网络增速回到 2018 年之前的水平，MaaS 爆发是主因。判断：云的增长逻辑正从“卖算力”转向“卖 token 与执行结果”。（36氪｜内容类型：官方发布/公关稿，仅摘要、未获取到全文）</li>
+      </ul>
+      <ul>
+        <li><strong>存储紧缺与 AI 资本开支质疑同时升温</strong>：美光 CEO 称数据中心存储芯片需求超预期，未来两年 DRAM 供不应求，2027 年 HBM 市场规模将接近 2000 亿美元；同期阿波罗首席经济学家警告市场对 AI 数据中心投资前景过于乐观、美联储应更关注增长下行风险。判断：供给紧缺的乐观叙事与对投资回报的质疑并存，2027 年 HBM 缺口是最关键的验证点。（财新｜两条均仅摘要、未获取到全文）</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>香港券商客户账户“被交易”，至少三家券商本月披露安全事故</strong>：鸿昇证券怀疑其系统遭未经授权的第三方入侵，个别客户账户出现非本人授权交易；12 月 17 日的交易将于 12 月 21 日按 T+2 交割。公司已向香港证监会、港交所及警方通报，并呼吁暂缓交割、冻结账户，以及查明是否属入侵后再取消交易；香港证监会表示已要求券商审查并举报可疑交易、采取适当措施保障款项。12 月以来，除鸿昇证券外，盈立证券、第一上海证券也披露了网络安全事故。判断：下单权限与交收窗口成为攻击面，跨机构的风险处置机制仍有空档。（财新）</li>
+      </ul>
+      <ul>
+        <li><strong>中通回应“海外直邮”实为青岛发货</strong>：中通停止与涉事 4 家商家合作、暂停涉事网点国际业务、相关国际业务责任人停职并配合调查，对跨境寄递业务开展全面排查。此前有网店宣称“日韩直邮”，货物实际在青岛打包发出，却走完国际单号、揽收与清关的全套流程。判断：履约真实性核验将成平台与快递的新合规项。（36氪/央视新闻，仅摘要）</li>
+      </ul>
+      <ul>
+        <li><strong>电影市场高度依赖单部影片</strong>：第 50 周全国票房 8.86 亿元、环比 +345%，其中《复仇者联盟5》贡献 8 亿元、占 90%，其余影片无一票房破亿元；此前的票房已连续八周低于 2 亿元。《沙丘3》取消中国首映礼。判断：短期票房反弹高度集中在单一 IP，档期结构风险未缓解。（财新）</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>OpenAI 用数据衡量人类 agent 监督</strong>：研究显示，Codex 正在参与“研究测什么、结果怎么解读”的设计决策；剔除批量工作流后，4 月至 11 月 Codex 作出的研究设计决策数增长 16 倍，同期流量增长 8 倍。判断：人类监督的对象正从“操作步骤”转向“决策本身”，“研究者能否识别出 agent 作出的决策”成为新的安全度量。（OpenAI｜内容类型：官方研究发布）</li>
+      </ul>
+      <ul>
+        <li><strong>Google 年度回顾以 agentic era 为主轴</strong>：Google 将 2026 年的前沿进展描述为开启 agentic era，并提及 Gemini Neon、Gemma 4 以及机器人相关研究，强调能力提升不脱离安全与风险缓解。判断：头部厂商的叙事已从“模型能力”转向“agent 落地与责任配套”。（Google AI Blog｜内容类型：官方年度回顾）</li>
+      </ul>
+      <ul>
+        <li><strong>紫东太初为 AI4S 提出“干湿实验闭环”路径</strong>：王金桥认为 AI4S 不应止步于文献与数据处理，而要打通仿真（干实验）与真实实验（湿实验）的端到端闭环，前提是把波、光、场、振动等传感信号及分子、化合物结构转成与语言对齐的 Token；紫东太初 5.0-9B 已将能力延伸至科研空间理解与任务规划，对齐国内 50 多家机器人、机械臂与灵巧手企业的设备能力，并在高能物理、低温光谱、广谱疫苗研发中跑通验证。判断：大模型进入科研的瓶颈从“理解”转向“操控仪器”。（量子位｜内容类型：会议演讲整理/官方发布）</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>3D 体感学娱机拿下 3000 万元天使轮</strong>：深圳实感智能由芯天下技术领投，创始人王行是清华电子系博士；其物理 AI 系统主打“事件级理解”，即不仅识别物体，还要理解人与物体的交互、空间位置关系与物理形态，与 AI 1.0 的目标识别路线划清界限；资金用于第一代产品的海内外销售拓展与迭代。判断：空间感知产品的竞争点从识别精度转向真实三维数据与事件级理解。（36氪｜仅摘要、未获取到全文）</li>
+      </ul>
+      <ul>
+        <li><strong>平台边界同时收紧</strong>：苹果对中国大陆账号换区施加频率限制；iPhone 6s Plus、XS Max 列入停产名单，苹果不再提供维修服务。判断：账号区域切换与老设备服务周期双重收紧，跨区使用和存量设备的迁移成本会明显上升。（少数派、36氪｜仅摘要）</li>
+      </ul>
+      <ul>
+        <li><strong>健康信息产品用循证数据库扩充内容</strong>：MedlinePlus 11 月更新 5 个健康主题、7 项医学检验、15 个遗传学页面，新增 13 个药品信息页；并将 Natural Medicines Comprehensive Database 的 100 页草药与补充剂词条纳入站内。判断：权威健康产品的差异化在于对替代疗法内容做证据化整理，以对抗信息噪声。（MedlinePlus｜证据类型：医学机构）</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>美国卫生政策进入兑现期</strong>：中期选举中承诺扩大 Medicare 福利、儿童医保覆盖至 26 岁、逆转近万亿美元 Medicaid 削减的民主党将掌控国会，但仍需特朗普总统签字才能立法，妥协空间决定实际落地幅度。（KFF Health News｜证据类型：政策报告）</li>
+      </ul>
+      <ul>
+        <li><strong>AI 资产开始进入主流指数定价</strong>：纳斯达克100指数年度调整将于周一生效，Anthropic、通用汽车等 5 家公司获纳入；同日早报也出现 OpenAI 融资受阻的消息。判断：二级市场对 AI 公司的估值锚正在形成，融资环境的分化会被放大。（36氪、少数派｜仅摘要）</li>
+      </ul>
+      <ul>
+        <li><strong>从“默认开放”转向“默认受限”的迹象增多</strong>：谷歌限制未登录用户只能查看前三页搜索结果；Anthropic 收紧外部用于预训练研究的工具权限；1Password 被伪装成面试者的人植入恶意代码，导致数据泄漏。判断：开放检索、模型工具和招聘开发流程这三处同时出现访问控制收紧，安全设计要前置到身份核验环节。（少数派｜仅摘要）</li>
+      </ul>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 7712，输出 5663，总计 13375</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>product_tech</h3>
+      <p><strong>1. 36氪首发丨清华博士做3D体感学娱机，获芯天下领投3000万天使轮融资</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-21 09:41 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家 ｜ AI 类型：官方发布<br>摘要：图源/企业 本文约 2200 字，建议阅读 5 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，空间物理AI感知公司——深圳实感智能科技有限公司（下称&quot;实感智能&quot;）近期已完成3000万元天使轮融资，由国内代码型闪存芯片设计企业芯天下技术股份有限公司领投。本轮资金将主要用于公司第一代产品投向海内外市场的销售拓展、营销体系建设与产品研发迭代，加速产品规模化商业化落地。 实感智能成立于2026年，是一家聚焦物理AI感知基础技术的科技企业。公司创始人兼董事长王行为清华大学电子工程系博士，拥有15年3D视觉与空间AI领域技术研究经验。 当前，实感智能的核心技术是一套基于三维立体空间的物理AI系统。与AI 1.0时代以目标识别为核心不同，公司强调对完整事件的理解——不仅识别物体，还要理解人与物体的交互、物体在空间中的位置关系及其物理形态。 “只有基于三维立体空间的事件级理解，才能让机器真正理解物理世界，进而完成自主判断。”王行称。 在数据层面，王行表示，国内多数公司使用二维数据生成三维内容，缺乏真实空间AI数据，也不具备针对三维数据的AI分析能力。而实感智能的差异化不在于获取三维数据本身，而在于基于三维<br>原文：<a href="https://36kr.com/p/4121318044684292?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4121318044684292?f=rss</a></blockquote>
+      <p><strong>2. 8点1氪丨中通回应“海外直邮”实为青岛发货：配合调查；Anthropic限制下一代Opus模型参与LLM预训练研究；纳斯达克100指数年度调整周一生效</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-21 08:06 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家 ｜ AI 类型：官方发布<br>摘要：今日热点导览 OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响 纳斯达克100指数年度调整周一生效：Anthropic、通用汽车等5家公司获纳入 iPhone 6s Plus、XS Max列入停产名单，苹果不再提供维修服务 明年国家将适当提高城乡居民基础养老金和退休人员基本养老金 TOP 3大新闻 中通快递暂停涉事网点国际业务，全面自查自纠 针对总台报道的部分线上女装店“境外直邮”实为青岛发货的问题，中通当天成立专项组，全面自查自纠，并全力配合相关部门调查，坚决维护消费者合法权益。停止与涉事4商家的全部合作，暂停涉事网点国际业务。相关国际业务责任人停职接受调查。对全部跨境寄递业务开展全量排查，确保业务合法合规。 此前，有知情人士反映，多家热门女装网店宣称“日韩直邮”的商品，实际从山东青岛打包、发出。记者探访发货仓发现，一家标注“韩国直邮店铺”的女装网店，货物以国际件单号开头，显示从韩国寄出，实际却在青岛服装仓发出。一件商品从没离开过青岛仓库，却走完了韩国揽收、货机飞抵、口岸清关的全套流程。（央视新闻） 纳斯达克1<br>原文：<a href="https://36kr.com/p/4121223673303044?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4121223673303044?f=rss</a></blockquote>
+      <p><strong>3. 派早报：Anthropic 宣布扩大 Claude 安全限制</strong></p>
+      <blockquote>来源：少数派 ｜ 时间：2026-12-21 07:11 ｜ 质量：一手来源、深度内容、数据驱动、原创/独家 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文<br>原文：<a href="https://sspai.com/post/121121" target="_blank" rel="noopener noreferrer">https://sspai.com/post/121121</a></blockquote>
+      <p><strong>4. 拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-21 09:35 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：文｜邓咏仪 编辑｜张雨忻 阿里云智能集团资深副总裁、公共云事业部总裁刘伟光以精力充沛、常年奔走在一线而在业界闻名。2026年，他试图寻找一个答案：AI到底在企业中落地有多快、使用深度有多高？ 为此，他拜访了近200家客户——遍布金融、互联网、制造业、科技等千行百业。“2026年，一个最重要的变化是，算力变成生产力，Token变成Action。”在阿里云AI Coding大会上，刘伟光抛出这个观察。 阿里云的不少数据都在说明，Agent浪潮依然势不可挡。阿里11月19日发布的财报显示，2027财年第二季度（2026年7月至9月），AI云与算力服务收入609.73亿元，同比增长53%。同期，阿里AI相关产品收入179.18亿元，连续13个季度三位数同比增长。 MaaS爆发，是收入增长的重要原因。 受Agent影响，IaaS、PaaS、存储、网络等基础云业务的增速，几乎回到了2018年以前让人欣喜的数字。 在AI云这件事上，阿里云的认知曾经经历了几次变化。 2023-2024年，AI云更多是一个概念，指AI和云的结合，云提供算力，客户在上面训模型。后来，阿里云的团队发现，云能做得更多：为模型<br>原文：<a href="https://36kr.com/p/4120781099257859?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4120781099257859?f=rss</a></blockquote>
+      <h3>economy</h3>
+      <p><strong>1. 香港券商疑遭黑客入侵致客户“被交易” 港证监：采取适当措施保障涉事款项</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-21 12:36 ｜ 质量：一手来源、深度内容、原创/独家<br>摘要：12月以来，香港至少有三家券商公开披露网络安全事故，除了鸿昇证券，还包括盈立证券、第一上海证券 【财新网】 香港本地持牌券商鸿昇证券怀疑遭未经授权的第三方入侵系统，个别客户账户因而出现“非本人授权交易”。 按照港股“T+2”交收机制，鸿昇证券客户12月17日“被交易”股票于12月21日正式交割。鸿昇证券表示，已向香港证监会、香港交易所及香港警方通报，呼吁监管及营运机构采取暂缓交割、冻结涉事账户，以及待调查属网络入侵事件后取消涉案交易等措施。 香港证监会接受财新查询指出，就鸿昇证券近日发生网络安全事故，证监会迅速联系相关券商，要求审查及举报可疑交易，并按照相关法律及监管规定，采取适当措施保障有关款项；香港证监会将继续密切监察事态发展，并在有需要时迅速採取行动。不过，香港证监会未具体指出，将具体采取哪些措施保障涉案款项。<br>原文：<a href="https://finance.caixin.com/2026-12-21/102517480.html" target="_blank" rel="noopener noreferrer">https://finance.caixin.com/2026-12-21/102517480.html</a></blockquote>
+      <p><strong>2. 【华尔街原声】美光CEO：数据中心存储芯片需求超预期</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-21 11:00 ｜ 质量：一手来源、数据驱动<br>摘要：预计未来两年DRAM存储芯片将供不应求，2027年HBM市场规模将接近2000亿美元<br>原文：<a href="https://database.caixin.com/2026-12-21/102517444.html" target="_blank" rel="noopener noreferrer">https://database.caixin.com/2026-12-21/102517444.html</a></blockquote>
+      <p><strong>3. 票房｜《复仇者联盟5》口碑翻车 《沙丘3》取消中国首映礼</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-21 10:26 ｜ 质量：一手来源、数据驱动<br>摘要：《复仇者联盟5》首映五天产出8亿元票房，独占九成份额 【财新网】 岁末电影市场等来大片，又突现变数。国家电影专资办数据显示，第50周（12月14日-12月20日），全国电影票房收入8.86亿元，环比提升345%。12月16日上映的《复仇者联盟5》成为带动观影的绝对主力，上周产出8亿元票房，占比90%，其余无一电影票房破亿。 在此之前，由于缺少阵容强大的商业片，电影票房持续低迷，已经连续八周的票房低于2亿元，周末两天票房加总很难破亿。（详见：《财新周刊》2026年第46期特别报道《 影视剧变 》）先于北美上映的《复仇者联盟5》成为10月国庆档结束以来阵容较强、IP受众基础广泛的新片，被放映端寄予厚望。<br>原文：<a href="https://www.caixin.com/2026-12-21/102517420.html" target="_blank" rel="noopener noreferrer">https://www.caixin.com/2026-12-21/102517420.html</a></blockquote>
+      <p><strong>4. 【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-21 10:26 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：市场对AI数据中心投资前景过于乐观，美联储应更加关注经济增长下行风险<br>原文：<a href="https://database.caixin.com/2026-12-21/102517419.html" target="_blank" rel="noopener noreferrer">https://database.caixin.com/2026-12-21/102517419.html</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. 多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-20 17:23 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：科学大模型正在突破人类感知极限<br>原文：<a href="https://www.qbitai.com/2026/12/518027.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/518027.html</a></blockquote>
+      <p><strong>2. A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-20 15:02 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：A社禁止外人用Claude研究预训练，自家模型却不受限<br>原文：<a href="https://www.qbitai.com/2026/12/518018.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/518018.html</a></blockquote>
+      <p><strong>3. Staying in the loop: Measuring human oversight of agent-mediated AI research</strong></p>
+      <blockquote>来源：OpenAI News ｜ 时间：2026-12-18 19:30 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.<br>原文：<a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener noreferrer">https://openai.com/index/human-oversight-of-ai-research</a></blockquote>
+      <p><strong>4. Google’s 2026 year in review: Research breakthroughs for the agentic era</strong></p>
+      <blockquote>来源：Google AI Blog ｜ 时间：2026-12-19 00:00 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.<br>原文：<a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. On Democrats’ To-Do List: Turn Promises Into Health Policy</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-18 18:00 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：Many of the Democrats headed to Congress in January campaigned on improving healthcare availability. How will they use their new power to make good on their promises? Washington health policy reporter Amanda Seitz joined WAMU’s “Health Hub” on Dec. 16 to preview lawmaker and constituent priorities for the 120th Congress.<br>原文：<a href="https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/</a></blockquote>
+      <p><strong>2. The following updates were made to MedlinePlus in November 2026:</strong></p>
+      <blockquote>来源：MedlinePlus - What&#x27;s New ｜ 时间：2026-11-30 13:00 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：The following updates were made to MedlinePlus in November 2026:<br>原文：<a href="https://medlineplus.gov/whatsnew/" target="_blank" rel="noopener noreferrer">https://medlineplus.gov/whatsnew/</a></blockquote>
+      <p><strong>3. Help Prevent Your Child from Going Missing: Safety Tips from the AAP</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-06 02:48 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Academy of Pediatrics Related MedlinePlus Pages: Child Safety<br>原文：<a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx</a></blockquote>
+      <p><strong>4. Manage Flood-Related Distress by Building Resilience</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-04 02:40 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Psychological Association Related MedlinePlus Pages: Floods<br>原文：<a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>geekpark_zh: 403 Client Error: Forbidden for url: <a href="https://www.geekpark.net/rss" target="_blank" rel="noopener noreferrer">https://www.geekpark.net/rss</a></li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>huxiu_zh: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Max retries exceeded with url: /rss/0.xml (Caused by ReadTimeoutError(&quot;HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out. (read timeout=20)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://36kr.com/p/4121318044684292?f=rss" target="_blank" rel="noopener noreferrer">36氪首发丨清华博士做3D体感学娱机，获芯天下领投3000万天使轮融资</a>
+          <span class="source-meta">36氪 · 2026-12-21 09:41</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4121223673303044?f=rss" target="_blank" rel="noopener noreferrer">8点1氪丨中通回应“海外直邮”实为青岛发货：配合调查；Anthropic限制下一代Opus模型参与LLM预训练研究；纳斯达克100指数年度调整周一生效</a>
+          <span class="source-meta">36氪 · 2026-12-21 08:06</span>
+        </li>
+        <li>
+          <a href="https://sspai.com/post/121121" target="_blank" rel="noopener noreferrer">派早报：Anthropic 宣布扩大 Claude 安全限制</a>
+          <span class="source-meta">少数派 · 2026-12-21 07:11</span>
+        </li>
+        <li>
+          <a href="https://finance.caixin.com/2026-12-21/102517480.html" target="_blank" rel="noopener noreferrer">香港券商疑遭黑客入侵致客户“被交易” 港证监：采取适当措施保障涉事款项</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-21 12:36</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4120781099257859?f=rss" target="_blank" rel="noopener noreferrer">拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势</a>
+          <span class="source-meta">36氪 · 2026-12-21 09:35</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/518027.html" target="_blank" rel="noopener noreferrer">多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027</a>
+          <span class="source-meta">量子位 · 2026-12-20 17:23</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/518018.html" target="_blank" rel="noopener noreferrer">A社对外限速对内放行，下一代Opus不许外人用于大模型预训练</a>
+          <span class="source-meta">量子位 · 2026-12-20 15:02</span>
+        </li>
+        <li>
+          <a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener noreferrer">Staying in the loop: Measuring human oversight of agent-mediated AI research</a>
+          <span class="source-meta">OpenAI News · 2026-12-18 19:30</span>
+        </li>
+        <li>
+          <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener noreferrer">Google’s 2026 year in review: Research breakthroughs for the agentic era</a>
+          <span class="source-meta">Google AI Blog · 2026-12-19 00:00</span>
+        </li>
+        <li>
+          <a href="https://database.caixin.com/2026-12-21/102517444.html" target="_blank" rel="noopener noreferrer">【华尔街原声】美光CEO：数据中心存储芯片需求超预期</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-21 11:00</span>
+        </li>
+        <li>
+          <a href="https://www.caixin.com/2026-12-21/102517420.html" target="_blank" rel="noopener noreferrer">票房｜《复仇者联盟5》口碑翻车 《沙丘3》取消中国首映礼</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-21 10:26</span>
+        </li>
+        <li>
+          <a href="https://database.caixin.com/2026-12-21/102517419.html" target="_blank" rel="noopener noreferrer">【华尔街原声】阿波罗首席经济学家：美联储加息是政策失误</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-21 10:26</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/" target="_blank" rel="noopener noreferrer">On Democrats’ To-Do List: Turn Promises Into Health Policy</a>
+          <span class="source-meta">KFF Health News · 2026-12-18 18:00</span>
+        </li>
+        <li>
+          <a href="https://medlineplus.gov/whatsnew/" target="_blank" rel="noopener noreferrer">The following updates were made to MedlinePlus in November 2026:</a>
+          <span class="source-meta">MedlinePlus - What&#x27;s New · 2026-11-30 13:00</span>
+        </li>
+        <li>
+          <a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">Help Prevent Your Child from Going Missing: Safety Tips from the AAP</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-06 02:48</span>
+        </li>
+        <li>
+          <a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">Manage Flood-Related Distress by Building Resilience</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-04 02:40</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
