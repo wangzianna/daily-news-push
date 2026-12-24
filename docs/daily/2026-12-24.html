@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.24 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-24 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ol>
+        <li>Anthropic 公布数百个由 Claude 智能体自主生成、经计算证据层筛选的生物学“猜想”，并投入合计 1 亿美元与外部研究者验证；其中数个已在生化实验中证实预测活性，但尚无一个在活体中验证。判断：AI 的角色开始从“回答问题”转为“提出问题”，真正的瓶颈转移到实验室验证环节。（虎嗅转载 Nature Portfolio，AI内容类型：官方发布）</li>
+        <li>OpenAI 推出 Voyager 计划，面向企业与研究机构提前开放前沿能力，首个开放模型为 GPT-Ada：官方称其在已高度优化的软件上仍取得超出“新一代硬件”预期的改进，并有工程师两天内建成内部在用的 JavaScript 引擎。判断：前沿能力先经少数伙伴迭代、再下沉到公共模型，这条路径正在制度化。（OpenAI News，AI内容类型：官方发布）</li>
+        <li>内存涨价正在重写手机市场结构：Omdia 预计 2026 年全球出货量同比降 13.9%、均价涨 27.5%（历史最大年度涨幅），出货金额反而增 9.8%；Counterpoint 数据显示存储占低端机零部件成本已从 2025Q3 的 20% 升至 54%。判断：低价机型的性价比逻辑被成本结构击穿，配置与体验的取舍必须重算。（虎嗅/经济观察网；该条标签为公关稿，数据请以原报告核对）</li>
+      </ol>
+      <h2>行业动态</h2>
+      <ol>
+        <li>黄仁勋已把英伟达接班人规划写成书面文件，核心不是提前选定 CEO，而是为董事会创造条件在时机成熟时选人，并希望提前一年告知董事会；同批信息显示英伟达 2026 年 AI 投资达 700 亿美元、分析师称 2027 年可能“踩刹车”，12 月 DDR5 现货价下跌 16%。（36氪「8点1氪」，仅有摘要、未获取到全文）</li>
+        <li>合成石英砂值得重看：光伏抢砂潮曾把单晶坩埚内层用砂推高至 34–37 万元/吨，2024 年飓风“海伦妮”使北卡 Spruce Pine 两座矿山同时停摆，而全球约九成超纯石英产自该镇。判断：AI 数据中心高速基板与光伏共用同一供给瓶颈，产地高度集中是硬约束。（财新）</li>
+        <li>36氪研究院联合北京量子院发布《2026 年中国量子科技产业研究报告》：量子计算多路线并行、赛道成熟度分化、技术路线尚未收敛，产业正从实验室单点指标比拼转向工程化迭代、场景验证与商业化探索。（36氪，仅有摘要、未获取到全文；该条标签为公关稿）</li>
+      </ol>
+      <h2>AI / 科技</h2>
+      <ol>
+        <li>百度百舸把大模型训练工程经验复用到具身智能：开源框架 LoongForge 覆盖 50+ 主流模型系列，多款具身模型端到端训练加速最高 4.38 倍；5000 回合评测由 40 余小时压缩至 1.77 小时；数据侧单机 8 卡性能达单卡 7.7 倍、相机位姿恢复 GPU 消耗最高降 43%，已支撑客户日处理超百万视频片段。判断：具身智能的竞争正在从“数据规模”转向“单位数据的模型增益”。（量子位，AI内容类型：官方发布）</li>
+        <li>Google 2026 年度回顾将本年定调为“agentic era”的开端，称前沿进展已改变人们工作、创作与解决问题的路径，并强调不让能力扩张跑在安全与风险缓解之前。（Google AI Blog，AI内容类型：官方发布）</li>
+        <li>面壁智能首届 Tech Day 发布原生全双工全模态智能体模型 MiniCPM-o 5.5 与软硬件一体化的端侧智能生产系统 AgentCPM，明确走“提高单位参数承载的智能、把云端旗舰能力迁移到手机/电脑/汽车”的路线；刘知远认为 AI 将从静态模型走向可持续学习进化的系统，并从扩大参数转向扩大与真实世界的交互。（36氪，AI内容类型：官方发布；仅有摘要、未获取到全文）</li>
+      </ol>
+      <h2>产品设计相关</h2>
+      <ol>
+        <li>端侧路线直接改变交互形态：全双工全模态意味着设备常驻、持续感知与实时双向交互，而 AgentCPM 把“端侧智能生产系统”做成软硬件一体，产品设计的核心指标从参数规模换成单位参数的智能密度与端侧资源预算。（36氪，AI内容类型：官方发布；仅有摘要、未获取到全文）</li>
+        <li>评价标准从“能力演示”转向“任务完成”：36氪启动「2026年度 AI 产品名册」征集，覆盖 AI Agent、AI 编程、智能办公、内容创作、企业级与金融/教育/医疗/制造等行业垂直场景，明确以“能否稳定完成任务、解决实际问题、形成可持续用户价值”为衡量基准，可作为产品自检清单。（36氪，AI内容类型：官方发布/征集；仅有摘要、未获取到全文）</li>
+        <li>个体产能被重新定价：GPT-Ada 让单个工程师两天内产出内部可用的 JavaScript 引擎，提示产品与研发流程的默认假设应从“团队规模”改为“少人可交付”。（OpenAI News，AI内容类型：官方发布）</li>
+      </ol>
+      <h2>值得关注的信号</h2>
+      <ol>
+        <li>健康政策风险被系统性盘点：KFF Health News 对特朗普政府两年间 19 项医疗、公共卫生、环境与营养政策变化逐项做证据评估，预测 HIV 感染率与疫苗可预防疾病上升、部分慢性病治疗延迟、心理与牙科健康恶化。（健康证据类型：媒体报道）</li>
+        <li>健康服务可及性出现多点缺口：KFF Health News Minute 本周报道软饮料征税可降低含糖饮料消费、多地社区未准备好应对痴呆患者的精神卫生需求、部分诊所以“年龄过大”为由限制 IVF、ACA 保费上涨使部分人考虑无保险自担风险。（健康证据类型：政策报告）</li>
+        <li>情感陪伴的产品边界被公开讨论：刘擎《爱以成人》直接回应“AI 也能提供温柔陪伴，爱情还有什么不可替代的价值”，把不可替代性落在两个独立的人相互理解、彼此关怀并共同承担责任上——这是陪伴类 AI 产品价值主张必须面对的反问。（财新）</li>
+      </ol>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 7891，输出 4009，总计 11900</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>economy</h3>
+      <p><strong>1. AI成“我导”，科学家忙不停？Anthropic豪掷1亿美元，验证数百个Claude猜想</strong></p>
+      <blockquote>来源：虎嗅网 ｜ 时间：2026-12-24 12:51 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：本文来自微信公众号： 自然系列 ，作者：Nature Portfolio 这些猜想由AI自主生成，虽然有计算证据的支持，但尚未经过实验验证。 头部AI公司Anthropic公布了几百个生物学“猜想”，这些猜想由一群Claude AI智能体提出，这些智能体被要求在公开的基因组和蛋白质结构数据库中寻找不同寻常的模式。 Anthropic表示，他们称之为“猜想”，是因为这些发现有待验证，但又不是凭空产生的假说——对生物学数据的计算分析以及现有科学文献足以支持这些猜想。其中几个已在生化实验中通过测试，实验结果证实了它们预测的活性，但尚无一个在活体生物中进行过验证。 目前，Anthropic正与外部研究员就其中几个最有意思的猜想展开探索，并提供合计1亿美元的经费，用于进一步的验证工作。 这些猜想可谓五花八门，既有之前未鉴定出的、可以编码新型生物学工具的基因；也有人脑中从未被发现的一个活性基因；还有一种可能存在的蛋白质编码方式：不按通常的3个DNA碱基读取遗传信息，而是按8个乃至16个碱基读取。 研究人员表示，如果这些预测中的一大部分得到实验验证，就能为AI助力科学打开一扇新大门。与其等待研究人员<br>原文：<a href="https://www.huxiu.com/article/4916525.html?f=rss" target="_blank" rel="noopener noreferrer">https://www.huxiu.com/article/4916525.html?f=rss</a></blockquote>
+      <p><strong>2. 卖便宜手机，成了一门“昂贵”的生意</strong></p>
+      <blockquote>来源：虎嗅网 ｜ 时间：2026-12-24 13:24 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：本文来自微信公众号： 经济观察网 ，作者：艾凌馨 内存涨价不仅改变了手机市场的价格结构，也让厂商面临销量、利润和资金周转的多重考验。当硬件升级变得更加昂贵，手机厂商该如何重新衡量配置与使用体验的价值？ 据市场研究机构Omdia于12月10日发布的报告，目前，4GB运行内存加64GB闪存的采购成本合计已超过80美元，比百美元以下智能手机的平均售价还高。 Omdia预计，2026年全球智能手机出货量将同比下降13.9%，平均售价将上涨27.5%，有望创下历史最大年度涨幅。尽管出货量大幅下降，全球智能手机出货金额预计仍将增长9.8%。 但对不少手机厂商而言，成本上涨和需求收缩正在挤压其盈利空间。 手机市场加速分化 随着AI数据中心对存储芯片的需求快速增长，存储厂商将更多产能用于利润较高的服务器存储产品，手机内存供应随之趋紧、价格整体上涨。部分中低端手机使用的旧规格内存也因存储厂商减少相关产品的生产而面临供应压力。 据市场研究机构Counterpoint今年11月发布的报告，存储芯片占低端手机零部件成本的比例，已从2025年第三季度的20%升至54%。低端手机的利润本就有限，厂商很难维持原有售<br>原文：<a href="https://www.huxiu.com/article/4916534.html?f=rss" target="_blank" rel="noopener noreferrer">https://www.huxiu.com/article/4916534.html?f=rss</a></blockquote>
+      <p><strong>3. 在冷亲密时代，一起重新思考爱情｜带着问题去读书</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-24 11:12 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：培养对世界的敏感，练习与世界深刻交往的能力，感受一种生机勃勃的生命状态，爱情绝不是唯一的方式，却是重要的方式之一 【 前记 ：在一个习惯衡量条件、计算得失的时代，我们为什么仍然需要爱情？当婚姻不再是必选项，独自生活越来越便利，AI也能提供温柔的陪伴，爱情还有什么不可替代的价值？《爱以成人》是刘擎写在冷亲密时代的爱情哲学。全书从亲密关系中的真实困惑出发，结合哲学思考、社会分析与心理学研究，重新审视我们熟悉的爱情观念：必须先爱自己，才能爱别人吗？熟悉是否注定带来厌倦？忠诚与自由如何共存？没有走到最后的爱情，是否仍值得珍惜？这本书不传授恋爱秘诀，而是从爱情出发，探讨我们可以怎样生活、成为怎样的人。爱情的价值，不只在于找到一个符合期待的人，更在于两个独立的人如何相互理解、彼此关怀，共同创造一个“我们”。在这个过程中，我们也重新认识自己：学会关心另一个人的生活，为自己的选择承担责任。我们不仅学习怎样与人相爱，也在相爱中成为更丰富、更成熟的人。这便是“爱以成人”。】<br>原文：<a href="https://mini.caixin.com/2026-12-24/102518479.html" target="_blank" rel="noopener noreferrer">https://mini.caixin.com/2026-12-24/102518479.html</a></blockquote>
+      <p><strong>4. 风口散去方见真章：为什么现在值得重看合成石英砂</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-24 11:08 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：三年多的时间里，光伏抢砂潮下的坩埚厂、飓风过后的美国小镇、AI数据中心里的高速基板，从三个方向把同一粒砂推上了舞台 2023年春夏之交，光伏单晶坩埚的内层用砂，从上一轮周期的每吨几万元，猛涨到每吨34万至37万元。 那段时间，我去过几家单晶厂和坩埚厂进行交流。可反常的是，企业家们在饭桌上几乎不谈销售订单，最关心的是下个月还能不能买到砂。 2024年秋，受飓风“海伦妮”的影响，北卡罗来纳州斯普鲁斯派恩小镇上的两座矿山同时停摆了。要知道，当时全球约九成的超纯石英产量出自这个人口不过2000人的镇子。 英国《金融时报》的那篇报道相当冷峻，标题直接用《盛产超纯石英小镇被淹 飓风“海伦妮”扰乱芯片供应链》来作定论。 推荐进入 财新数据库 ，可随时查阅宏观经济、股票债券、公司人物，财经数据尽在掌握。<br>原文：<a href="https://opinion.caixin.com/2026-12-24/102518478.html" target="_blank" rel="noopener noreferrer">https://opinion.caixin.com/2026-12-24/102518478.html</a></blockquote>
+      <h3>product_tech</h3>
+      <p><strong>1. 面壁智能首届Tech Day：端侧AI开始算商业账</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-23 18:22 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进展。 过去几年，大模型行业的竞争主要发生在云端，模型厂商通过扩大参数规模、增加训练算力，不断刷新智能上限。而面壁智能选择了一条不同的技术路线：提高单位参数所承载的智能水平，将云端旗舰模型的能力逐步迁移至手机、电脑、汽车等终端设备。 随着前沿模型在数学、编程和科学研究等领域的能力不断提升，面壁智能开始思考另一个问题：为什么大模型已经具备如此强大的能力，多数人的日常生活却没有因此发生同等程度的改变？ 面壁智能联合创始人、首席科学家刘知远认为，站在2026年与2027年的交汇点上，AI通用能力的悬念已经大幅消解。接下来，AI将从静态模型走向能够持续学习和进化的智能系统，从扩大训练数据和参数规模走向扩大与真实世界的交互，并建立可验证的现实反馈闭环。 在此次活动上，刘知远还将面壁智能的愿景从“AGI for Lives”调整为“AI for Lives”。 “<br>原文：<a href="https://36kr.com/p/4124616297320454?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4124616297320454?f=rss</a></blockquote>
+      <p><strong>2. 36氪AI测评「2026年度AI产品名册」征集启动</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-23 16:27 ｜ 质量：一手来源、深度内容、数据驱动 ｜ 证据：媒体报道 ｜ AI 类型：官方发布<br>摘要：2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。 过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。 与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。 在此背景下， 36氪AI测评正式启动「2026年度AI产品名册」公开征集！ 01 聚焦AI产品创新与应用落地 本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案： 通用AI应用： 涵盖AI Agent、AI编程、智能办公、知识管理、搜索问答等场景。 内容与创作： 涵盖文本、图像、视频、音频生成及多模态创作等场景。 企业级应用： 涵盖智能客服、营销运营、数据分析、研发协作及业务自动化等场景。 行业垂直应用： 重点关注金融、教育、医疗、制造、零售等行业中的AI产品与解决方案。 AI基础能力： 关注大模型、推理服务、开发平台等面向实际应用的产品能力。 无论是AI原生企业，还是通过AI技术推动业<br>原文：<a href="https://36kr.com/p/4124458231222281?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4124458231222281?f=rss</a></blockquote>
+      <p><strong>3. 36氪研究院 | 2026年中国量子科技产业研究报告</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-24 07:38 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：当前，新一轮科技革命与产业变革加速演进，量子科技作为具备颠覆性潜力的前沿方向，已成为全球科技竞争的战略制高点，各国纷纷出台专项规划、持续加大资源投入，抢占技术与产业先机。我国将量子科技纳入“十五五”未来产业前瞻布局，并明确提出推动量子科技等产业成为“新的经济增长点”。从产业进展看，量子计算多路线并行攻关，量子通信网络持续落地，量子精密测量产品加速小型化迭代，产业链配套与自主替代稳步推进；国内量子科技正逐步走出实验室单点指标比拼的阶段，向工程化迭代、场景验证与商业化探索过渡。与此同时，赛道成熟度分化明显，技术路线尚未收敛，供应链自主、标准互通、商业化落地等多重挑战并存。 在此背景下，36氪研究院在对多家头部量子科技企业及产业专家开展深度访谈的基础上，形成《2026年中国量子科技产业研究报告》，并联合北京量子信息科学研究院（简称“北京量子院”）发布。报告系统梳理我国量子科技产业发展脉络与生态格局，深度解析各细分赛道产业链上下游发展动向，同步搭建量子计算企业竞争力评价指标体系、量子科技国资投资机构评价体系，并结合典型企业实践，研判行业未来发展趋势，旨在为行业参与者提供兼具系统性与前瞻性的研究<br>原文：<a href="https://36kr.com/p/4124909538497286?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4124909538497286?f=rss</a></blockquote>
+      <p><strong>4. 8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-24 08:08 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：今日热点导览 OpenAI强制推理研究安全审批，三个月暂停输出41次 12月DDR5现货价格，下跌16% 蔚来公司与宁德时代全面深化战略合作 英伟达2026年AI投资700亿美元，分析师称2027年或踩刹车 燕麦奶网红品牌Oatly 2亿元出售中国业务 TOP3大新闻 黄仁勋着手规划英伟达接班人，正将接班人规划写出文件 英伟达CEO黄仁勋近日接受《No PriorsPod》播客专访，在12月22日的特别节目中，黄仁勋与主持人莎拉·郭与加文·贝克围绕重返英伟达、公司未来发展等话题展开演讲。黄仁勋这次谈到了英伟达的接班人计划。他称这项计划的核心并不是提前选出新一任CEO，而是为董事会创造条件，使其在时机成熟时，能选出最适合领导英伟达10至20年的人选。理想状态下，下一任CEO应该来自英伟达内部，但董事会也应考虑外部候选人。 黄仁勋表示，提前指定接班人会打击管理人员的积极性，那名未来的CEO也会成为众矢之的，破坏管理层的内部平衡。他希望英伟达建立由杰出人才组成的人才库，并希望自己能在离任前一年通知董事会，共同寻找下一任CEO。黄仁勋还透露，他已经将英伟达的接班人规划写成书面文件，并与管理层和<br>原文：<a href="https://36kr.com/p/4125472531452417?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4125472531452417?f=rss</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. Samuel Madden named head of the Department of Electrical Engineering and Computer Science</strong></p>
+      <blockquote>来源：MIT News - Artificial Intelligence ｜ 时间：2026-12-23 22:40 ｜ 质量：机构来源、深度内容、数据驱动 ｜ AI 类型：产品应用<br>摘要：A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.<br>原文：<a href="https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223" target="_blank" rel="noopener noreferrer">https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223</a></blockquote>
+      <p><strong>2. Introducing OpenAI Voyager</strong></p>
+      <blockquote>来源：OpenAI News ｜ 时间：2026-12-21 22:00 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.<br>原文：<a href="https://openai.com/index/voyager" target="_blank" rel="noopener noreferrer">https://openai.com/index/voyager</a></blockquote>
+      <p><strong>3. 面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-23 22:10 ｜ 质量：一手来源、数据驱动 ｜ AI 类型：官方发布<br>摘要：从数据基座到统一训练，让具身模型更快跑起来<br>原文：<a href="https://www.qbitai.com/2026/12/519073.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/519073.html</a></blockquote>
+      <p><strong>4. Google’s 2026 year in review: Research breakthroughs for the agentic era</strong></p>
+      <blockquote>来源：Google AI Blog ｜ 时间：2026-12-19 00:00 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.<br>原文：<a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Listen to the Latest ‘KFF Health News Minute’</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-23 18:01 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：The &quot;KFF Health News Minute&quot; brings original healthcare and health policy reporting from our newsroom to the airwaves each week.<br>原文：<a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/</a></blockquote>
+      <p><strong>2. Taking Stock of the Trump Administration’s Impact on America’s Health</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-23 23:53 ｜ 质量：深度内容 ｜ 证据：媒体报道<br>摘要：Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.<br>原文：<a href="https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/</a></blockquote>
+      <p><strong>3. Ataxia: Diagnosis and Treatment</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 21:52 ｜ 质量：机构来源、深度内容 ｜ 证据：医学机构<br>摘要：Source: Mayo Foundation for Medical Education and Research Related MedlinePlus Pages: Cerebellar Disorders<br>原文：<a href="https://www.mayoclinic.org/diseases-conditions/ataxia/diagnosis-treatment/drc-20355655?p=1" target="_blank" rel="noopener noreferrer">https://www.mayoclinic.org/diseases-conditions/ataxia/diagnosis-treatment/drc-20355655?p=1</a></blockquote>
+      <p><strong>4. Ataxia</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-11-29 21:48 ｜ 质量：机构来源、深度内容 ｜ 证据：医学机构<br>摘要：Source: Mayo Foundation for Medical Education and Research Related MedlinePlus Pages: Cerebellar Disorders<br>原文：<a href="https://www.mayoclinic.org/diseases-conditions/ataxia/symptoms-causes/syc-20355652?p=1" target="_blank" rel="noopener noreferrer">https://www.mayoclinic.org/diseases-conditions/ataxia/symptoms-causes/syc-20355652?p=1</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+        <li>geekpark_zh: 403 Client Error: Forbidden for url: <a href="https://www.geekpark.net/rss" target="_blank" rel="noopener noreferrer">https://www.geekpark.net/rss</a></li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://www.huxiu.com/article/4916525.html?f=rss" target="_blank" rel="noopener noreferrer">AI成“我导”，科学家忙不停？Anthropic豪掷1亿美元，验证数百个Claude猜想</a>
+          <span class="source-meta">虎嗅网 · 2026-12-24 12:51</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4124616297320454?f=rss" target="_blank" rel="noopener noreferrer">面壁智能首届Tech Day：端侧AI开始算商业账</a>
+          <span class="source-meta">36氪 · 2026-12-23 18:22</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4124458231222281?f=rss" target="_blank" rel="noopener noreferrer">36氪AI测评「2026年度AI产品名册」征集启动</a>
+          <span class="source-meta">36氪 · 2026-12-23 16:27</span>
+        </li>
+        <li>
+          <a href="https://www.huxiu.com/article/4916534.html?f=rss" target="_blank" rel="noopener noreferrer">卖便宜手机，成了一门“昂贵”的生意</a>
+          <span class="source-meta">虎嗅网 · 2026-12-24 13:24</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4124909538497286?f=rss" target="_blank" rel="noopener noreferrer">36氪研究院 | 2026年中国量子科技产业研究报告</a>
+          <span class="source-meta">36氪 · 2026-12-24 07:38</span>
+        </li>
+        <li>
+          <a href="https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223" target="_blank" rel="noopener noreferrer">Samuel Madden named head of the Department of Electrical Engineering and Computer Science</a>
+          <span class="source-meta">MIT News - Artificial Intelligence · 2026-12-23 22:40</span>
+        </li>
+        <li>
+          <a href="https://mini.caixin.com/2026-12-24/102518479.html" target="_blank" rel="noopener noreferrer">在冷亲密时代，一起重新思考爱情｜带着问题去读书</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-24 11:12</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4125472531452417?f=rss" target="_blank" rel="noopener noreferrer">8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页</a>
+          <span class="source-meta">36氪 · 2026-12-24 08:08</span>
+        </li>
+        <li>
+          <a href="https://openai.com/index/voyager" target="_blank" rel="noopener noreferrer">Introducing OpenAI Voyager</a>
+          <span class="source-meta">OpenAI News · 2026-12-21 22:00</span>
+        </li>
+        <li>
+          <a href="https://opinion.caixin.com/2026-12-24/102518478.html" target="_blank" rel="noopener noreferrer">风口散去方见真章：为什么现在值得重看合成石英砂</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-24 11:08</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/519073.html" target="_blank" rel="noopener noreferrer">面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来</a>
+          <span class="source-meta">量子位 · 2026-12-23 22:10</span>
+        </li>
+        <li>
+          <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener noreferrer">Google’s 2026 year in review: Research breakthroughs for the agentic era</a>
+          <span class="source-meta">Google AI Blog · 2026-12-19 00:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">Listen to the Latest ‘KFF Health News Minute’</a>
+          <span class="source-meta">KFF Health News · 2026-12-23 18:01</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/" target="_blank" rel="noopener noreferrer">Taking Stock of the Trump Administration’s Impact on America’s Health</a>
+          <span class="source-meta">KFF Health News · 2026-12-23 23:53</span>
+        </li>
+        <li>
+          <a href="https://www.mayoclinic.org/diseases-conditions/ataxia/diagnosis-treatment/drc-20355655?p=1" target="_blank" rel="noopener noreferrer">Ataxia: Diagnosis and Treatment</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 21:52</span>
+        </li>
+        <li>
+          <a href="https://www.mayoclinic.org/diseases-conditions/ataxia/symptoms-causes/syc-20355652?p=1" target="_blank" rel="noopener noreferrer">Ataxia</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-11-29 21:48</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
