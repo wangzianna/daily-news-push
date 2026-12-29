@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.29 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-29 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ul>
+        <li><strong>Token 消耗量成为 AI 产业核心指标，但用量增长不等于收入增长。</strong> 国家数据局数据显示，截至 2026 年 11 月底，我国日均 Token 调用量已超过 1200 万亿，而 6 月才 500 万亿，半年翻倍；官方同时提出研究促进词元生产和消费的政策，并推动计量计费、质量评测标准体系建设。Agent 多轮调用、上下文补全和失败重试都会计费，因此在同样的 Token 用量下，缓存命中率和模型调度可以让 10 万次调用从 2800 元降到 1036 元。企业的关键指标应从直接比较模型单价，转为“完成一项有效工作的总成本”，厂商的服务重点也在从出售模型能力转向交付业务结果。（虎嗅／厚雪商业，官方发布）</li>
+      </ul>
+      <ul>
+        <li><strong>谷歌在 Gemini 数学能力上设置限制，三大厂商在一个月内相继为模型能力设置限制。</strong> Google DeepMind 对 Gemini 4 Carbon 和 Neon 实施新安全限制，针对密码分析划定三条限制条件：禁止破解广泛使用的密码方案、削弱计算困难性假设、以及以影响密码学安全的方式缩小计算复杂性类别差距。后两条会连带限制部分纯数学与理论计算机科学研究；常规科研、用于证明形式化验证、教学与后量子密码（PQC）迁移不受影响。此前 Anthropic 的 Claude Opus 5.6 更严格，触发安全机制时甚至会降级回 5.5。这表明，前沿模型的能力边界正从“能做什么”转向“厂商允许做什么”。（量子位，官方发布）</li>
+      </ul>
+      <ul>
+        <li><strong>高盛预计明年美国 AI 年化支出达 1.4 万亿美元，但真正的考验在 2028 年。</strong> 高盛认为，即便多地社区组织反对数据中心建设，明年年底美国 AI 年化支出仍将比今年再增加约 5000 亿美元；不过高盛更担心，投入大量资本的 AI 企业在 2028 年将面临来自股东的更多质疑，急需用收入成绩证明回报前景。结合 Token 议题看，资本开支的持续扩张需要真实的付费需求承接。（36氪／新浪财经，仅有摘要、未获取到全文）</li>
+      </ul>
+      <h2>行业动态</h2>
+      <ul>
+        <li><strong>财新对 2027 年 A 股的判断：基础稳固，但牛市条件已经发生变化。</strong> 2026 年上证指数最高升至 4258 点，随后一度回落到 3500 点下方，科技板块的涨跌主导了全年走势；文章认为，经历深度调整后市场仍有修复空间，但支撑前期牛市的部分条件已发生变化，预计 2027 年以阶段性和结构性行情为主，波动水平偏高。对配置的含义是：指数层面的空间有限，行业与个股层面的结构性机会更值得下功夫。（财新）</li>
+      </ul>
+      <ul>
+        <li><strong>方源资本以约 25 亿元估值收购咖啡品牌 M Stand。</strong> 这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后，又一起规模较大的咖啡品牌被收购交易；方源资本将持有 M Stand 60% 的股权，易凯资本担任独家财务顾问。据 36氪了解，M Stand 2026 年营收约 20 亿元、净利润近 2 亿元，市盈率接近 15 倍；交易参与方包括方源资本、中信资本和 IDG，二者进入最后竞争，大钲也曾考虑。头部咖啡品牌正在从快速增长阶段，转为被私募股权资本（PE）整合和收购的标的。（36氪，仅有摘要、未获取到全文）</li>
+      </ul>
+      <ul>
+        <li><strong>伍浩被公诉，检方指控的受贿行为集中在他国家发改委任内。</strong> 中科院科技创新发展中心原党委副书记、主任伍浩因涉嫌受贿，被河南许昌检察院向许昌中院提起公诉；检方称他利用在高技术产业司、新兴产业司及副秘书长、秘书长等职务上的便利为他人谋利，数额特别巨大。此前官方通报曾指他靠投资项目审批、上市项目审核、重点企业资质评审敛财。涉及审批、审核环节的权力寻租仍是高风险领域。（财新，官方发布）</li>
+      </ul>
+      <h2>AI / 科技</h2>
+      <ul>
+        <li><strong>JiuwenRouter 在模型路由评测中成绩领先，说明模型路由的竞争焦点已经从“选最强模型”转向“判断每一分钱是否换回足够的质量”。</strong> 在 LLMRouterBench 性能与成本榜上，其平均分为 66.25%，不低于榜上最强单模型的 65.96%，每轮费用从 125.60 美元降至 42.03 美元，节省 66.54%，排名第一；质量优先档平均分为 69.77%，相对最强单模型提升 5.78%，14 个配置档位全部位于帕累托前沿。在 TwinRouterBench，面向编程 Agent 的 V3 在 SWE-bench Verified 固定 100 题中解出 80 题，解决率在这 6 个上榜条目中最高，同时模型费用为最低的 17.80 美元。模型路由正在成为降低 Agent 成本的重要工程手段。（量子位）</li>
+      </ul>
+      <ul>
+        <li><strong>Google DeepMind 把文献处理和引用核验做成 Antigravity 里的专门能力。</strong> Antigravity 是 agentic science workbench，此次新增 Scientific Literature 定制，随 Scientific Literature 插件提供，该插件包含一套技能和可视化工具，用于与论文和预印本交互，核心强调严格的来源可追溯性（provenance）。它解决的是科研中的常见瓶颈：关键测量数据散落在正文、图表和补充表格中，逐条核验引证极其耗时。科研 AI 产品正从“能回答问题”转向“能够产出可追溯的数据集与手稿”。（Google DeepMind，官方发布）</li>
+      </ul>
+      <ul>
+        <li><strong>Google Search 把 2027 年新年目标做成产品功能，并在美国支持 AI Mode 接入 Google Wallet。</strong> 官方列出 6 种用法，其中省钱场景可自愿将 Google Wallet 与 Search 中 AI Mode 的 Personal Intelligence 安全连接，并可通过 Plaid 选择关联账户；这些功能用于规划财务里程碑、找出可以削减的开支、检查订阅和利用信用卡权益。官方提到，2026 年“on a budget”的搜索量创下历史新高。消费级 AI 助手正借助个人金融数据授权，从提供信息转向协助完成执行。（Google AI Blog，官方发布）</li>
+      </ul>
+      <h2>产品设计相关</h2>
+      <ul>
+        <li><strong>XBREW 极萃创新：把工业级制氮能力微型化到桌面，从解决耗材问题切入饮品设备。</strong> 公司完成数千万元新一轮融资，投资方包括松禾资本、乐普控股、XbotPark 机器人宁波基地和 Marswalk Capital，资金用于气液混合技术迭代、多功能氮气套件扩充和全球渠道建设；团队核心成员来自大疆与 Breville（铂富）。公司靠变压吸附（PSA）制氮，面向家庭与商用吧台提供零耗材的氮气饮品、奶油发泡和食材保鲜方案；首款 EverNitro 于 2025 年第四季度在 Kickstarter 累计筹得超过 400 万元，产品已量产交付。用技术替代一次性气弹，是一个典型的“耗材-free”硬件设计思路。（36氪，仅有摘要、未获取到全文）</li>
+      </ul>
+      <ul>
+        <li><strong>光翼创新：柔性钙钛矿被定位为“可以卷起来的充电宝”。</strong> 公司由前触控显示上市公司 TPK 宸鸿的 CTO 萧仲钦创办，获飞凯材料领投的数千万元 Pre-A 轮融资，本轮资金用于柔性钙钛矿量产线建设、大尺寸模组研发和转换效率迭代，以及全球商业化落地；公司在东莞松山湖设有研发实验室、中试线和生产基地，并在日本东京运营公司。该路线把可弯曲形态和便携储能场景结合起来；能否放量，关键在于大尺寸模组的良率和转换效率能否继续改善。（36氪，仅有摘要、未获取到全文）</li>
+      </ul>
+      <ul>
+        <li><strong>Google Search 给出的“目标执行”路径，本身就是一种行为设计。</strong> 从省钱、运动、新爱好到订机票，官方把年度目标拆成 6 件事，再将搜索、可选的 Wallet 账户关联和数据洞察串联起来，使“查一下”变成“照着做”。对产品方的启示是，AI 助手的转化点不在生成内容，而在把用户的长期意图接入可执行的动作和个人数据。（Google AI Blog，官方发布）</li>
+      </ul>
+      <h2>值得关注的信号</h2>
+      <ul>
+        <li><strong>健康险会员门户可能并不私密：四起集体诉讼指称保险公司追踪并共享用户行为数据。</strong> 被告包括 Humana、Cigna、Blue Cross Blue Shield of Michigan 与 Elevance Health（原 Anthem）；原告称会员的每次点击和每次搜索都被保存、追踪，甚至传给广告商，例如查询 Ozempic 是否在报销范围内，或搜索做输精管结扎手术、抑郁症治疗师的记录；这些行为涉嫌违反窃听类法律与 HIPAA。各公司否认指控，并请求法院驳回诉讼。健康科技产品一旦接入广告或分析工具，数据合规风险就需要前置设计。（KFF Health News，媒体报道）</li>
+      </ul>
+      <ul>
+        <li><strong>ICE 遣返流程缺乏健康评估，被拘留者可能在实际运输中面临严重健康风险。</strong> KFF Health News 调查发现，在遣返规模扩大的同时，官方并未在出行前提供医疗照护，使得被拘留者在运输途中出现严重健康并发症的风险上升；一名患有镰状细胞贫血的被拘留者称，自己在被拘留后数日无法获得羟脲，抵达丹佛附近拘留设施后出现寒战、出汗、双腿无法活动。对政府健康服务采购与外包方向的判断是：转运环节的医疗筛查目前缺乏统一标准。（KFF Health News，媒体报道）</li>
+      </ul>
+      <ul>
+        <li><strong>兰州监狱马龙案终审维持原判，四名狱警的刑期为 11 年 6 个月至 5 年。</strong> 2013 年马龙在服刑期间死亡，狱方曾告知家属死因是心梗，遗体两天后火化；此后甘肃省监狱管理局、兰州市检察院、兰州监狱等部门先后做过四次调查，结论均为“没有证据表明马龙是被狱警殴打致死”，该案历经十余年才最终定谳。这提示，对于同类长期没有纠正的案件，内部重复调查本身可能成为纠错机制失效的信号。（财新）</li>
+      </ul>
+      <p>--- *说明：健康类条目已标注证据类型（医学机构、媒体报道或机构来源）；AI 类条目已标注内容类型。部分 36氪条目因正文抓取受限，仅依据 RSS 摘要撰写，并在文中标注。*</p>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 8345，输出 4978，总计 13323</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>economy</h3>
+      <p><strong>1. 兰州监狱马龙致死案定谳 四狱警领刑</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-29 10:47 ｜ 质量：一手来源、深度内容、原创/独家<br>摘要：四名狱警13年前殴打致服刑人员马龙非正常死亡，因犯故意伤害罪、虐待被监管人罪，被判有期徒刑 【财新网】 年末岁尾，兰州监狱服刑人员马龙致非正常死亡案画上句点。12月23日，白银市中级法院下达终审裁定，维持了重审一审判决对原审被告人马志强等四名兰州监狱狱警11年6个月至5年有期徒刑。 13年前的2013年3月26日，兰州监狱服刑人员马龙突然死亡，殁年43岁。事后狱方告知其家人，马龙死于心梗。两天后，马龙遗体被匆匆火化。 马龙亡故后，家人曾接到多个匿名电话称，马龙系被监管人员殴打致死。亦有服刑者王某珊出狱后，辗转联系马龙家人，告知是狱警打死的马龙。随后，马龙家人通过网络喊冤，连续向甘肃省政府、检察机关举报。期间，甘肃省监狱管理局、兰州市检察院、兰州监狱等部门相继做过四次调查，结论均是“没有证据表明马龙是被狱警殴打致死”。<br>原文：<a href="https://china.caixin.com/2026-12-29/102519984.html" target="_blank" rel="noopener noreferrer">https://china.caixin.com/2026-12-29/102519984.html</a></blockquote>
+      <p><strong>2. 国家发改委原秘书长伍浩将受审 指控集中于国家发改委任内</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-29 10:47 ｜ 质量：一手来源、深度内容、原创/独家 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：伍浩曾长期在国家发改委任职，曾当选中国证监会发行审核委员会兼职委员，2023年2月升任秘书长，官方通报曾指其靠投资项目审批、上市项目审核、重点企业资质评审等敛财 【财新网】 落马八个月后，中国科学院科技创新发展中心（下称“中科院科创中心”）原党委副书记、主任伍浩被公诉。12月29日，最高检发布消息称，伍浩涉嫌受贿一案，由国家监委调查终结，移送检方审查起诉。经最高检指定管辖，河南省检察院以涉嫌受贿罪对伍浩作出逮捕决定。近日，河南许昌检察院已向许昌中院提起公诉。 伍浩被控受贿行为集中于在国家发改委任职期间。据检方指控：伍浩利用担任国家发改委高技术产业司信息化处副处长、信息产业处处长、新兴产业一处处长，高技术产业司副司长、司长，国家发改委副秘书长、秘书长等职务上的便利以及职权或者地位形成的便利条件，为他人谋取利益，非法收受他人财物，数额特别巨大，应当以受贿罪追究其刑责。<br>原文：<a href="https://china.caixin.com/2026-12-29/102519987.html" target="_blank" rel="noopener noreferrer">https://china.caixin.com/2026-12-29/102519987.html</a></blockquote>
+      <p><strong>3. 2027年，A股如何走？</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-29 10:38 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：A股长期向好的基础依然稳固，经历深度调整后市场仍有修复空间；但推动前期牛市的部分条件发生变化，市场还将面临新的考验，预计以阶段性和结构性行情为主，波动水平偏高 2026年，A股市场在波动中前行，上证指数一度创近十年新高，又于下半年经历深度调整。市场起落的背后，既有中国经济转型和科技创新带来的新的发展机遇，也有全球经济金融格局深刻变化带来的挑战。 2027年中国经济新旧动能加快转换，资本市场在服务科技创新、推动产业升级、引导市场预期和发挥财富效应等方面大有可为。但与此同时，市场发展面临的内外部环境也更加复杂。行至浪高时，支撑前期牛市的因素有哪些变与不变？2027年A股将如何演绎？又有哪些行业机遇值得把握？ 2026年，A股为何前起后落 2026年，A股表现前强后弱、结构分化，与2025年拾级而上的“√型”走势形成镜像。上证指数年内最高升至4258点，随后一度回落到3500点下方。纵观全年，大盘点位起伏的背后，科技板块是市场主线，前期领涨、后期回调，主导了指数走势与行情节奏。 推荐进入 财新数据库 ，可随时查阅宏观经济、股票债券、公司人物，财经数据尽在掌握。<br>原文：<a href="https://opinion.caixin.com/2026-12-29/102519973.html" target="_blank" rel="noopener noreferrer">https://opinion.caixin.com/2026-12-29/102519973.html</a></blockquote>
+      <p><strong>4. 每天1200万亿Token，AI这笔账怎么算？</strong></p>
+      <blockquote>来源：虎嗅网 ｜ 时间：2026-12-29 13:07 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：本文来自微信公众号： 厚雪商业 ，作者：王欣 中国AI产业正在出现一个越来越重要的数字：Token调用量。 12月26日，新华社援引国家数据局数据称，截至2026年11月底，我国日均词元（Token）调用量已超过1200万亿。而在今年6月，这一数字还是500万亿。 不到半年时间，调用规模增长了一倍多。 国家数据局同时提出，将研究促进词元生产和消费的相关政策，推动计量计费、质量评测等标准体系建设。官方信息 Token正在从一个原本只属于程序员的技术概念，变成AI产业的重要经营指标。 但一个问题也随之出现：当整个行业都在讨论Token调用量时，企业究竟应该怎样理解这笔账？ 对于卖算力、卖模型的厂商而言，调用规模代表着潜在的业务机会。但对于购买AI服务的企业来说，消耗更多Token，并不一定意味着创造了更多价值。 尤其是当AI从聊天工具变成能够自主执行任务的Agent，企业使用AI的成本，正在变得比过去复杂得多。 ● Token用量增长，不等于收入增长 简单来说，Token是大模型处理信息时使用的一种计量单位。 用户输入一段文字，模型将其拆分成多个Token，经过计算后再生成新的Token。<br>原文：<a href="https://www.huxiu.com/article/4917988.html?f=rss" target="_blank" rel="noopener noreferrer">https://www.huxiu.com/article/4917988.html?f=rss</a></blockquote>
+      <h3>product_tech</h3>
+      <p><strong>1. 高盛预计：明年AI投资支出达1.4万亿美元</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-29 14:53 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：高盛最新发布的研究报告预计，即使美国各地社区正在组织反对数据中心建设，但到明年年底，美国AI年化支出仍将达到1.4万亿美元，这意味着投资规模将较今年再增加5000亿美元。不过，高盛似乎更担心2028年的情况：届时，投入大量资本的AI企业可能面临来自股东的更多拷问，科技企业高管们急需拿出足够优秀的收入成绩来证明AI支出的回报前景。（新浪财经）<br>原文：<a href="https://36kr.com/newsflashes/4132940792948228?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/newsflashes/4132940792948228?f=rss</a></blockquote>
+      <p><strong>2. 方源资本收购精品咖啡品牌「M Stand」，估值约25亿元｜独家</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-29 10:10 ｜ 质量：一手来源、原创/独家<br>摘要：作者｜任彩茹 钟艺璇 编辑｜乔芊 36氪从多个独立信源处获悉，精品咖啡品牌「M Stand」被方源资本收购，估值约25亿元，易凯资本担任独家财务顾问。收购后，方源资本将会持有M Stand 60%的股权。据36氪了解，2026年，M Stand的营收约20亿元，净利润接近2亿元。以此计算，这笔交易的市盈率近15倍。 这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后，又一家颇具规模的咖啡品牌被收购的案例。 一位接近交易的人士告诉36氪，这笔交易吸引了多家私募股权投资机构参与竞购。据36氪了解，M Stand一度收到多份投资意向书（TS），大钲也曾考虑，方源资本、中信资本和IDG进入最后竞争，最终由方源资本达成收购。 方源资本成立于2007年，总部位于中国香港，消费是其重点投资领域之一。过去，方源资本曾参与安踏对亚玛芬体育的收购。2021年底，方源资本接手殷拓持有的餐饮集团CFB股权。彼时，CFB旗下已有超过1100家门店，是全球最大的DQ冰淇淋加盟商，也是美国以外最大的棒约翰比萨加盟商之一。一位消费投资人称，“方源收购M Stand也可能意在帮助CFB拓展业务。” M Sta<br>原文：<a href="https://36kr.com/p/4132645008107012?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4132645008107012?f=rss</a></blockquote>
+      <p><strong>3. 36氪首发丨飞凯材料领投，前触控显示巨头CTO把光伏做成“可卷的充电宝”</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-29 10:03 ｜ 质量：一手来源、原创/独家 ｜ AI 类型：官方发布<br>摘要：图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，柔性钙钛矿光伏企业光翼创新（BILIGHT）近日完成数千万元人民币Pre-A轮融资。本轮由A股上市公司上海飞凯材料科技股份有限公司领投，仓和精密制造（苏州）有限公司、钧匠（Artificer Intelligence Wings Limited）跟投。 本轮融资资金将主要用于柔性钙钛矿量产线建设、大尺寸模组研发与转换效率的持续迭代，以及终端产品在全球市场的商业化落地。 光翼创新创立于2023年，是一家面向全球市场的柔性钙钛矿光伏企业，业务覆盖研发、生产与销售。公司将其在柔性光电、薄膜器件与消费电子领域二十余年的量产经验，用于新型光伏产品的产业化，能力覆盖材料配方、器件结构、模组制程、柔性封装、能源管理与终端产品开发。 目前，公司在东莞松山湖设有研发实验室、中试线及生产基地，并于日本东京运营公司，业务覆盖多个国家和地区。 公司创始人兼CEO萧仲钦博士毕业于台湾清华大学化工系，拥有350余项专利，曾任Cambrios首席执行官、TPK宸鸿首席技术官、Polyera首席运营官，并创立过台湾一家有机光伏材<br>原文：<a href="https://36kr.com/p/4132662607848964?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4132662607848964?f=rss</a></blockquote>
+      <p><strong>4. 前大疆团队创业做氮气饮品机，曾获李泽湘投资，产品已量产交付｜硬氪首发</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-29 10:00 ｜ 质量：一手来源、原创/独家 ｜ AI 类型：官方发布<br>摘要：作者｜黄楠 编辑｜袁斯来 硬氪获悉，科技饮品设备公司「XBREW极萃创新」近日完成数千万元新一轮融资，投资方包括松禾资本、乐普控股、XbotPark机器人宁波基地、Marswalk Capital。资金将主要用于核心气液混合技术的持续迭代、多功能氮气套件的产品矩阵扩充，以及全球化渠道的搭建与量产交付。 此前，公司已连续完成两轮早期融资，投资方包括深科创、源点科创基金、清水湾二期创投基金、松禾资本等。 XBREW极萃创新成立于2023年，团队核心成员来自大疆与Breville（铂富），在机器人控制、流体动力学、消费硬件工程化领域拥有跨领域复合经验。公司致力于从物理底层技术出发，将工业级气体分离和和吧台饮品系统方案微型化至桌面级设备，依托变压吸附（PSA）制氮与流体力学技术，面向家庭与商用吧台，提供零耗材氮气饮品制作、奶油发泡、食材保鲜方案，创新饮品体验。 公司首款产品EverNitro零耗材多功能氮气饮品机，于2025年Q4上线Kickstarter平台，累计筹得资金超400万元。该款产品可实现直接从空气中分离氮气，替代传统的一次性气弹与商用气桶，解决氮气饮品长期以来的耗材痛点与碳足迹问<br>原文：<a href="https://36kr.com/p/4107659205314056?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4107659205314056?f=rss</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. 6 ways to stick to your 2027 resolutions with Search</strong></p>
+      <blockquote>来源：Google AI Blog ｜ 时间：2026-12-29 00:00 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：Animation with varying color backgrounds and &quot;2027&quot;. Instead of the 0 there are different products, one at a time, and a Google search bar over each product<br>原文：<a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" target="_blank" rel="noopener noreferrer">https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</a></blockquote>
+      <p><strong>2. 突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-28 15:32 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：巨头集体拉闸<br>原文：<a href="https://www.qbitai.com/2026/12/519945.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/519945.html</a></blockquote>
+      <p><strong>3. openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-28 15:02 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：成本节省率最高达66.5%<br>原文：<a href="https://www.qbitai.com/2026/12/519915.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/519915.html</a></blockquote>
+      <p><strong>4. Accurate scientific data curation and citation verification with Google Antigravity</strong></p>
+      <blockquote>来源：Google DeepMind ｜ 时间：2026-12-02 00:58 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：New Scientific Literature customizations to turn papers into datasets and verified manuscripts.<br>原文：<a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Hearing Loss: Diagnosis and Treatment</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-01 04:10 ｜ 质量：机构来源、深度内容 ｜ 证据：医学机构<br>摘要：Source: Mayo Foundation for Medical Education and Research Related MedlinePlus Pages: Hearing Disorders and Deafness<br>原文：<a href="https://www.mayoclinic.org/diseases-conditions/hearing-loss/diagnosis-treatment/drc-20373077?p=1" target="_blank" rel="noopener noreferrer">https://www.mayoclinic.org/diseases-conditions/hearing-loss/diagnosis-treatment/drc-20373077?p=1</a></blockquote>
+      <p><strong>2. Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-23 18:00 ｜ 质量：原创/独家 ｜ 证据：媒体报道 ｜ AI 类型：风险与监管<br>摘要：As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.<br>原文：<a href="https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/</a></blockquote>
+      <p><strong>3. The following updates were made to MedlinePlus in November 2026:</strong></p>
+      <blockquote>来源：MedlinePlus - What&#x27;s New ｜ 时间：2026-11-30 13:00 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：The following updates were made to MedlinePlus in November 2026:<br>原文：<a href="https://medlineplus.gov/whatsnew/" target="_blank" rel="noopener noreferrer">https://medlineplus.gov/whatsnew/</a></blockquote>
+      <p><strong>4. That Health Insurance Portal May Not Be So Private</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-23 18:00 ｜ 质量：数据驱动 ｜ 证据：媒体报道<br>摘要：Four class action lawsuits allege that health insurance companies spy on their members, then share their data. The companies are fighting the suits and have asked that they be dismissed.<br>原文：<a href="https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>geekpark_zh: 403 Client Error: Forbidden for url: <a href="https://www.geekpark.net/rss" target="_blank" rel="noopener noreferrer">https://www.geekpark.net/rss</a></li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://china.caixin.com/2026-12-29/102519984.html" target="_blank" rel="noopener noreferrer">兰州监狱马龙致死案定谳 四狱警领刑</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-29 10:47</span>
+        </li>
+        <li>
+          <a href="https://china.caixin.com/2026-12-29/102519987.html" target="_blank" rel="noopener noreferrer">国家发改委原秘书长伍浩将受审 指控集中于国家发改委任内</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-29 10:47</span>
+        </li>
+        <li>
+          <a href="https://opinion.caixin.com/2026-12-29/102519973.html" target="_blank" rel="noopener noreferrer">2027年，A股如何走？</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-29 10:38</span>
+        </li>
+        <li>
+          <a href="https://www.huxiu.com/article/4917988.html?f=rss" target="_blank" rel="noopener noreferrer">每天1200万亿Token，AI这笔账怎么算？</a>
+          <span class="source-meta">虎嗅网 · 2026-12-29 13:07</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/newsflashes/4132940792948228?f=rss" target="_blank" rel="noopener noreferrer">高盛预计：明年AI投资支出达1.4万亿美元</a>
+          <span class="source-meta">36氪 · 2026-12-29 14:53</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4132645008107012?f=rss" target="_blank" rel="noopener noreferrer">方源资本收购精品咖啡品牌「M Stand」，估值约25亿元｜独家</a>
+          <span class="source-meta">36氪 · 2026-12-29 10:10</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4132662607848964?f=rss" target="_blank" rel="noopener noreferrer">36氪首发丨飞凯材料领投，前触控显示巨头CTO把光伏做成“可卷的充电宝”</a>
+          <span class="source-meta">36氪 · 2026-12-29 10:03</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4107659205314056?f=rss" target="_blank" rel="noopener noreferrer">前大疆团队创业做氮气饮品机，曾获李泽湘投资，产品已量产交付｜硬氪首发</a>
+          <span class="source-meta">36氪 · 2026-12-29 10:00</span>
+        </li>
+        <li>
+          <a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/" target="_blank" rel="noopener noreferrer">6 ways to stick to your 2027 resolutions with Search</a>
+          <span class="source-meta">Google AI Blog · 2026-12-29 00:00</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/519945.html" target="_blank" rel="noopener noreferrer">突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</a>
+          <span class="source-meta">量子位 · 2026-12-28 15:32</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/519915.html" target="_blank" rel="noopener noreferrer">openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</a>
+          <span class="source-meta">量子位 · 2026-12-28 15:02</span>
+        </li>
+        <li>
+          <a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener noreferrer">Accurate scientific data curation and citation verification with Google Antigravity</a>
+          <span class="source-meta">Google DeepMind · 2026-12-02 00:58</span>
+        </li>
+        <li>
+          <a href="https://www.mayoclinic.org/diseases-conditions/hearing-loss/diagnosis-treatment/drc-20373077?p=1" target="_blank" rel="noopener noreferrer">Hearing Loss: Diagnosis and Treatment</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-01 04:10</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/public-health/ice-trump-deportation-flights-immigrant-detainees-travel-medical-checks-health-risks/" target="_blank" rel="noopener noreferrer">Fit To Fly? ICE Doesn’t Always Check, Leading to Botched Deportations and Sicker Detainees</a>
+          <span class="source-meta">KFF Health News · 2026-12-23 18:00</span>
+        </li>
+        <li>
+          <a href="https://medlineplus.gov/whatsnew/" target="_blank" rel="noopener noreferrer">The following updates were made to MedlinePlus in November 2026:</a>
+          <span class="source-meta">MedlinePlus - What&#x27;s New · 2026-11-30 13:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/health-industry/insurers-privacy-personal-sensitive-data-sharing-lawsuits-member-portals/" target="_blank" rel="noopener noreferrer">That Health Insurance Portal May Not Be So Private</a>
+          <span class="source-meta">KFF Health News · 2026-12-23 18:00</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
