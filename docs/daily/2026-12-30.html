@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日资讯日报｜每日精选</title>
+  <style>
+    :root {
+      --paper: #fbfaf6;
+      --ink: #20242a;
+      --muted: #74777d;
+      --rule: #ddd6c8;
+      --accent: #75503c;
+      --soft: #f3eee6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(90deg, rgba(124, 77, 58, 0.05), transparent 18%, transparent 82%, rgba(124, 77, 58, 0.05)),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(100%, 900px);
+      margin: 0 auto;
+      padding: 72px 28px 96px;
+    }
+
+    header {
+      margin-bottom: 52px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 30px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 52px);
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: clamp(18px, 3.2vw, 26px);
+      line-height: 1.5;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    main {
+      font-size: clamp(18px, 3.2vw, 24px);
+      line-height: 1.82;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 56px 0 20px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 36px 0 14px;
+      font-size: clamp(18px, 3vw, 24px);
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    blockquote {
+      margin: 0 0 1.4em;
+      padding: 12px 18px;
+      border-left: 3px solid var(--accent);
+      color: var(--ink);
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.75;
+      background: transparent;
+    }
+
+    p {
+      margin: 0 0 1em;
+      text-align: justify;
+    }
+
+    ol, ul {
+      margin: 0 0 1.1em;
+      padding-left: 1.25em;
+    }
+
+    li {
+      margin: 0.38em 0;
+      padding-left: 0.1em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.16em;
+      word-break: break-word;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    .sources {
+      margin-top: 70px;
+      padding: 28px 24px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+    }
+
+    .sources h2 {
+      margin-top: 0;
+    }
+
+    .source-list {
+      font-size: clamp(15px, 2.6vw, 18px);
+      line-height: 1.68;
+      padding-left: 1.2em;
+    }
+
+    .source-list li {
+      margin-bottom: 0.9em;
+    }
+
+    .source-meta {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82em;
+      margin-top: 0.1em;
+    }
+
+    @media (min-width: 860px) {
+      .page { padding-left: 0; padding-right: 0; }
+      main { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 40px 56px; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div class="eyebrow">DAILY REPORT</div>
+      <h1>每日资讯日报</h1>
+      <div class="subtitle">每日精选</div>
+      <div class="meta">2026.12.30 · 衬线阅读版</div>
+    </header>
+    <main>
+      <p><strong>日期</strong>：2026-12-30 <strong>精选</strong>：16 条，已按质量规则过滤</p>
+      <p>---</p>
+      <h2>今日简报</h2>
+      <h2>今日重点</h2>
+      <ol>
+        <li><strong>按摩理疗机器人完成近亿元融资</strong>：风暴智能连续完成 Pre-A、Pre-A+ 两轮，由启赋资本、金沙江创投领投；其核心方向是把依赖技师个人经验的按摩理疗转化为可标准化、规模化交付的智能服务，已累计部署数百台。（36氪｜健康证据类型：个人经验；AI 内容类型：官方发布；仅摘要，未获取到全文）</li>
+        <li><strong>Sand.ai 开源旗舰视频模型 MAGI-2</strong>：开放全部模型权重与推理代码，发布时在 Artificial Analysis 图生视频带音频盲测榜以 1165 Elo 登顶。开源降低了前沿视频模型的研发门槛，但参考配置需 8 张约 288GB 显存 GPU、单卡峰值 210GB，落地仍受算力约束。（量子位｜AI 内容类型：官方发布）</li>
+        <li><strong>DeepMind 为 Gemini 增加密码分析防护</strong>：限制 Gemini 被用于破解广泛使用的密码方案，呼应 NSA、CISA 本月关于加速向后量子加密迁移的建议，并与其他 7 家 AI 实验室和互联网公司联合承诺。（Google DeepMind｜AI 内容类型：官方发布）</li>
+      </ol>
+      <h2>行业动态</h2>
+      <ol>
+        <li><strong>RL 基模公司赛砥英科完成千万级美元融资</strong>：创始人姚恒帅经强化学习奠基人 Barto 引荐，成为 2024 图灵奖得主 Sutton 与阿尔伯塔大学教授 Szepesvári 的学生，2003 年即在清华研究 RL，后历经 NCSoft、华为、索尼 AI。学术脉络正加速向创业公司转化。（36氪｜AI 内容类型：官方发布；仅摘要，未获取到全文）</li>
+        <li><strong>《GTA6》累计销量 6540 万份、销售额 57 亿美元</strong>：圣诞假期卖出约 250 万份，PlayStation 日均活跃玩家 1740 万，接近《堡垒之夜》两倍，头部 IP 的变现体量继续拉大与长线运营产品的差距。（36氪/财联社；仅摘要，未获取到全文）</li>
+        <li><strong>小公司竞争力转向“做窄做深”</strong>：一家 40 多人的供应链数据服务商能服务行业头部客户，关键在于明确不直接服务终端客户、把有限人才与专业知识组织成高效率能力系统；在 AI 改写竞争逻辑后，规模与人数不再是核心指标。（虎嗅）</li>
+      </ol>
+      <h2>AI / 科技</h2>
+      <ol>
+        <li><strong>Google 2026 年度回顾显示模型节奏明显加快</strong>：1 月 Gemini 进入 Gmail 与 Chrome，年内推出 Gemini 3.1 Pro、Gemini 3 Deep Think、Nano Banana 2、Lyria 3 等，12 月以 Titanium、Helium 两个新模型收尾。（Google AI Blog｜AI 内容类型：官方发布）</li>
+        <li><strong>反向传播的接受史提示方法论胜负有滞后</strong>：财新 AI 历史连载提到，辛顿当年未接纳反向传播，认为直接优化易困于“浅层假谷底”且不符合生物现实，转而坚持玻尔兹曼机与物理类比；这条线索提醒不要以当时的主流偏好判断技术路线的终局。（财新｜AI 内容类型：官方发布）</li>
+        <li><strong>MIT EECS 系主任更换</strong>：数据库系统专家 Samuel Madden 将于 2027 年 1 月 16 日上任，其研究覆盖数据库分析、查询处理，从云计算、传感器到高性能服务器架构。（MIT News｜AI 内容类型：产品应用）</li>
+      </ol>
+      <h2>产品设计相关</h2>
+      <ol>
+        <li><strong>神舞科技跨地域群体同步脑电超扫描系统发售</strong>：以脑电采集硬件、跨地域时间同步技术、NeuroAI 跨模态数据平台组成一体化方案，已在清华神经美学大会上支撑覆盖 22 个地区的联动实验。多人、多站点实验的“时间对齐”是这类科学仪器的核心设计要素。（36氪｜AI 内容类型：官方发布；公关稿，已降低优先级；仅摘要，未获取到全文）</li>
+        <li><strong>按摩理疗机器人的产品化取舍</strong>：把人体感知、个性化决策与柔顺控制作为自研底座，目标是将服务质量与某位技师的手感解耦，同时回应门店人力成本高、技师易患关节炎腱鞘炎等现实。（36氪｜健康证据类型：个人经验；AI 内容类型：官方发布）</li>
+        <li><strong>MAGI-2 的开源设计打包方式</strong>：原生音画同步生成、全模态参考、多镜头调度一次整合，并放出全套权重与推理代码，让研究团队无须为重训旗舰模型投入研发预算即可验证推理加速。（量子位｜AI 内容类型：官方发布）</li>
+      </ol>
+      <h2>值得关注的信号</h2>
+      <ol>
+        <li><strong>地方债务整改转向“实质转型”考核</strong>：审计署披露的整改显示问题集中在融资平台虚假退出、违规举债手法变异、虚假化解政府债务，官方明确原因包括“重数量压降、轻实质转型，重退出进度、轻风险化解”，平台退出将被穿透审视底层业务。（财新）</li>
+        <li><strong>财富管理平台的数据安全风险</strong>：新加坡 Endowus 确认部分客户个人资料在平安夜黑客攻击中被窃取，其所属集团截至 6 月顾问服务资产规模超 170 亿新元；高净值客户数据正成为更具吸引力的攻击目标。（财新）</li>
+        <li><strong>美国健康政策变化的影响开始用量化方式评估（健康证据类型：媒体报道）</strong>：KFF Health News 依据科学证据逐项评估特朗普政府 19 项医疗、公卫、环境、营养政策变化，认为多数举措可能损害部分人群健康，预测 HIV 与疫苗可预防疾病感染率上升、心理与牙科健康恶化、慢性病治疗延迟。（KFF Health News）</li>
+      </ol>
+      <p>---</p>
+      <p><strong>LLM Token 消耗</strong>：输入 7203，输出 6224，总计 13427</p>
+      <p>---</p>
+      <h2>精选资讯</h2>
+      <h3>product_tech</h3>
+      <p><strong>1. 36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-30 10:47 ｜ 质量：一手来源、深度内容、原创/独家 ｜ 证据：个人经验 ｜ AI 类型：官方发布<br>摘要：作者 | 乔钰杰 编辑 | 袁斯来 本文约3500字，建议阅读9分钟 硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre-A+轮融资，累计融资金额近亿元人民币。其中，Pre-A轮由启赋资本、金沙江创投共同领投，产业方湖南灵犀资本跟投；Pre-A+轮由清智资本领投，洛可可创新设计集团等产业方跟投。向阳资本担任财务顾问。 风暴智能成立于2024年，是一家AI原生的智能理疗科技企业，自主研发人体感知、个性化决策与柔顺控制技术，旨在将传统依赖人工经验的身体护理服务转化为可标准化、规模化交付的智能服务。 创始人李晓辉博士毕业于新南威尔士大学系统与控制方向，曾在鹏城实验室从事具身智能研究；CTO莫继学博士���业于哈尔滨工业大学机械工程方向，曾任深圳市人工智能与机器人研究院副研究员。 按摩理疗是一个需求成熟、覆盖人群广泛且具有持续复购属性的消费服务市场，但在李晓辉看来，专业身体护理服务仍高度依赖技师的个人经验与工时，服务能力难以快速复制。一方面，按摩师长期从事高强度、重复性的体力劳动，不少人面临关节炎、腱鞘炎等职业健康问题，门店也普遍面临人力成本高、人员流<br>原文：<a href="https://36kr.com/p/4134121137939972?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4134121137939972?f=rss</a></blockquote>
+      <p><strong>2. 图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-29 18:30 ｜ 质量：一手来源、深度内容、原创/独家 ｜ AI 类型：官方发布<br>摘要：文｜王欣逸 编辑｜张雨忻 “Hengshuai, I hope you are well.”这是萨顿18年前给姚恒帅发来的一封邮件的开头，彼时姚恒帅刚刚在ICML上发表了《Preconditioned Temporal Difference Learning（预条件时序差分学习）》，正着手申请北美的RL（Reinforcement Learning，强化学习）实验室。 当时RL还是个冷门方向，可选择的学校不多。在安德鲁·巴尔托（Andrew G.Barto，强化学习奠基人之一、后在2024年获得图灵奖）的引荐下，他收到了巴尔托的学生、同为2024年图灵奖得主的理查德·萨顿（Richard S.Sutton）的来信。随后，姚恒帅通过了萨顿与乔鲍·塞佩什瓦里（Csaba Szepesvári，阿尔伯塔大学教授、AAAI会士）的联合面试，并成为两人的学生。 姚恒帅是国内较早接触强化学习研究的学者之一，2003年在清华大学读硕士期间，他开始研究RL在RoboCup机器人仿真中的应用；此后，他赴加拿大阿尔伯塔大学攻读计算机科学博士。博士毕业后，姚恒帅进入产业界，先后在NCSoft、华为、索尼AI<br>原文：<a href="https://36kr.com/p/4133152528492289?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4133152528492289?f=rss</a></blockquote>
+      <p><strong>3. 机构：《GTA6》累计销量达6540万份，创造57亿美元销售额</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-30 13:54 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：市场研究机构Alinea Analytics估算，Take-Two旗下重磅游戏《GTA6》游戏累计销量已达6540万份，创造57亿美元销售额。该机构统计，《GTA6》在圣诞假期期间(12月22日至28日)大概卖出250万份，销售额达2.039亿美元，以巨大优势领跑圣诞节主机游戏销售榜。此外，《GTA6》还登上了圣诞假期日活榜榜首。在Play Station平台，本作日均活跃玩家1740万，接近《堡垒之夜》的两倍。（财联社）<br>原文：<a href="https://36kr.com/newsflashes/4134300283266565?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/newsflashes/4134300283266565?f=rss</a></blockquote>
+      <p><strong>4. 神舞科技跨地域群体同步脑电超扫描系统正式发售</strong></p>
+      <blockquote>来源：36氪 ｜ 时间：2026-12-29 19:07 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：当一场艺术演出被全国22个地区的参与者共同观看，当不同地域的脑电信号能够被同步采集，并与实验中的视听内容关联起来，一场跨越空间的群体脑科学实验便有了实现的可能。 2026年11月14日，在清华大学第三届艺术·心理·脑科学暨神经美学大会上，一场名为「天涯共此时」的大型跨地域超扫描脑电实验开展。 实验覆盖全国22个地区。会场内50余位参与者与全国各地的参与者佩戴神舞科技脑电采集设备，共同观看舞剧《妈祖》等视听材料。 神舞科技 跨地域群体同步脑电超扫描系统 将来自全国不同地域参与者的脑电数据、屏幕画面和现场音视频汇入同一时间轴，那些人与人之间肉眼看不见的神经反应，由此有了跨域空间、彼此连接的全新表达。 这意味着，研究者不仅能够在不同地域同步组织群体脑电实验，还能够将参与者的脑电活动与共同经历的视听内容建立时间关联，为后续研究保留更加丰富的实验数据。 针对多人、多站点、跨地域的群体脑电实验需求， 神舞科技推出的跨地域群体同步脑电超扫描系统 ，以 脑电采集硬件 、 跨地域同步技术 和 NeuroAI跨模态数据平台 为核心，为科研团队提供从信号采集、时间同步到数据积累、管理与分析的一体化解决方案。<br>原文：<a href="https://36kr.com/p/4133140513679111?f=rss" target="_blank" rel="noopener noreferrer">https://36kr.com/p/4133140513679111?f=rss</a></blockquote>
+      <h3>economy</h3>
+      <p><strong>1. 反向传播的燎原之火｜AI历史⑳</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-30 12:21 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：欧美各地实验室里，研究者陆续将真实数据送入多层网络，半惊半疑地看着：“孩童” 学着阅读、看见世界，甚至开口言语 《AI历史》“财新mini+”连载中，查看 已更新内容 柔化开关 早在圣地亚哥，鲁梅尔哈特自 1982 年起，就默默耕耘着这个更朴素的答案：反向传播。当他把构想摆在辛顿面前，辛顿并未接纳。他笃定这种一路下行的直接优化，极易困在浅层的假谷底——而这正是玻尔兹曼机引入热扰动想要躲开的陷阱。更关键的是，这套方案看上去全然脱离生物现实：真实神经元不会沿着神经纤维，有条不紊地反向递送误差回执。将近一年，辛顿在匹兹堡守着他那套优雅的物理体系，鲁梅尔哈特则独自继续打磨这个更简单的算法。<br>原文：<a href="https://mini.caixin.com/2026-12-30/102520447.html" target="_blank" rel="noopener noreferrer">https://mini.caixin.com/2026-12-30/102520447.html</a></blockquote>
+      <p><strong>2. 审计署点名的违规举债、虚假化债等行为 整改情况如何？</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-30 11:50 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：化债相关问题产生的原因是，有的地方相关领导干部化债理念不正确，对融资平台重数量压降、轻实质转型，重退出进度、轻风险化解 【财新网】 2025年度国务院关于中央预算执行和其他财政收支的审计工作报告中，关于“地方政府债务风险”，主要查出三类问题：地方融资平台虚假退出、违规举债手法变异和虚假化解政府债务。针对各自领域的问题，财政部和中国人民银行分别部署地方进行了整改。 12月29日，国家审计署网站公布了《财政部、中国人民银行关于地方政府债务管理不严格问题的整改情况》（下称《整改情况》）。 关于上述的三类问题，《整改情况》提到，“产生的原因是，有的地方相关领导干部化债理念不正确，对融资平台重数量压降、轻实质转型，重退出进度、轻风险化解；地方财政收支压力较大，违规举债、虚假化债等行为禁而不绝，有的超出地方财政承受能力举债上项目。”<br>原文：<a href="https://finance.caixin.com/2026-12-30/102520426.html" target="_blank" rel="noopener noreferrer">https://finance.caixin.com/2026-12-30/102520426.html</a></blockquote>
+      <p><strong>3. 【市场动态】新加坡财富平台Endowus报告客户数据遭黑客窃取</strong></p>
+      <blockquote>来源：财新 - 最新文章 ｜ 时间：2026-12-30 10:57 ｜ 质量：一手来源、深度内容、数据驱动<br>摘要：截至6月，该平台所属集团的顾问服务资产规模超过170亿新元（130亿美元）<br>原文：<a href="https://database.caixin.com/2026-12-30/102520385.html" target="_blank" rel="noopener noreferrer">https://database.caixin.com/2026-12-30/102520385.html</a></blockquote>
+      <p><strong>4. AI时代，小型企业的真正优势，是把自己做得足够窄、足够深</strong></p>
+      <blockquote>来源：虎嗅网 ｜ 时间：2026-12-30 13:09 ｜ 质量：一手来源、深度内容、数据驱动 ｜ AI 类型：官方发布<br>摘要：本文来自微信公众号： ANO Lab ，作者：魏浩征 一家只有40多人的公司，为什么能服务头部客户？一次企业交流，让我重新思考AI时代小公司的竞争力。 前天，我和一家做某行业上游供应链数据服务的公司创始人进行了一次深入交流。 这家公司不大，团队40多人，但营收、利润和增长势头都非常不错。七八年前开始深耕这个细分领域，主要业务包括数据订阅和定制化咨询。它服务的客户中，有不少行业头部企业。近年来，还开始把业务拓展到海外市场。 让我感兴趣的，不只是这家公司的业务模式，而是它身上呈现出来的一种组织特征： 规模不大，但专业能力很深；人不多，但能够把复杂的专业服务交付给大型客户。 在今天这个AI快速改变商业竞争格局的时代，这种企业值得认真研究。 因为我们过去习惯用规模、人数、市场份额来衡量一家公司的竞争力。但AI正在改变这些指标背后的逻辑。 一家企业的竞争力，越来越不取决于它拥有多少人，而取决于它能否把有限的人才、数据和专业知识，组织成一套高效率的能力系统。 这次交流，让我有几个很深的感受。 一、真正聪明的竞争，不是什么钱都赚，而是知道哪些钱不赚 这家企业有一个很明确的业务选择：不直接服务终端客户<br>原文：<a href="https://www.huxiu.com/article/4918357.html?f=rss" target="_blank" rel="noopener noreferrer">https://www.huxiu.com/article/4918357.html?f=rss</a></blockquote>
+      <h3>ai</h3>
+      <p><strong>1. Dedicated cryptanalysis safeguards for Gemini</strong></p>
+      <blockquote>来源：Google DeepMind ｜ 时间：2026-12-27 22:50 ｜ 质量：一手来源、深度内容 ｜ AI 类型：官方发布<br>摘要：暂无摘要<br>原文：<a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</a></blockquote>
+      <p><strong>2. Samuel Madden named head of the Department of Electrical Engineering and Computer Science</strong></p>
+      <blockquote>来源：MIT News - Artificial Intelligence ｜ 时间：2026-12-23 22:40 ｜ 质量：机构来源、深度内容、数据驱动 ｜ AI 类型：产品应用<br>摘要：A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.<br>原文：<a href="https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223" target="_blank" rel="noopener noreferrer">https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223</a></blockquote>
+      <p><strong>3. 视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</strong></p>
+      <blockquote>来源：量子位 ｜ 时间：2026-12-29 14:47 ｜ 质量：一手来源 ｜ AI 类型：官方发布<br>摘要：国产算力快速适配<br>原文：<a href="https://www.qbitai.com/2026/12/520025.html" target="_blank" rel="noopener noreferrer">https://www.qbitai.com/2026/12/520025.html</a></blockquote>
+      <p><strong>4. 60 of our biggest announcements in 2026</strong></p>
+      <blockquote>来源：Google AI Blog ｜ 时间：2026-12-29 23:00 ｜ 质量：一手来源 ｜ AI 类型：官方发布 ｜ 降权：公关稿<br>摘要：Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals<br>原文：<a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</a></blockquote>
+      <h3>health</h3>
+      <p><strong>1. Listen to the Latest ‘KFF Health News Minute’</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-23 18:01 ｜ 质量：深度内容、数据驱动 ｜ 证据：政策报告 ｜ AI 类型：产品应用<br>摘要：The &quot;KFF Health News Minute&quot; brings original healthcare and health policy reporting from our newsroom to the airwaves each week.<br>原文：<a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/</a></blockquote>
+      <p><strong>2. Taking Stock of the Trump Administration’s Impact on America’s Health</strong></p>
+      <blockquote>来源：KFF Health News ｜ 时间：2026-12-23 23:53 ｜ 质量：深度内容 ｜ 证据：媒体报道<br>摘要：Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.<br>原文：<a href="https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/" target="_blank" rel="noopener noreferrer">https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/</a></blockquote>
+      <p><strong>3. Help Prevent Your Child from Going Missing: Safety Tips from the AAP</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-06 02:48 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Academy of Pediatrics Related MedlinePlus Pages: Child Safety<br>原文：<a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx</a></blockquote>
+      <p><strong>4. Manage Flood-Related Distress by Building Resilience</strong></p>
+      <blockquote>来源：MedlinePlus - New Links ｜ 时间：2026-12-04 02:40 ｜ 质量：机构来源 ｜ 证据：医学机构<br>摘要：Source: American Psychological Association Related MedlinePlus Pages: Floods<br>原文：<a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm</a></blockquote>
+      <p>---</p>
+      <h2>抓取异常</h2>
+      <ul>
+        <li>deeplearning_ai_batch: 403 Client Error: Forbidden for url: <a href="https://www.deeplearning.ai/the-batch/feed/" target="_blank" rel="noopener noreferrer">https://www.deeplearning.ai/the-batch/feed/</a></li>
+        <li>imf_blog: &lt;unknown&gt;:2:0: syntax error</li>
+        <li>anthropic_news: 404 Client Error: Not Found for url: <a href="https://www.anthropic.com/news/rss.xml" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/news/rss.xml</a></li>
+        <li>world_bank_blogs: &lt;unknown&gt;:34:91: not well-formed (invalid token)</li>
+        <li>harvard_health: 404 Client Error: Not Found for url: <a href="https://news.harvard.edu/gazette/section/health-medicine/feed/" target="_blank" rel="noopener noreferrer">https://news.harvard.edu/gazette/section/health-medicine/feed/</a></li>
+        <li>jiqizhixin_zh: &lt;unknown&gt;:18:14: mismatched tag</li>
+        <li>geekpark_zh: 403 Client Error: Forbidden for url: <a href="https://www.geekpark.net/rss" target="_blank" rel="noopener noreferrer">https://www.geekpark.net/rss</a></li>
+        <li>infoq_cn: HTTPSConnectionPool(host=&#x27;feed.infoq.cn&#x27;, port=443): Max retries exceeded with url: / (Caused by NameResolutionError(&quot;HTTPSConnection(host=&#x27;feed.infoq.cn&#x27;, port=443): Failed to resolve &#x27;feed.infoq.cn&#x27; ([Errno -2] Name or service not known)&quot;))</li>
+      </ul>
+      <section class="sources">
+        <h2>原文链接</h2>
+        <ol class="source-list">
+        <li>
+          <a href="https://36kr.com/p/4134121137939972?f=rss" target="_blank" rel="noopener noreferrer">36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台</a>
+          <span class="source-meta">36氪 · 2026-12-30 10:47</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4133152528492289?f=rss" target="_blank" rel="noopener noreferrer">图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发</a>
+          <span class="source-meta">36氪 · 2026-12-29 18:30</span>
+        </li>
+        <li>
+          <a href="https://mini.caixin.com/2026-12-30/102520447.html" target="_blank" rel="noopener noreferrer">反向传播的燎原之火｜AI历史⑳</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-30 12:21</span>
+        </li>
+        <li>
+          <a href="https://finance.caixin.com/2026-12-30/102520426.html" target="_blank" rel="noopener noreferrer">审计署点名的违规举债、虚假化债等行为 整改情况如何？</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-30 11:50</span>
+        </li>
+        <li>
+          <a href="https://database.caixin.com/2026-12-30/102520385.html" target="_blank" rel="noopener noreferrer">【市场动态】新加坡财富平台Endowus报告客户数据遭黑客窃取</a>
+          <span class="source-meta">财新 - 最新文章 · 2026-12-30 10:57</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/newsflashes/4134300283266565?f=rss" target="_blank" rel="noopener noreferrer">机构：《GTA6》累计销量达6540万份，创造57亿美元销售额</a>
+          <span class="source-meta">36氪 · 2026-12-30 13:54</span>
+        </li>
+        <li>
+          <a href="https://www.huxiu.com/article/4918357.html?f=rss" target="_blank" rel="noopener noreferrer">AI时代，小型企业的真正优势，是把自己做得足够窄、足够深</a>
+          <span class="source-meta">虎嗅网 · 2026-12-30 13:09</span>
+        </li>
+        <li>
+          <a href="https://36kr.com/p/4133140513679111?f=rss" target="_blank" rel="noopener noreferrer">神舞科技跨地域群体同步脑电超扫描系统正式发售</a>
+          <span class="source-meta">36氪 · 2026-12-29 19:07</span>
+        </li>
+        <li>
+          <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Dedicated cryptanalysis safeguards for Gemini</a>
+          <span class="source-meta">Google DeepMind · 2026-12-27 22:50</span>
+        </li>
+        <li>
+          <a href="https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223" target="_blank" rel="noopener noreferrer">Samuel Madden named head of the Department of Electrical Engineering and Computer Science</a>
+          <span class="source-meta">MIT News - Artificial Intelligence · 2026-12-23 22:40</span>
+        </li>
+        <li>
+          <a href="https://www.qbitai.com/2026/12/520025.html" target="_blank" rel="noopener noreferrer">视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重</a>
+          <span class="source-meta">量子位 · 2026-12-29 14:47</span>
+        </li>
+        <li>
+          <a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener noreferrer">60 of our biggest announcements in 2026</a>
+          <span class="source-meta">Google AI Blog · 2026-12-29 23:00</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/" target="_blank" rel="noopener noreferrer">Listen to the Latest ‘KFF Health News Minute’</a>
+          <span class="source-meta">KFF Health News · 2026-12-23 18:01</span>
+        </li>
+        <li>
+          <a href="https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/" target="_blank" rel="noopener noreferrer">Taking Stock of the Trump Administration’s Impact on America’s Health</a>
+          <span class="source-meta">KFF Health News · 2026-12-23 23:53</span>
+        </li>
+        <li>
+          <a href="https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Preventing-Child-Abductions.aspx" target="_blank" rel="noopener noreferrer">Help Prevent Your Child from Going Missing: Safety Tips from the AAP</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-06 02:48</span>
+        </li>
+        <li>
+          <a href="https://www.apa.org/topics/disasters-response/distress-flooding?partner=nlm" target="_blank" rel="noopener noreferrer">Manage Flood-Related Distress by Building Resilience</a>
+          <span class="source-meta">MedlinePlus - New Links · 2026-12-04 02:40</span>
+        </li>
+        </ol>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
